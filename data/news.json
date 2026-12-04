@@ -1,19 +1,571 @@
 {
- "updated_at": "2026-12-04T05:56:33+09:00",
- "updated_label": "2026年12月4日 05:56",
+ "updated_at": "2026-12-04T19:35:40+09:00",
+ "updated_label": "2026年12月4日 19:35",
  "source": "Googleニュース（キーワード検索のRSS）",
  "rows": [
   {
    "date": "2026-12-04",
-   "title": "高橋洋一・政治経済ホントのところ【１０月の訪日客最多】「量から質」転換の試金石（北國新聞社）",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OZ0FGUUlWTmNfR0NWS0ZnRFozeVFiYmV0N1dfc1VzcWR0ZFUxektTdUtaQ3lkUG5BTG15bXBGZ0ppVUdsaHFsNnJDRXVmWGw2REdDM0R5clhlX2I0V3pxd1BBNW1Td19FbjhJTG1DMVNjc3BhbmUwWXQ0dHNNQW8?oc=5",
+   "title": "富山空港→高山のレンタカー乗り捨てが無料に　通常８８００円がきょうから　高山までのアクセス向上へ　富山",
+   "source": "ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrRDg1NUhObG1sb3MzOVhPLWdydmt5T0x3UGpSNVdpVlNXXzkwb2ZfcUN1NjBmcUYyd2RRS1VmQXpMOWpLYjRTMEtsUnVuTXc0Q3Q3OWtQZENoVmZoYTM2cVNZVTlpbnNaNGM0bGk3U2FDYmtrb3pBcmZB0gF_QVVfeXFMTjRXR1JYcG5ZOXB5bEx3dFp6cmdZUUl4UG5KX3hOSUFUdVVJc0h6RVhXd182X1QwVnFwcVB6MU1NMk40WmMydmZONHpEWUZFTmM3SzlyWm5Qb0s5QTI2dURTeGV2YURoaklwU2VwSmNwU0xXYmlNVGtoelNLTUs3dw?oc=5",
+   "sentiment": null,
+   "category": "航空",
+   "prefs": "富山県",
+   "search_prefs": "富山県",
+   "scope": "regional",
+   "id": 1
+  },
+  {
+   "date": "2026-12-04",
+   "title": "訪日客の大半が「SNSの影響」で訪問決定 運輸総研、12月17日に調査結果を報告",
+   "source": "観光経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvcGNJX0YyMnNuRWxnZFJlZlJiNjItcDNWN25SY2NZalNpbWdfZW8wOGktUEJYUENValhObDlldnFfaG5GMlg5VEhDRGpUbUVsZnNyag?oc=5",
+   "sentiment": null,
+   "category": "統計",
+   "prefs": "",
+   "search_prefs": "東京都・神奈川県",
+   "scope": "regional",
+   "id": 2
+  },
+  {
+   "date": "2026-12-04",
+   "title": "地方分散、リピート化の視点から考察する持続可能なインバウンド市場の構築に向けたレポート",
+   "source": "EY",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMHlfUHFaQVhLYjZwY1ZqYnV4ZmVYMmNYS01jN0dZTXV2YklQcXFoRHRkRjdMSE5vcTVTNWZRdHNFRU5ESGFpQlNIM05TMlcxdkUybzVUZm1QMlY3VmZydEpjcGhWUGJLd1E0bDlXNlI3bnNwLVBrZFJ1WDZnSnNMSXJHU2l1WEFHc1ZmejRpQ1VCeXZSeFVzSFl3?oc=5",
    "sentiment": null,
    "category": "その他",
    "prefs": "",
    "search_prefs": "",
    "scope": "national",
-   "id": 1
+   "id": 3
+  },
+  {
+   "date": "2026-12-04",
+   "title": "OTAサイトを活用した台湾市場向けインバウンド誘客促進事業に係る企画提案の公募",
+   "source": "トラベルボイス",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42eFdYcUVQWUppbWxYWUI5R2pZeW1VX0N3dkViWXV5NGp4eWh1alhEVGpDTUJJb3BWd2djS3RzcXBmUGhlb202TFhlX3dId1A0?oc=5",
+   "sentiment": null,
+   "category": "政策",
+   "prefs": "",
+   "search_prefs": "群馬県・愛媛県・熊本県",
+   "scope": "regional",
+   "id": 4
+  },
+  {
+   "date": "2026-12-04",
+   "title": "倉敷ロイヤルアートホテル取得 アイコニア・ホスピタリティ、美観地区の観光客需要見込む",
+   "source": "山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZQUlmT3JWNXVhYldWb0VKd1h6X0pReFBmRHg1dHkzbkZUcldWazZTanR3bWh3U2NrV0pXbU5GMVpDS05md2I5WXdEcnlkR25OWlE?oc=5",
+   "sentiment": null,
+   "category": "宿泊",
+   "prefs": "",
+   "search_prefs": "岡山県",
+   "scope": "regional",
+   "id": 5
+  },
+  {
+   "date": "2026-12-04",
+   "title": "チーズタルトとアップルパイ 焼きたてスイーツの専門店 札幌にオープン…観光客の需要見込む 北海道",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9faXJidU45X1E0SWhhX0UxLUpacWxjbWFEbnUyWkFaaDhicWJaWEFKRHAzMDl1UDJHejRyRUpXcHlqb0VsblV2R1pfb2Z6UWZwNGNkT1Y5eFJ5b1c2ejJGaGF5V1U3bE9pSXNmQkczRGJYNEd4UHF6a2s4aER1Rlk?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "北海道",
+   "search_prefs": "北海道",
+   "scope": "regional",
+   "id": 6
+  },
+  {
+   "date": "2026-12-04",
+   "title": "チーズタルトとアップルパイ 焼きたてスイーツの専門店 札幌にオープン…観光客の需要見込む 北海道 (2026年12月4日掲載)",
+   "source": "ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lYlppQmJncTBCWFlDZmtySWxLRG1oUl9SYVk5YkxnMldHcjRMX0s5SzN6Qm1SNktOV2xKaG1kNXZ2UURIYUVTdF9iNHlXNno1ZFJrZ3dOMERtM0Q1VVE?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "北海道",
+   "search_prefs": "北海道",
+   "scope": "regional",
+   "id": 7
+  },
+  {
+   "date": "2026-12-04",
+   "title": "「日本でもう買い物したくない‥‥」。訪日外国人から不満噴出の新免税制度がムダなワケ（週プレNEWS）",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16NFFHRGN1T0NLTVpEVkJHbC1sdjBuM05Ya1JnSUhxQlZneFhuc1lpY3dWeUdJV0RCc3Rad29YdEdIamhTY0hXME04VjJTamJWQ0g5ampmN0hoMnR3NjJ1LXJSN2ppSlNZc3JENU9BZlp3WVdGZ2IxbzVOb09CbnM?oc=5",
+   "sentiment": null,
+   "category": "消費",
+   "prefs": "",
+   "search_prefs": "",
+   "scope": "national",
+   "id": 8
+  },
+  {
+   "date": "2026-12-04",
+   "title": "「日本でもう買い物したくない‥‥」。訪日外国人から不満噴出の新免税制度がムダなワケ",
+   "source": "ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Z2FidlhCVmNGV25RcjlLTnQ3R0hIMk9SRFpmLWVDbTNWYVVUeWM2T1JWb0J0N0VhMm1QY1BIenNhSW5mU1JmeFJ4TDZSc2VQTzdkZTVzcl81dk9ZeXI4?oc=5",
+   "sentiment": null,
+   "category": "消費",
+   "prefs": "",
+   "search_prefs": "",
+   "scope": "national",
+   "id": 9
+  },
+  {
+   "date": "2026-12-04",
+   "title": "【独自調査】AIがおすすめするなんば・心斎橋のホテル、1位は「ホテル日航大阪」｜上位4施設が5ポイント差の接戦に！",
+   "source": "産経ニュース",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jOUs3Si1sZUROeGpaYTdac1BoNE1OWWJ4LWhSOHAxMlZnUDdJSlZLRnJHTk9vZTdaT2Z4VUpXdEZXRGFJTktuc0E3bjZueldKZjk2OTNWMDFLZ09DMk5vNllrYTc3TTZnSjdTNWlINEUyQlBLOVRkd05FRQ?oc=5",
+   "sentiment": null,
+   "category": "宿泊",
+   "prefs": "大阪府",
+   "search_prefs": "宮城県・茨城県・兵庫県",
+   "scope": "regional",
+   "id": 10
+  },
+  {
+   "date": "2026-12-04",
+   "title": "北海道で側溝にはまった車、韓国人観光客が救助",
+   "source": "Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWUhudS0wUmlDaFYxU3dScHVzY0kzYWNYU0RoUlBfOVJ2VG9DcjhnUy1UNks1eG5mVmhidE00Q1oyU2VDYTZoR29PWnFLLUlwV29INjZhQWlYYWVwODlNVDk5N1JEZDRfQTE1VGVMNXlIc2VRU3o0bFUxSmJMSDdHZtIBlAFBVV95cUxNNkRoZ0NpNlg3N25mWDJPLXBpWGx0bWVaTlNmX1FqOEVkZDZfSlhuRFN3N05jZnR0VlRROWJCZkpfUzBuVmNhQkxEdnpZLWx5TDB0UnpTT2hiNE1tVV9Yb2JyUG9aeXNETUVHUkFkbGNWQjVJYVZIY3ZqM2JOVWdMQTBtQUpMSUVlbjNUcXRwNVIxYjFG?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "北海道",
+   "search_prefs": "北海道",
+   "scope": "regional",
+   "id": 11
+  },
+  {
+   "date": "2026-12-04",
+   "title": "【12月1週 人気記事】鹿児島県が、インバウンドに新幹線の片道運賃相当額を提供する理由 ほか｜インバウンドニュース週間アクセスTOP5",
+   "source": "訪日ラボ",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wU1ZtRDlJZEtlb1BvY3NiRko0Qkh2b3VfSFJOanlHRkIxamV6Vi12SWxJN2M2dVdyZFN4MXAtOWZOZ2NUZGdNWFJ0dnJLbDhCRlBRdUtpNGR1cEt3d0FTTms4SGNSaWcyX3dz?oc=5",
+   "sentiment": null,
+   "category": "交通",
+   "prefs": "鹿児島県",
+   "search_prefs": "山形県・千葉県・京都府・高知県・福岡県・大分県・鹿児島県",
+   "scope": "regional",
+   "id": 12
+  },
+  {
+   "date": "2026-12-04",
+   "title": "「日本安全神話」の裏で外国人観光客の不満が噴出…インバウンドが本当に求める「3つの改善点」",
+   "source": "現代ビジネス",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mbzUxTnJ5NDBlRURuQTViZWpsRGRCQ0FDaTFJS1RGRHRQTXdjYVlZWHM1OWJIUGZFNlpieEZHZFNVckhFRWp0aUw5QndTSHdvVjl3TnBn?oc=5",
+   "sentiment": null,
+   "category": "安全",
+   "prefs": "",
+   "search_prefs": "",
+   "scope": "national",
+   "id": 13
+  },
+  {
+   "date": "2026-12-04",
+   "title": "中東の訪日客は2025年25.7万人で過去最高 — 2026年10月も+26.0%、泊まる都府県と冬の単価",
+   "source": "HotelBank",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRTUxTzY1TmRGRXN5dmZqb2w3NzYtOWhPWFBNUy1Ocm03YW1XaWVidlFIaUUtQXVXLXlZNktVUWhoWjI5UnBnRWhwSW1NRUJqSzRnU0FDZV9kc1U3SDdGODBlX1dhR2l4NTAza2tDcFJ5NlBuZW9iZ0tTMGVWUW5FQ3ZpMnVyQS1BVmFuY1VadC1uYzQ2Ulo2T3VjTEFSajRrMjQ4dkFyZFhkbkgxUkhTWVVxWkM?oc=5",
+   "sentiment": null,
+   "category": "統計",
+   "prefs": "",
+   "search_prefs": "千葉県・東京都・神奈川県・山梨県・三重県・滋賀県・京都府・大阪府・兵庫県・島根県・広島県",
+   "scope": "regional",
+   "id": 14
+  },
+  {
+   "date": "2026-12-04",
+   "title": "潮岬灯台から夕日を／串本 観光客ら堪能",
+   "source": "AGARA 紀伊民報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LUXVMYUlFN2pOZmktSGFhYTlJYVZZTDNIZk5ENUloa29GOGYxVmlIUU1PY3h3c2JoZVNWbXQyT3NtdmVHel9DVGxoQ0RfYUlCYnFaOEJhRV83bG5YYkhJ?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "和歌山県・山口県",
+   "scope": "regional",
+   "id": 15
+  },
+  {
+   "date": "2026-12-04",
+   "title": "2027年の注目旅行先に仙台が選出 Booking. comが旅行動向予測を発表",
+   "source": "訪日ラボ",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSR2lCQjBJRXN4YlVCZ1FlZk9QalZnOUYzWFhUMnNJOENuNGlEWDlEZ0tkRUg0X2V4OWV6UWNjNWFVQzFid3Etci1aR0xCbW8wQ0U0SnBTUkZXQmg2WTF6UGJlck0xVjEwOVE?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "",
+   "scope": "national",
+   "id": 16
+  },
+  {
+   "date": "2026-12-04",
+   "title": "秋田県の9月宿泊者数 伸び率が全国2位インバウンドは「全国1位」の伸び率6月の全国1位に続き、5か月連続で東北1位！",
+   "source": "ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HOG9INFkyX1NJUUphSy1hZ05SM2FPOGtMcG9qQzFUd1NzYkFHbTRlVGZOek9SVEY1WU13WGplbDd2dW1xVlpHWElTemV4R0c2SnljNm1mYlFudG9Eay1tZnFYcHI4bTJC?oc=5",
+   "sentiment": null,
+   "category": "宿泊",
+   "prefs": "秋田県",
+   "search_prefs": "宮城県・秋田県・福井県・広島県",
+   "scope": "regional",
+   "id": 17
+  },
+  {
+   "date": "2026-12-04",
+   "title": "アピリッツ、GustoDevelopmentと業務提携。地方インバウンド向けに、自治体・DMO・店舗へのステーブルコイン決済「SuzuPay」の導入支援を開始",
+   "source": "PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rOEIySzJpUE00VTl0aUR4bWY0WC00dlhCbmlGOU4wVldyX2JLRnFheW5PWEcxeHRmRFRhUTZTbTFmOEJoTXlTamV5ckttZ0JTOW1NYU95WGlBTE00M0RqNnV6OWh4dHZYekE?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "栃木県・熊本県",
+   "scope": "regional",
+   "id": 18
+  },
+  {
+   "date": "2026-12-04",
+   "title": "【沖縄】ジェットスター、那覇―台湾便6日就航 インバウンド需要に対応",
+   "source": "日本経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zeHd4UUhlZDlIRTl5TVFlUHoyWWJXUzl4SVBkY1RJNS04RldLbnhldVBTSER1cXNmNUdmSHpZWHpFVWlNQzNTREdtLUh0MmtTdFctaWJaTGNnMDdmQ2lKOXZlVTJETFdZWTZXQw?oc=5",
+   "sentiment": null,
+   "category": "航空",
+   "prefs": "沖縄県",
+   "search_prefs": "大分県・沖縄県",
+   "scope": "regional",
+   "id": 19
+  },
+  {
+   "date": "2026-12-04",
+   "title": "オホーツクの民泊が過去最多52件、網走や北見で急増、インバウンド需要が追い風＜オホーツクREPORT＞",
+   "source": "ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFEtbDM2RE5nelJvVXZnUzJ3TFZBcGVpa3l0MTdsbzR5akRPUUpCVlpRWEJvRmI1dEZQOTZQZmgyNlFDeU9BNUtZRXpMZWpWQXgxY01IMVp1UXluemVDWmVJTG9MT1VGUGkzNVJhT0ZnMUJsTkpEdW53TUczVFZ4eDNB0gGCAUFVX3lxTE1YUS1sMzZETmd6Um9VdmdTMndMVkFwZWlreXQxN2xvNHlqRE9RSkJWWlFYQm9GYjV0RlA5NlBmaDI2UUN5T0E1S1lFekxlalZBeDFjTUgxWnVReW56ZUNaZUlMb0xPVUZQaTM1UmFPRmcxQmxOSkR1bndNRzNUVnh4M0E?oc=5",
+   "sentiment": null,
+   "category": "統計",
+   "prefs": "",
+   "search_prefs": "北海道",
+   "scope": "regional",
+   "id": 20
+  },
+  {
+   "date": "2026-12-04",
+   "title": "【2026年最新】インバウンド人気飲食店ランキング［新宿×すき焼き・しゃぶしゃぶ・鍋編］ 訪日客に人気No.1の店は？",
+   "source": "訪日ラボ",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2ZnpIUGZhazE1S3ZXcGN6RzlySDJCeXdiWjc0QzJlWEY4UXVISkdWbUpZQnhCeVlZRExqZmo0dzZDYmxCV2FxcTVlV0ZNVXp0TmRNTy1UMjFrWEZlbzBWR2FtT3RnVE5TSTRhNEhaeHoxM1NqQzVmVlN0VGY?oc=5",
+   "sentiment": null,
+   "category": "体験",
+   "prefs": "",
+   "search_prefs": "",
+   "scope": "national",
+   "id": 21
+  },
+  {
+   "date": "2026-12-04",
+   "title": "マンジャロ不適切入手、札幌でも横行か 韓国で「聖地」、診療所に訪日客",
+   "source": "北海道新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IRm1BbEtGUXVhVkZZQm56X0JEZnIyd0gzTzgwTG9Tcm1QbUl2YmR5YXJkUmRhN1B3bWNyQzVYZG5kSU9jSXNqMkE4YVdraURfYkdaNkNpQTJndw?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "北海道",
+   "scope": "regional",
+   "id": 22
+  },
+  {
+   "date": "2026-12-04",
+   "title": "マンジャロ求め訪日客が札幌へ　韓国で「聖地」と紹介の診療所も　安定供給に懸念",
+   "source": "ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWFNxdlh3TExTd1RteHdzZ3FsSXNCNkFXSVFCTzBQcmE5MW15QW1pVkpoTzBJUGhZVmVMZlBqSHVMU2trR0t2cnM1d3BTT0VSTkw3R0hZUEdJVlYwdXU0Sk84SzRsNkNNUXRPUEtlVnB0cmU2QVY4T3d0aW1QSzMtME1rV1RCdVFaRVVUZmdGTdIBggFBVV95cUxOY3ZrX1VQMmticDZDckhQTER6UDFleFJodXVsTkNPRDlpYlJTVE5oRndvbXN0SjV0WDhUV29VamluNVFYandqODgwX2EyenBWWU8zR0ZZS0hzLUZqZUV3Tm5wcFpDSHRJanIwbVJLR1BPSUlSUWpDTXVjeENaUUlzNE1R?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "北海道",
+   "scope": "regional",
+   "id": 23
+  },
+  {
+   "date": "2026-12-04",
+   "title": "上高地の来訪者、23年ぶり180万人超　インバウンド要因",
+   "source": "ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSWJ3UWhGaE5Wcmx2ZEJHS2dENHRFZUpWYUJFX2ZLaEdVRmpGVkloNjViSHQ0WnRRR1lOaWcwYzlvQjBDSnVhZ0FjQm9hR09fTzZGaXFmXzdHc21pUGdQWHhFcXZaRllWT3hlTnpybkdJVS1scnU1aF9sQkQwR3J5Sk95S0FXRnFMc2JJMmdWM1F0bGtIVHN1Q21TZ01aUFRFNE1xUEJ1Zkhac3VXNGl3M0Z6T1hOX0w3TXEyWEhiSzNSQXVSc2gtMTA4Rk5nbENUU3kyTG9Ld2FVZXl5QkFtSThPcDNWdEZrZGsxRGJ30gGeAUFVX3lxTE81QVB1Zno5RklDdUd0WHZxY1Z0QmZxOEJxYjV0NllhbFpFei14OEl1TXRRNF9KZC1leWdxcGFsWklOX2VBcXFDN29IejRSa1ZuWE9ub2JVU1NwSE1GTlAxc1RZQlh0d3N6bjdrNG5XQl84bnNBd3B4QkFfOU5IeXIxaXc1ZldHYWdkS0VCdDQ5QW4yMjBxLU54QTAzTGtn?oc=5",
+   "sentiment": null,
+   "category": "統計",
+   "prefs": "",
+   "search_prefs": "長野県",
+   "scope": "regional",
+   "id": 24
+  },
+  {
+   "date": "2026-12-04",
+   "title": "【最新速報】九州ふっこう応援割まとめ！予約開始日・クーポン配布状況・対象ホテル",
+   "source": "トラベラーズナビ",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EN1p0MlF3SmFsQjQ3QWJYVkt5b0E5dEl3azRCdl9DSVh3akF0cmhuMF9oMWEwUldYaGlFdWo5Rl9WUFJXUi03dWxQZTIwYl9kd3gtNmMtV0ZBVUlW?oc=5",
+   "sentiment": null,
+   "category": "宿泊",
+   "prefs": "",
+   "search_prefs": "大分県",
+   "scope": "regional",
+   "id": 25
+  },
+  {
+   "date": "2026-12-04",
+   "title": "KANSAIインバウンドフォーラム2026を開催",
+   "source": "公益社団法人 関西経済連合会",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSa0h1bmRTeEplM0xnS2txMVBMQjRkTW1aWjI5TzZfajdRUDd6ZVUtbmtqZzBXLUM0ZWgyVHNENGNzUGRRWG5EVzRpQ05PX3cwSVNJamJiZTZDUmVkWm9rdXYtVTNUNVoySXc?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "",
+   "scope": "national",
+   "id": 26
+  },
+  {
+   "date": "2026-12-04",
+   "title": "東京都、中高生向けに観光動画を配信、コンビニやカフェを題材に暮らしとのつながりで全4話",
+   "source": "トラベルボイス",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pcUdHcEV0T2tiQ0lfbW1uOGFzZzlnTEZsbGNKNllBeFoxNnI3VTFZQml3ZDRXcjBLRGZxN0Z6aEVkbHlrTko5SWlFZmY0UlVsRV9JRw?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "東京都",
+   "search_prefs": "",
+   "scope": "regional",
+   "id": 27
+  },
+  {
+   "date": "2026-12-04",
+   "title": "楽天トラベル、年末年始の予約動向を発表、インバウンドは1.3倍、人気上昇は秋田・青森・島根",
+   "source": "トラベルボイス",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TWWRoODY5Ym02UnY4SXB3UnM0emVQUWk3TDA5aFoyVE82SV9Ockk1ZUQxMUl5bzVnV19BZXl6RmtwUXVrSnNBVGtOaHoyQ25ubVpCYg?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "青森県・秋田県・島根県",
+   "search_prefs": "青森県・秋田県・東京都・静岡県・大阪府・和歌山県・島根県・沖縄県",
+   "scope": "regional",
+   "id": 28
+  },
+  {
+   "date": "2026-12-04",
+   "title": "広島のシティホテル推定成約ADR、10月は前年比+31.5% — 9月から加速した確定月の前年比を読む",
+   "source": "HotelBank",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kUVhiSGZoRGFUc2htVXQwN19hTEd5a25IVUpaZThuTVVhZ1RMMW5YVkFXUkhUbDNLR3E0aGZ4ZW5aUHR5N3dIMW5YOUJWQ0NtV2J4dU5zWEVYX2ZKQmlkSklvZkUydlptdl9uNF8yU1p6elBlMExCUEFzWmhrM3M?oc=5",
+   "sentiment": null,
+   "category": "統計",
+   "prefs": "広島県",
+   "search_prefs": "広島県",
+   "scope": "regional",
+   "id": 29
+  },
+  {
+   "date": "2026-12-04",
+   "title": "栃木県の旅館、お盆8/13は130軒中97軒が残室0 — 那須・日光の完売時期とADRで読む投資余地",
+   "source": "HotelBank",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORU9uaE50X09hc1VSSS1FdkRfQkZhVFpHTXE0RGQ5dlhIM0NvTFZacTBRR1RwMjgxSDY4NkVqTlhzcnNWX3hGZ2ZQU0U2ck9zS0czc0M5cU1vc1ZxQkZKQ2wzS1UwYkE3VUpsZWJzbE9qVXg0aGZ5dFZ1eThIZUwxWHRJdzhoOFY2a2piNzBlclpITk9QUEtTLVJVTU14d2xFU2o1bXdWRExLdw?oc=5",
+   "sentiment": null,
+   "category": "宿泊",
+   "prefs": "栃木県",
+   "search_prefs": "栃木県",
+   "scope": "regional",
+   "id": 30
+  },
+  {
+   "date": "2026-12-04",
+   "title": "ゴジラ冬の誘客後押し １１月の長野県松本市内の観光客増 新作映画のロケ地巡りや限定グッズ求め（市民タイムスWEB）",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16S0RZbEpKaUlnN1NYVTVwems5U2RwODZLZXFjeVgxVVVVTUpRbkZINDNJRWx2eVdRVW9sOG40SHVkaGNNSC1paEc1ZEo0T1N3eVFXQ2JXaGI2VnFaU3Z6alp5S1NfSjR2VFM2WUkxNnFRRG0wRkNHM253dndlSk0?oc=5",
+   "sentiment": null,
+   "category": "プロモーション",
+   "prefs": "長野県",
+   "search_prefs": "神奈川県・長野県",
+   "scope": "regional",
+   "id": 31
+  },
+  {
+   "date": "2026-12-04",
+   "title": "ゴジラ冬の誘客後押し １１月の長野県松本市内の観光客増 新作映画のロケ地巡りや限定グッズ求め (市民タイムスWEB)",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUm9TMlhCeVA5TDdHQ2RlYVZIUURqU1RkcXFUemI1MEpERDFGajJ5djVpSk5mamxyV2xwTUtPV3lfaGFsR212eF9MWHVfRDVEVDJiMlhTa2VjTV9ubmZpUjQtRWx6RERkcndXNDhzWXZEdmZSVGdkWUlRRWk3WHctS1I3TjBqQm1fb01GeUZn?oc=5",
+   "sentiment": null,
+   "category": "プロモーション",
+   "prefs": "長野県",
+   "search_prefs": "長野県",
+   "scope": "regional",
+   "id": 32
+  },
+  {
+   "date": "2026-12-04",
+   "title": "「世界一の美食の島」へ 淡路島観光協会、冬の味覚をアピール／兵庫",
+   "source": "トラベルニュースat",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FYXh4UGdUUnZaVHNXUHBWOEk4MnVqN0FDZWJqejBRY0tUSzlnWUoxSWY4RHNKTXVzczNmaXBURHNWQ094eGZOdmNadlpWY09ZQURpQVNpZ05tMWcxVUQxeHdqdFBkWkN1Y3kzQ1RZMGk?oc=5",
+   "sentiment": null,
+   "category": "体験",
+   "prefs": "兵庫県",
+   "search_prefs": "兵庫県",
+   "scope": "regional",
+   "id": 33
+  },
+  {
+   "date": "2026-12-04",
+   "title": "会津若松・七日町通りに訪日客注目 増加率1.53倍、全国6位 観光アプリ分析（福島民友新聞）",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjlPRmlZYkdJdk9nVTd5cmZSZGU0Rklmbmk2Ul9UYTBJRlZ6V0tMOXZfdTM1b3lXaWEycDFvcjZXczk2dkJtYlJOZ1dtX0lXVnAxVzVLSi1zSG1JVTRrM3FHbU1RMmVPTEFISHB4bzNYNDJKaVFlMVR4U3Vic0NUWF9hN3V3Z2dBWC1qc3BB?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "福島県",
+   "search_prefs": "福島県・埼玉県・東京都・愛知県",
+   "scope": "regional",
+   "id": 34
+  },
+  {
+   "date": "2026-12-04",
+   "title": "楽天トラベル、年末年始の旅行動向を発表 人気上昇は秋田・青森・島根",
+   "source": "ツーリズムメディアサービス",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lOVFVVHEtVUlKRnVSRFpQR1d0eWxxczVVNnhISGt5LVNiVGZtVklYQnR4OGw2ZGlfOVJPQk1FQXB5c3gtSlc3a0x3?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "青森県・秋田県・島根県",
+   "search_prefs": "青森県・秋田県・静岡県・島根県・沖縄県",
+   "scope": "regional",
+   "id": 35
+  },
+  {
+   "date": "2026-12-04",
+   "title": "会津若松・七日町通りに訪日客注目 増加率1.53倍、全国6位 観光アプリ分析",
+   "source": "ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTm5LVE9TLUN3ZElYdF8teFJqbmZPYjhMby0wcmhWNzVnTGEzQlpWRHQxLTRDaElNSU9LR0w2VldWUDNhR3BKMmVjRTJqR0xXSGloaDlUaW4ycWJCR09tVnpfSzJ4WG1Cck1tNm1BOVNaN2tBdFVtcVVRWWt4bTlPUjdQaGZhSjd4Rk5mMkkxeHk2VDlsaUkycUhENmxWVlBKc1MtM2JRU001enlZRDRtcE5mR19wLWRtbUdjRGpRTUJSb0hLNE45YXpmOGV1UmhoYVpzSkhoRmdaS0h00gGMAUFVX3lxTE1UN3k5VXE4SlpSSGIzSllKMXFGQ3hzMWd1d2lHWmNxZ3hwRWlPcmNlYzNtOE9qVVpfbzI2bHBpcW9jRzlaOEVaMkxPcnFsZjBGeUpuTXRWVmZUNlJNMzc1b3FuMGN4NVJyQVc2Y1c1UEtoUWNxc2ZTQm1QQTl5UlpPWU1mc3JjQWdpQnVQ?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "山形県・東京都・大分県",
+   "scope": "regional",
+   "id": 36
+  },
+  {
+   "date": "2026-12-04",
+   "title": "会津若松・七日町通りに訪日客注目 増加率1.53倍、全国6位 観光アプリ分析 (福島民友新聞)",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTRJZFc1QWgzWkMxNHQ0aGJJZ1FOUk1jWUEtb3lmQ1pNOTkwdkJKeE5Fa1YwNFAyNFZuZmxURnJ2MG9PNnZ2SWtEbUtyV1JZTkw4SFpOY2dNUklwMEpDMHctc3lXYnF0dFZCVkpQaUlURmdfWlNzY2Uwa01TNVJmS0RHcmFBVXE2V1ZBUHl3?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "福島県",
+   "search_prefs": "",
+   "scope": "regional",
+   "id": 37
+  },
+  {
+   "date": "2026-12-04",
+   "title": "連載第12回「大阪インバウンド最前線」外国人に大人気！ 梅田スカイビルの秘密を探る",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83NFQ1bm9CcTFDRXVsOU9OQjczdGRiOWxxQ1F1UnBGNGt2MTBzSWp5SXlXQjQ2cHZEWnNZR0I0c1NlUGRXN1pWTi1BZFdELWdCNnBWQ214dkxVNEZxa01pM2dSQ0xYalhKZmxuQWotN0EtM1RENmZ6Mm0zMA?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "大阪府",
+   "search_prefs": "神奈川県・京都府・福岡県",
+   "scope": "regional",
+   "id": 38
+  },
+  {
+   "date": "2026-12-04",
+   "title": "しもきたツーリズム観光マップ・ウェブコンテンツ作成業務に係る公募型プロポーザルの実施",
+   "source": "トラベルボイス",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05NlVxV240ZW5EWXBhZWg0QzVNYno4WVJJaFVFczZMa0U3V2tIQVZIaVBMR1FGRk5DWkc5TEpQSWJxMEh4VFh4S3J1WXdwUVpR?oc=5",
+   "sentiment": null,
+   "category": "政策",
+   "prefs": "",
+   "search_prefs": "宮城県",
+   "scope": "regional",
+   "id": 39
+  },
+  {
+   "date": "2026-12-04",
+   "title": "常滑「やきもの散歩道」、訪日客の伸び率で首位",
+   "source": "ツーリズムメディアサービス",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1NZmpKVjBzdGZKZWxEYXYwR2lBQVB1SXc4cllkLWlyekl6TDZFWjREN25FbFNqZzhUVWpuV0Q4RTBXWUx3bm8zNjFB?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "秋田県・福島県・埼玉県・福井県・愛知県",
+   "scope": "regional",
+   "id": 40
+  },
+  {
+   "date": "2026-12-04",
+   "title": "新潟県、米誌「コンデナスト・トラベラー」の2027年に行くべき旅行先27選に日本から唯一選出",
+   "source": "Risvel",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5SOXlLNTBRSkVMbEh1M2ZPU3ZGcW1MWTk5d3c3R1A0V3dTOTZNc04zS0JLVkt3ME1HQm5Jd1UxYmtaWDVESi1v?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "新潟県",
+   "search_prefs": "新潟県",
+   "scope": "regional",
+   "id": 41
+  },
+  {
+   "date": "2026-12-04",
+   "title": "主要観光地107か所の4割で訪日客が減少 台湾が6割超の地点で首位に（帝国データバンク調査）",
+   "source": "訪日ラボ",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45NWxVbkVLQW9TeEFkeTh4QlB0N0YwUkFuNEtnWE1PQk85MkptOU5MampFbTJMUW5TN08wbFR0TEszUF9wTUd6WjBEWU9NdVdoVEp3b1lteHNsVm1WdTdldlIyRkZOa3NTRFJwSQ?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "山形県・奈良県・和歌山県・高知県・福岡県・大分県・鹿児島県",
+   "scope": "regional",
+   "id": 42
+  },
+  {
+   "date": "2026-12-04",
+   "title": "2階からは、人形の豪華な衣装や人工芝が敷き詰められて色鮮やかな足元などが間近に見学できる - ［大分県］ホテルロビーに壮麗な山鉾 日田市の「はなの樹」 日田祇園の魅力観光客にPR - 写真・画像(2/2)",
+   "source": "西日本新聞me",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SLWRRT2xTOVc3ZHNZS2M2VWtLVlc5OGZaeGNEX3VWY2lfNmhLVzNwMUJZM0NER29kSHVDbWUtZzlETElLNkFZN2pVbDFFNW9xa2pQNThocw?oc=5",
+   "sentiment": null,
+   "category": "宿泊",
+   "prefs": "大分県",
+   "search_prefs": "大分県",
+   "scope": "regional",
+   "id": 43
+  },
+  {
+   "date": "2026-12-04",
+   "title": "成田空港、訪日客3カ月ぶり前年超え 総旅客3％増374万人＝10月実績",
+   "source": "Aviation Wire",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JanQ5ZUJVWVpOVjdDeFAxaTl2RG0zZ1VlR01zX21CZURJLS1Kc0lzSmtEVEFITVZEdVV1R1JLX3l0Z3dhblhiY01FTHRROTZxUk4wNDR3?oc=5",
+   "sentiment": null,
+   "category": "統計",
+   "prefs": "",
+   "search_prefs": "",
+   "scope": "national",
+   "id": 44
+  },
+  {
+   "date": "2026-12-04",
+   "title": "「今まで黙って我慢していたけども…」京都・嵐山の生活道路に観光客乗せたタクシーが次々に　クラクション鳴り響く危険な状況も…打つべき解決策探るために「データ」活用　市中心部の「観光バス路駐問題」でも",
+   "source": "ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15MmdoRU94MjVCYm1LS0FCUG11bEp2UXRrSWxYWEI3ZEJJRlA5WWttUEc5QWZhWWdMQTc3OWk2amk3U1hOVHVFVUJ2X0FKdXhtdU5BTUl1amVOZzNtLWl5QXJrc0ZqLVlPeFA1NHhhZC15bnRiMjJ3YVVR0gF_QVVfeXFMT3dFdUl0N3JRSGNoRjRQblA0N0VleU5XWmg5akZ3aC1QOHhKOEFFdXhTR3I0N0ZhS1dXOUlMMkhWbkZmTEg5c2diNUFRUllxdFViSkt2QlVROFR6LXBRcjFGS0hIN0hRYjRnNlVYXzVjNWNGd056S1dhcHAyTTZrWQ?oc=5",
+   "sentiment": null,
+   "category": "交通",
+   "prefs": "京都府",
+   "search_prefs": "京都府",
+   "scope": "regional",
+   "id": 45
+  },
+  {
+   "date": "2026-12-04",
+   "title": "［大分県］ホテルロビーに壮麗な山鉾 日田市の「はなの樹」 日田祇園の魅力観光客にPR",
+   "source": "西日本新聞me",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5Z0ttZjYxakJUWDJ6cHBvNGlNT0hScFVwTmpBdkVMZFdZNEo5TmhGM25xWm1GbE50ZXRUZEZrSk1YaTFYV3poejdrT2t6TTA0R1YydDBn?oc=5",
+   "sentiment": null,
+   "category": "宿泊",
+   "prefs": "大分県",
+   "search_prefs": "福岡県",
+   "scope": "regional",
+   "id": 46
+  },
+  {
+   "date": "2026-12-04",
+   "title": "画像4 / 7＞観光客からも大人気なのになぜ地元限定販売？250年続く伊勢の銘菓「へんば餅」のこだわりに迫る",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04UkJ3SkdUbFh2Y3Z4NS1HdDZ4YUpnMHg0S2p1MmE5NE1YWkkzczE2SzNxeTNrSGg2elN0T1o3V19BZjZ4U2dJWlBtNFg3WHQ5azlFazVvbkUtOHU5cnpzY0g2MjlTYW92M281eHZR?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "福岡県",
+   "scope": "regional",
+   "id": 47
   },
   {
    "date": "2026-12-04",
@@ -25,7 +577,67 @@
    "prefs": "鳥取県",
    "search_prefs": "",
    "scope": "regional",
-   "id": 2
+   "id": 48
+  },
+  {
+   "date": "2026-12-04",
+   "title": "高橋洋一・政治経済ホントのところ【１０月の訪日客最多】「量から質」転換の試金石｜政治｜石川のニュース",
+   "source": "北國新聞",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0Zlh4Mnl5ZDhhdkNMYnp4OTFmb0dlZHZSaGVneFExRHo2dmRlbWhGRHNrUk5FMDFvTUd2bjBKejM4MUZSb0QyUjNVemdTTW9ILTRiYllZdw?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "石川県",
+   "search_prefs": "",
+   "scope": "regional",
+   "id": 49
+  },
+  {
+   "date": "2026-12-04",
+   "title": "白川郷観光マナーとは？ 村が訪日客に○×クイズで発信 タバコのポイ捨てなど注意喚起",
+   "source": "岐阜新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KM0kwRHhIeUtTeHRRMjNzbGUwOWVxUjBkTzVsNU9wOWJlNTMxT0NUVHpvRnJhcDVDMmlIVWgxVlVJeTRIckxHZlNNTEhkWXZPUklQU3FR?oc=5",
+   "sentiment": null,
+   "category": "オーバーツーリズム",
+   "prefs": "",
+   "search_prefs": "岐阜県",
+   "scope": "regional",
+   "id": 50
+  },
+  {
+   "date": "2026-12-04",
+   "title": "西村プレシジョンが破産申請へ 老眼鏡｢ペーパーグラス｣販売 負債総額は約10億円か コロナ禍でのインバウンド激減などで赤字転落",
+   "source": "TVer",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Pa1hhTDJiNmN3d2lUN1pqUDJxNlZjNmJIVWhiZXZoUFNuT3ZSdVF1a3dlMEZvdENyWUhUeGZwbVlPTmhJb3NWRjEtaw?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "山形県・福井県",
+   "scope": "regional",
+   "id": 51
+  },
+  {
+   "date": "2026-12-04",
+   "title": "外国人観光客に人気の美容院 クセ毛に悩む姉妹や4年ぶりにカットする女性も 安さ＆技術以外にも魅力が！【気になる！】",
+   "source": "TVer",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrandlRTB5ck5wNVpRNTliTHJMMXFYaDluYWhQM2FmWm5QNzh3azI1aUNaMTBudlhfQzNfeEttdDk3eDY1bFVEM3BQTQ?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "山形県",
+   "scope": "regional",
+   "id": 52
+  },
+  {
+   "date": "2026-12-04",
+   "title": "画像2 / 2＞連載第5回「大阪インバウンド最前線」急増するインバウンドで大阪はどうなる？ 大阪観光局局長 溝畑宏さんに聞く",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aMUlYZjlUWHowQ1ltZlZhYTZaTTRXc1RDMkJjYVRVSF9lV1JidEZSM0VJN0d6T3UtdV9za2FlMEVUTDd1d3pyUldmV1EzOHpQQ2R2Z1hVdW9abEZ0ajd0SDUydTZ6YmdUUWJkcFBUajdvLVFkNGgzeWlNMA?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "大阪府",
+   "search_prefs": "神奈川県・大阪府・高知県",
+   "scope": "regional",
+   "id": 53
   },
   {
    "date": "2026-12-04",
@@ -37,7 +649,7 @@
    "prefs": "",
    "search_prefs": "東京都・兵庫県",
    "scope": "regional",
-   "id": 3
+   "id": 54
   },
   {
    "date": "2026-12-04",
@@ -49,7 +661,7 @@
    "prefs": "大阪府",
    "search_prefs": "大阪府",
    "scope": "regional",
-   "id": 4
+   "id": 55
   },
   {
    "date": "2026-12-04",
@@ -61,7 +673,19 @@
    "prefs": "愛知県",
    "search_prefs": "愛知県・広島県",
    "scope": "regional",
-   "id": 5
+   "id": 56
+  },
+  {
+   "date": "2026-12-04",
+   "title": "鳥取に観光ワイナリー ８月開業、地域の活性化図る",
+   "source": "山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xdDlNb2JiaU5mSG1GRm5BX3VoS1ZKNjhCbTlkUmdfOTZtWDNaVEZrY1VfMkJ3R2ZYMTVucXh2clR6M0xqbXJkbE9JRnh1UGY2NGF4cllkNFJ1dDZSYUNXb1d3LXU4NEE2dGNJaGpQSF9WLUsx?oc=5",
+   "sentiment": null,
+   "category": "宿泊",
+   "prefs": "鳥取県",
+   "search_prefs": "鳥取県",
+   "scope": "regional",
+   "id": 57
   },
   {
    "date": "2026-12-04",
@@ -73,7 +697,19 @@
    "prefs": "東京都",
    "search_prefs": "",
    "scope": "regional",
-   "id": 6
+   "id": 58
+  },
+  {
+   "date": "2026-12-04",
+   "title": "画像1 / 3＞連載第9回「大阪インバウンド最前線」 グランフロント大阪「ぐるなび情報ラウンジ」村田彰子さんに聞く 外国人が求めるレストラン情報とは？",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12M2xvOXJ5UTBic1lJR3VOX2k3SXJwSTFHR1cwTmp6a1V0bnNGU2l0c0tvLTdmc3lhSXpjVi1TaE9XcXFPZGhhd1BtUGxudnNsRXJDZTVGVlA4SVotYUo5VDJZS2FVTk1SMFFnb3dXTThVX3NXSWpoTWVUdw?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "大阪府",
+   "search_prefs": "福岡県",
+   "scope": "regional",
+   "id": 59
   },
   {
    "date": "2026-12-03",
@@ -85,7 +721,7 @@
    "prefs": "大阪府",
    "search_prefs": "大阪府",
    "scope": "regional",
-   "id": 7
+   "id": 60
   },
   {
    "date": "2026-12-03",
@@ -95,9 +731,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "",
-   "search_prefs": "青森県・宮城県・秋田県・静岡県・大阪府・和歌山県・鳥取県・島根県・沖縄県",
+   "search_prefs": "鳥取県・島根県",
    "scope": "regional",
-   "id": 8
+   "id": 61
   },
   {
    "date": "2026-12-03",
@@ -107,9 +743,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "",
-   "search_prefs": "東京都",
-   "scope": "regional",
-   "id": 9
+   "search_prefs": "",
+   "scope": "national",
+   "id": 62
   },
   {
    "date": "2026-12-03",
@@ -119,9 +755,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "",
-   "search_prefs": "栃木県・東京都",
-   "scope": "regional",
-   "id": 10
+   "search_prefs": "",
+   "scope": "national",
+   "id": 63
   },
   {
    "date": "2026-12-03",
@@ -133,7 +769,19 @@
    "prefs": "長野県",
    "search_prefs": "長野県",
    "scope": "regional",
-   "id": 11
+   "id": 64
+  },
+  {
+   "date": "2026-12-03",
+   "title": "キャラクター×トラベルのセレクトショップ「キャラトラステーション成田空港店」が2026年12月11日（金）オープン！",
+   "source": "ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rdWNVWklrNE1rWXg5b3dyNDRqcTJZNzFPR3F5YVR6S3JkVXhUZXcwOW1NYTR2V3VTeHFFTUFuUWFJUWwxWFZoaGQ4X0lCVnEtRzFDeDV5bUk3bDJ4Q1F4TWdxSndadm03?oc=5",
+   "sentiment": null,
+   "category": "航空",
+   "prefs": "",
+   "search_prefs": "千葉県",
+   "scope": "regional",
+   "id": 65
   },
   {
    "date": "2026-12-03",
@@ -143,9 +791,21 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "",
-   "search_prefs": "山形県・福井県・和歌山県・島根県・徳島県・愛媛県",
+   "search_prefs": "山形県・福井県・和歌山県・徳島県・愛媛県",
    "scope": "regional",
-   "id": 12
+   "id": 66
+  },
+  {
+   "date": "2026-12-03",
+   "title": "画像7 / 7＞連載第11回「大阪インバウンド最前線」昔は電化製品…。今は何が売れる？ドン・キホーテ 山藤育弘さんインタビュー",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6MEN1OGJUcThpNjZVbmhHeEplZmtNb3RCYXIwNHFlbkthT0todU9PYWxyM29rekhWMm9RMmZlU1M2dkxES3VscWtDcFg0dGhxbUlVZ2FfQ1BJU3RRSFZ5OW04NXBiTXNpdy1kT1liU21TSlJNMEtpVnFuaw?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "大阪府",
+   "search_prefs": "神奈川県・愛知県",
+   "scope": "regional",
+   "id": 67
   },
   {
    "date": "2026-12-03",
@@ -157,19 +817,7 @@
    "prefs": "",
    "search_prefs": "",
    "scope": "national",
-   "id": 13
-  },
-  {
-   "date": "2026-12-03",
-   "title": "画像1 / 2＞連載第14回「大阪インバウンド最前線」大阪の観光を牽引する「ユニバーサル・スタジオ・ジャパン」人気の秘密に迫る！",
-   "source": "ウォーカープラス",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tNHFwUWNKSGVoamd2eDVOWWVKX2wtM1JsMkFYUU5vaDRDRWtZMzlPZHlKbGRTOXpya1hMQ29WbTRpVUZ4WnJDd0hSVVRDUHdpdkJkUGh5WGREYWpnOXQxc2czVEN2NHlXT0xCZXJRWGdfZl9Ka09xdEJsRQ?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "大阪府",
-   "search_prefs": "神奈川県",
-   "scope": "regional",
-   "id": 14
+   "id": 68
   },
   {
    "date": "2026-12-03",
@@ -181,7 +829,7 @@
    "prefs": "山口県",
    "search_prefs": "山口県",
    "scope": "regional",
-   "id": 15
+   "id": 69
   },
   {
    "date": "2026-12-03",
@@ -191,9 +839,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "大阪府",
-   "search_prefs": "愛知県・福岡県",
+   "search_prefs": "愛知県",
    "scope": "regional",
-   "id": 16
+   "id": 70
   },
   {
    "date": "2026-12-03",
@@ -205,43 +853,7 @@
    "prefs": "",
    "search_prefs": "千葉県",
    "scope": "regional",
-   "id": 17
-  },
-  {
-   "date": "2026-12-03",
-   "title": "世界自然遺産登録で観光客増加　網野子トンネルで防災訓練　鹿児島",
-   "source": "ｄメニューニュース",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdnZVNm50ZGVPbjFlOU5WTmhKbnRBVDN1UlY2a2tfMjlDekwwaDRLNlZ4OC1QQ3ZYZTZqVnVRQUZUQ2hsZ2NPR3BMZnRGR3BXTjJSU3RQa0VHTWo3MDhPeDJSUDVQM2Vyei1QMmJycldXcjU5dE9raHlkVmdWRmFoVmxVazBkYXp5TFpKN2t0ONIBggFBVV95cUxQdXJBN2Zadm11Z0xmeTc2SnlPc1JKVjNVXzhSMWQ3Q3dUaWhVZ0ktaGNGeVRLTUVueGJqS2k4Vi1ldlNlZ3NLMEpma2VOSlJJU04zOXFtdGtoSFBfOXFxNnMtNFFCbTg2cFMtcVM0cWlCYTRaVm4xUncwRGdKSmJFdGZn?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "鹿児島県",
-   "search_prefs": "佐賀県・鹿児島県",
-   "scope": "regional",
-   "id": 18
-  },
-  {
-   "date": "2026-12-03",
-   "title": "インタセクト、訪日中国人旅行者調査＞訪日予定の中国人旅行者の約半数（51％）が、混雑回避に「事前予約」を取り入れたい",
-   "source": "ニコニコニュース",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GdGNXb1dmSUhIVWlTQmxSdDI4akRlT2dLeHhwejNsQXZSMGxXX0JwcVBLMHdvMEdXV0ZFN2Z5WmJRSHVObm5PdHVaQzNMQ2hGZk05NXJ2OF9jYWVvaHp2cXJGZG44Vmc1?oc=5",
-   "sentiment": null,
-   "category": "オーバーツーリズム",
-   "prefs": "",
-   "search_prefs": "東京都",
-   "scope": "regional",
-   "id": 19
-  },
-  {
-   "date": "2026-12-03",
-   "title": "１２月２日、紅葉が美しい宇治の観光エリアを訪れました！観光客の方々もうっとり【京都府宇治市】",
-   "source": "ALCO 宇治・城陽",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FSVB3NGk3V2pra0NKbUMyRzFHZHdERkt2RTZiaXVsbU9qX3ZkYVRMSFBOWGpFYXVXcVhwRkQyU3hLS3ItR3k5N0t0RDZwZw?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "京都府",
-   "search_prefs": "京都府",
-   "scope": "regional",
-   "id": 20
+   "id": 71
   },
   {
    "date": "2026-12-03",
@@ -253,7 +865,7 @@
    "prefs": "",
    "search_prefs": "山口県",
    "scope": "regional",
-   "id": 21
+   "id": 72
   },
   {
    "date": "2026-12-03",
@@ -265,19 +877,19 @@
    "prefs": "福島県",
    "search_prefs": "秋田県・福島県・栃木県・埼玉県・長野県・愛知県・滋賀県・鹿児島県",
    "scope": "regional",
-   "id": 22
+   "id": 73
   },
   {
    "date": "2026-12-03",
-   "title": "「Tabinaka Summit Connect TOKYO 2026」開催レポート／訪日観光の「質」を高める最前線カンファレンス、大盛況のうちに閉幕",
-   "source": "ニコニコニュース",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAydWxLMjFEUEdaY0ROMms0TERiU0VwWWRoZXZ5OGlLU3NGNnJrY3JnTnpweWw0NXA4MUlCT3BvZ2E0NkNRMWJMMDAtaURQaHpvV3BTTDExdm5zT3JWQ1hxXzlocFdyVW5m?oc=5",
+   "title": "【12/14開催】インバウンド人気ホテルランキング2年連続全国1位！ ホテルプラザオーサカが実践する、訪日客に「選ばれる仕組み」",
+   "source": "PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NVjhYUzBOQXdQelVfODVnZXlqNllMYWEyemJVZjNHQW5PVVBaM0RIWGZIQWRHSjU5QnQ2Zm1MaHk4M2llcE13dnB4eDRHTkpBcUxjY0wxaWtoMDFWUmtEczJQdEI3allvRGc?oc=5",
    "sentiment": null,
-   "category": "その他",
+   "category": "宿泊",
    "prefs": "",
-   "search_prefs": "和歌山県・愛媛県",
+   "search_prefs": "徳島県",
    "scope": "regional",
-   "id": 23
+   "id": 74
   },
   {
    "date": "2026-12-03",
@@ -289,31 +901,7 @@
    "prefs": "",
    "search_prefs": "大阪府・兵庫県",
    "scope": "regional",
-   "id": 24
-  },
-  {
-   "date": "2026-12-03",
-   "title": "【12/14開催】インバウンド人気ホテルランキング2年連続全国1位！ ホテルプラザオーサカが実践する、訪日客に「選ばれる仕組み」",
-   "source": "Infoseek",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84NWctRkwtcC1NSUx1anVRR2R2Z0w3RDlQdFJhZk9ULUdOZFZfZHlqWUEwMl80MjY2aHdXV3NmdzJWZHQ2ZWJybEE3aXAyNm9RMWtpQ2hYRDJ2UG5YYXV2c01JVDVOdERHdUtRZm5ZZjVKUQ?oc=5",
-   "sentiment": null,
-   "category": "宿泊",
-   "prefs": "",
-   "search_prefs": "大阪府・徳島県",
-   "scope": "regional",
-   "id": 25
-  },
-  {
-   "date": "2026-12-03",
-   "title": "「インバウンドに人気の日本の商店街／通りランキング」で愛知県常滑市「やきもの散歩道」が全国1位！インバウンド滞在数が前年比2.49倍に",
-   "source": "Excite エキサイト",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zcTJQWEUtbXVJV3pVQmY3ZFprU01uVU0ySDlyNjJ3bk16WGpQMDdERXpCY1VkXzZ1Vl90UENaQ3h1UVpfcEZ3T0QtVy1NeU1HVmdHelpIQkRoY0hLN0MwUzdTNW5rTTlDbUVxczZtTFhFdEp1UlE?oc=5",
-   "sentiment": null,
-   "category": "統計",
-   "prefs": "愛知県",
-   "search_prefs": "山梨県",
-   "scope": "regional",
-   "id": 26
+   "id": 75
   },
   {
    "date": "2026-12-03",
@@ -323,9 +911,9 @@
    "sentiment": null,
    "category": "統計",
    "prefs": "青森県・秋田県・島根県",
-   "search_prefs": "青森県・秋田県・島根県",
+   "search_prefs": "青森県・秋田県・島根県・沖縄県",
    "scope": "regional",
-   "id": 27
+   "id": 76
   },
   {
    "date": "2026-12-03",
@@ -337,7 +925,7 @@
    "prefs": "",
    "search_prefs": "",
    "scope": "national",
-   "id": 28
+   "id": 77
   },
   {
    "date": "2026-12-03",
@@ -347,9 +935,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "大阪府",
-   "search_prefs": "愛知県・岡山県・福岡県",
+   "search_prefs": "高知県",
    "scope": "regional",
-   "id": 29
+   "id": 78
   },
   {
    "date": "2026-12-03",
@@ -361,19 +949,7 @@
    "prefs": "",
    "search_prefs": "福井県",
    "scope": "regional",
-   "id": 30
-  },
-  {
-   "date": "2026-12-03",
-   "title": "東北へ再び観光客を！ 古瀬絵理が東北観光をアピール",
-   "source": "ウォーカープラス",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BZGRRdTgyeVdJQ1duWnpYR19WSUJZNnZpcTNvX1Q0N09VMlM2endkTGZSYm5HTFg0S2piek9TWHNKRlFoUXVUaFQ0Qnd5blhvMUFmZjFiSS1RWDMxMGg4WWFhRUppWUtw?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "愛知県・福岡県",
-   "scope": "regional",
-   "id": 31
+   "id": 79
   },
   {
    "date": "2026-12-03",
@@ -385,19 +961,7 @@
    "prefs": "",
    "search_prefs": "福井県",
    "scope": "regional",
-   "id": 32
-  },
-  {
-   "date": "2026-12-03",
-   "title": "新千歳空港５０便以上が欠航「滑らない靴を買いました」大雪の影響…観光客も困惑 道内広い範囲で雪",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EclR5cTRaMlo0cExzczZtVzFlOU5Ob3paY3BtT0M4VXFSWFN3X1JmdGpIT183OG40Qy1ENEJaa2lrNXRjeGl6clBPMlBkQUpELW42SDA2R0NhZ0p3SFpQNnBFSC11dkMzYkZOMDc0ZVRDNGxhN0FmQ1poWEN1NGs?oc=5",
-   "sentiment": null,
-   "category": "航空",
-   "prefs": "",
-   "search_prefs": "北海道",
-   "scope": "regional",
-   "id": 33
+   "id": 80
   },
   {
    "date": "2026-12-03",
@@ -407,21 +971,33 @@
    "sentiment": null,
    "category": "統計",
    "prefs": "",
-   "search_prefs": "宮城県・京都府・愛媛県",
+   "search_prefs": "京都府・愛媛県",
    "scope": "regional",
-   "id": 34
+   "id": 81
   },
   {
    "date": "2026-12-03",
-   "title": "【最新速報】九州ふっこう応援割まとめ！予約開始日・クーポン配布状況・対象ホテル",
-   "source": "トラベラーズナビ",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EN1p0MlF3SmFsQjQ3QWJYVkt5b0E5dEl3azRCdl9DSVh3akF0cmhuMF9oMWEwUldYaGlFdWo5Rl9WUFJXUi03dWxQZTIwYl9kd3gtNmMtV0ZBVUlW?oc=5",
+   "title": "「楽天トラベル」、年末年始の旅行動向を発表：時事ドットコム",
+   "source": "時事ドットコム",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kSW9QRlNDYmJRWUhmNjZ6YVNmcHBqM3N6WTRnbTI1UHd6N3RvTG5NbF9lZS1lT2NDSUNtNVV2NjdWR3l3VHFJS01DSjNMSTR1RzRMb1dOTXJGY2VoZml6SWNSazliQ1Z2TWRj?oc=5",
    "sentiment": null,
-   "category": "宿泊",
+   "category": "その他",
    "prefs": "",
-   "search_prefs": "山口県・大分県・鹿児島県",
+   "search_prefs": "青森県・静岡県・沖縄県",
    "scope": "regional",
-   "id": 35
+   "id": 82
+  },
+  {
+   "date": "2026-12-03",
+   "title": "「都道府県魅力度ランキング2026」１位は北海道。大阪府・長崎県が躍進。新潟、宮城、高知各県が魅力度とともに観光意欲も上昇 （地域ブランド調査2026より）",
+   "source": "地域ブランドNEWS",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1EZGk4bkVKOHFtcE5lZlU3eUFuWHAyTVRjY19vSmc0N0ZHa1p3cFM5NmhBQ0czVVoyNnZ1ajRFd1RNbWQ1RkRERkJXaw?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "北海道・宮城県・新潟県・大阪府・高知県・長崎県",
+   "search_prefs": "宮城県・茨城県・新潟県・高知県",
+   "scope": "regional",
+   "id": 83
   },
   {
    "date": "2026-12-03",
@@ -431,9 +1007,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "",
-   "search_prefs": "愛知県",
-   "scope": "regional",
-   "id": 36
+   "search_prefs": "",
+   "scope": "national",
+   "id": 84
   },
   {
    "date": "2026-12-03",
@@ -443,9 +1019,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "東京都",
-   "search_prefs": "東京都",
+   "search_prefs": "",
    "scope": "regional",
-   "id": 37
+   "id": 85
   },
   {
    "date": "2026-12-03",
@@ -455,21 +1031,9 @@
    "sentiment": null,
    "category": "体験",
    "prefs": "栃木県",
-   "search_prefs": "栃木県・熊本県",
+   "search_prefs": "栃木県・山梨県",
    "scope": "regional",
-   "id": 38
-  },
-  {
-   "date": "2026-12-03",
-   "title": "ＡＮＡホテル岡山、来年１月から改装 ツインルーム増やし訪日客対応",
-   "source": "山陽新聞",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NUlUxTmlVZFdkUFctTVFNNVowTV9WVmIwb3NSNkR2VTFLYmc5SGRsVHJHVmZMU05UWUE1LTlfVjhNejczVGMxQ243eUgyTzZ4WlE?oc=5",
-   "sentiment": null,
-   "category": "宿泊",
-   "prefs": "岡山県",
-   "search_prefs": "",
-   "scope": "regional",
-   "id": 39
+   "id": 86
   },
   {
    "date": "2026-12-03",
@@ -481,7 +1045,7 @@
    "prefs": "和歌山県",
    "search_prefs": "和歌山県",
    "scope": "regional",
-   "id": 40
+   "id": 87
   },
   {
    "date": "2026-12-03",
@@ -493,7 +1057,7 @@
    "prefs": "",
    "search_prefs": "",
    "scope": "national",
-   "id": 41
+   "id": 88
   },
   {
    "date": "2026-12-03",
@@ -505,7 +1069,7 @@
    "prefs": "",
    "search_prefs": "",
    "scope": "national",
-   "id": 42
+   "id": 89
   },
   {
    "date": "2026-12-03",
@@ -515,9 +1079,33 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "東京都",
-   "search_prefs": "東京都",
+   "search_prefs": "",
    "scope": "regional",
-   "id": 43
+   "id": 90
+  },
+  {
+   "date": "2026-12-03",
+   "title": "訪日外国人旅行者653人調査、東京観光・お土産トレンド大賞2026",
+   "source": "Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8xa3dMZUQtZ0RJUDhiOTh0N3dzVzFISEM5cEZXMHRZa19Ia1pDQWg4Q3pUWGZISFFCWjRTeGF2R1VCRm10VWJN?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "東京都",
+   "search_prefs": "",
+   "scope": "regional",
+   "id": 91
+  },
+  {
+   "date": "2026-12-03",
+   "title": "年間約4,000人の訪日外国人旅行者の声を聞くyouknowmeが選定『訪日外国人旅行者の東京観光・お土産トレンド大賞2026』を発表 (2026年12月3日掲載)",
+   "source": "ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yeDRlRmRrZDNNVm1QMDc5U3VmZU1zSG1yWXdNdDgyOTBjVzF2MFdCcW5UdEJ4M1JyaUJmUjQ4dUNZVjM4NWJUMVI5Q2xQdG5ueFBZTWZDVzJFZVNFdGVEOWlR?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "東京都",
+   "search_prefs": "",
+   "scope": "regional",
+   "id": 92
   },
   {
    "date": "2026-12-03",
@@ -527,9 +1115,21 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "",
-   "search_prefs": "京都府",
+   "search_prefs": "滋賀県・京都府",
    "scope": "regional",
-   "id": 44
+   "id": 93
+  },
+  {
+   "date": "2026-12-03",
+   "title": "「Tabinaka Summit Connect TOKYO 2026」開催レポート／訪日観光の「質」を高める最前線カンファレンス、大盛況のうちに閉幕",
+   "source": "愛媛新聞",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByaDZacHhYRDFJWXpUN3d0d0d2X251NWtiZm1rWkU1dmFnUlFfYWtfOWhkdTg5UjZ6c3V2WnVsOEthV0RqczB1TWxDMllVZGdyYkN6aUFuSnI2QWRO?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "和歌山県・愛媛県",
+   "scope": "regional",
+   "id": 94
   },
   {
    "date": "2026-12-03",
@@ -539,9 +1139,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "",
-   "search_prefs": "青森県・秋田県・千葉県・静岡県・島根県・沖縄県",
+   "search_prefs": "青森県・千葉県・静岡県・島根県・沖縄県",
    "scope": "regional",
-   "id": 45
+   "id": 95
   },
   {
    "date": "2026-12-03",
@@ -551,9 +1151,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "",
-   "search_prefs": "千葉県・神奈川県・石川県・山梨県・岡山県・大分県",
+   "search_prefs": "千葉県・石川県・山梨県・岡山県",
    "scope": "regional",
-   "id": 46
+   "id": 96
   },
   {
    "date": "2026-12-03",
@@ -563,9 +1163,9 @@
    "sentiment": null,
    "category": "宿泊",
    "prefs": "東京都",
-   "search_prefs": "山梨県・岡山県・大分県",
+   "search_prefs": "岡山県",
    "scope": "regional",
-   "id": 47
+   "id": 97
   },
   {
    "date": "2026-12-03",
@@ -575,9 +1175,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "",
-   "search_prefs": "岩手県・秋田県・山形県・福島県・栃木県・埼玉県・長野県・滋賀県",
+   "search_prefs": "岩手県・埼玉県・長野県・滋賀県",
    "scope": "regional",
-   "id": 48
+   "id": 98
   },
   {
    "date": "2026-12-03",
@@ -587,33 +1187,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "",
-   "search_prefs": "岩手県・秋田県・山形県・福島県・埼玉県・長野県・滋賀県",
+   "search_prefs": "岩手県・埼玉県・滋賀県",
    "scope": "regional",
-   "id": 49
-  },
-  {
-   "date": "2026-12-03",
-   "title": "外国人観光客は、GTouristを通じてGCashを利用し、地元住民のように支払いをすることが可能に GCash",
-   "source": "新潟日報",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mNDVDR1lTU2dmQlpzTHhtdlRkTVExeVBMbWlUOHFYcFhfakZfMG5sYUVNS1NncWt3SkVtOEM1dS0yMHpUanVKdFh1NXktMmxLalFzNEU0VEtUVTR4OFE?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "新潟県",
-   "scope": "regional",
-   "id": 50
-  },
-  {
-   "date": "2026-12-03",
-   "title": "【観光誘客の強化と交流人口の拡大へ】岡山県瀬戸内市が地域おこし協力隊を新たに任命[岡山県瀬戸内市]",
-   "source": "ニコニコニュース",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYMzV1U3pjRDFOcXBxaHgyRU5HZFNvb1VQV2FKVEdFRW5SNmwxUlItR1JhcGwyTDJhckVoSXpHWWdhQlh1NTZ5WUxSb3RoQ01kNGxpR2ZBZ2hxREZMQWFKODZYdkVRLVhy?oc=5",
-   "sentiment": null,
-   "category": "プロモーション",
-   "prefs": "岡山県",
-   "search_prefs": "岡山県",
-   "scope": "regional",
-   "id": 51
+   "id": 99
   },
   {
    "date": "2026-12-03",
@@ -625,7 +1201,7 @@
    "prefs": "広島県",
    "search_prefs": "広島県",
    "scope": "regional",
-   "id": 52
+   "id": 100
   },
   {
    "date": "2026-12-03",
@@ -637,7 +1213,7 @@
    "prefs": "",
    "search_prefs": "",
    "scope": "national",
-   "id": 53
+   "id": 101
   },
   {
    "date": "2026-12-03",
@@ -649,7 +1225,7 @@
    "prefs": "",
    "search_prefs": "",
    "scope": "national",
-   "id": 54
+   "id": 102
   },
   {
    "date": "2026-12-03",
@@ -661,31 +1237,19 @@
    "prefs": "三重県",
    "search_prefs": "三重県",
    "scope": "regional",
-   "id": 55
+   "id": 103
   },
   {
    "date": "2026-12-03",
-   "title": "＜インタセクト、訪日中国人旅行者調査＞訪日予定の中国人旅行者の約半数（51％）が、混雑回避に「事前予約」を取り入れたいと回答",
-   "source": "AGARA 紀伊民報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RMGpzLWVPODVYQ21ickRoSkE2empEb2JzcEw3alNJamxGNHVrWDJKNXVJOFE1MlI2VndkTElZSGhyTk9WT25WSmhiQkY4UVU?oc=5",
+   "title": "広島駅徒歩4分、最大259名が滞在可能な都市型ホステル「GRAND HOSTEL LDK 広島」12月15日開業 インバウンドをはじめ、一人旅からグループ旅行まで、多様な旅のスタイルに対応",
+   "source": "山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CMC1mQzMxYk5Pcno0U0hBZ1hMUjdjNlhJaEEtYzhOZ2t4bjRHaVczeks4VV9JTmVqUkt6blpTRzhVZ0F2Q2ltT3JndjV2RllTTm1yLWtHRWxUek5WYU1aeGIyOGJyQVN5YkU1NGNjeDc?oc=5",
    "sentiment": null,
-   "category": "オーバーツーリズム",
-   "prefs": "",
-   "search_prefs": "和歌山県・沖縄県",
+   "category": "宿泊",
+   "prefs": "広島県",
+   "search_prefs": "広島県",
    "scope": "regional",
-   "id": 56
-  },
-  {
-   "date": "2026-12-03",
-   "title": "ペンギントレード、BtoBオークションと訪日客向け店舗の拡大に向けてシリーズBラウンドで総額約25億円の資金調達を実施",
-   "source": "ニコニコニュース",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaY29XWkNCdDRPemxtT2ItNkJsVURVZW9HMGRmNmpsMHFaUjhCZGZsMzdGR1VKREtUNE5SZXZjRXlFWGhwVGNLckJZTFJJVTBHM3NGMGdqd2FEWVd2RlpMQVhyTXdzTlBH?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "",
-   "scope": "national",
-   "id": 57
+   "id": 104
   },
   {
    "date": "2026-12-03",
@@ -697,7 +1261,7 @@
    "prefs": "東京都",
    "search_prefs": "",
    "scope": "regional",
-   "id": 58
+   "id": 105
   },
   {
    "date": "2026-12-03",
@@ -709,7 +1273,7 @@
    "prefs": "",
    "search_prefs": "石川県",
    "scope": "regional",
-   "id": 59
+   "id": 106
   },
   {
    "date": "2026-12-03",
@@ -719,21 +1283,21 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "香川県",
-   "search_prefs": "茨城県・三重県・奈良県・岡山県・香川県",
+   "search_prefs": "三重県・奈良県・香川県",
    "scope": "regional",
-   "id": 60
+   "id": 107
   },
   {
    "date": "2026-12-03",
-   "title": "瀬戸内市、観光インテグレーターに地域おこし協力隊2名を任命",
-   "source": "Dellows News",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9CRVVvcURpaDJrdWhrbzhjYTN5STFRNzlSSHFNczh0WVZyZTQtZnZwVE14MTJGZWctUGZtZUpSR3R4SzRqOGo4?oc=5",
+   "title": "ディズニーシーにもカプセルトイ専門店、訪日客も夢中の2000億円市場",
+   "source": "TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDVno2RUFtUlZ2OHBYUnRObWxTTEJLa05pc0VXSTgxeHVxOGR1bkFsQlNualZZRTZXSDAwMG5YVG5xVUM0WjRJUzFIcUpLS0RjTGFWd1FxbE5YZEFLOGR4VXZWNkZMcGc?oc=5",
    "sentiment": null,
    "category": "その他",
    "prefs": "",
-   "search_prefs": "岡山県",
-   "scope": "regional",
-   "id": 61
+   "search_prefs": "",
+   "scope": "national",
+   "id": 108
   },
   {
    "date": "2026-12-03",
@@ -745,19 +1309,31 @@
    "prefs": "",
    "search_prefs": "宮城県",
    "scope": "regional",
-   "id": 62
+   "id": 109
   },
   {
    "date": "2026-12-03",
-   "title": "浮世絵風イラストのポスター 訪日客にマナー啓発 札幌市営地下鉄：まなぶんデジタル by 北海道新聞",
-   "source": "北海道新聞デジタル",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHT2RscWF0eW9oMnI5M1BCMzFPTEhjTUpfMTdNZEw5djRkUzY3SnFHUnRMU2wwZmZJdVdIblJuUnZueHFCX0ozUTN5dW5RN3o1M0NrcUpWcUkyZw?oc=5",
+   "title": "2027年アジアの旅行者に見る5大トレンド、海外旅行意欲が高まりAI活用も拡大ーAgoda調査",
+   "source": "やまとごころ.jp",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LY0w5R2tKa01QM1ZEeVFDYXBoN2sxYXhHX24zZXdtX3I2blpNMHlJLWZ2WUN5MmFWSGZlY1pHallUOWFidTZ3VVhJa2NiaC1DVlhTOEpR?oc=5",
    "sentiment": null,
-   "category": "オーバーツーリズム",
-   "prefs": "北海道",
-   "search_prefs": "北海道",
-   "scope": "regional",
-   "id": 63
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "",
+   "scope": "national",
+   "id": 110
+  },
+  {
+   "date": "2026-12-03",
+   "title": "ペンギントレード、BtoBオークションと訪日客向け店舗の拡大に向けてシリーズBラウンドで総額約25億円の資金調達を実施",
+   "source": "PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PU0J5allwNlpSZlc2dmJOaFpENVRpNmhXT1dpWnZubHBkZkZzTGtFLXRfWkFXTm5NUjYySm80VUM3LUVTNTlYc0cwYi1kZzUzaWhHN0RuTnAwUmh5NlVzZHY2MjRqU3I2Znc?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "",
+   "scope": "national",
+   "id": 111
   },
   {
    "date": "2026-12-03",
@@ -769,19 +1345,7 @@
    "prefs": "",
    "search_prefs": "",
    "scope": "national",
-   "id": 64
-  },
-  {
-   "date": "2026-12-03",
-   "title": "初日は“道の駅”に停める観光バスも…白川郷で「大型バスの駐車場完全予約制」開始 オーバーツーリズム対策の効果見定め",
-   "source": "au Webポータル",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hRS00cWhVdkY0LW03eHRhX2pNeHcxS0t6UDdlb1hseklBa25aZG5nd0dmbjR2TzZNQXFWZkg4bXk4b2QzOXptVzFRY090SzFWOHEweml1V2ZVeGt1NGdiMmY1eWhDZmtwTjBrUVlR?oc=5",
-   "sentiment": null,
-   "category": "オーバーツーリズム",
-   "prefs": "",
-   "search_prefs": "岐阜県・京都府",
-   "scope": "regional",
-   "id": 65
+   "id": 112
   },
   {
    "date": "2026-12-03",
@@ -793,19 +1357,19 @@
    "prefs": "",
    "search_prefs": "",
    "scope": "national",
-   "id": 66
+   "id": 113
   },
   {
    "date": "2026-12-03",
-   "title": "被災の熊本城、きのう13日に開園 観光客でにぎわう現地の様子が公開される「朝早くから多くの皆さまにお越しいただき…」 報告に全国から応援の声【令和8年熊本地震】",
-   "source": "山陽新聞",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWllzVzhTU3hNYmN2dy1QVXR6bXgwQ2t4cjg4TlVPdlY4dHY4OFZVU3RFbXpsSlNOLTAzWXVtVzVFWTA0MV9oMnRRQmFUeG9tMlVMaHRNekVpM2U4XzlQODgxS2pSMmlGNHpXUzl5OXdkOGQ3ckNZR2xlc05Bdkc2Vm01VENVTm5EQm9xM3NhdVNiblV5azNtdG9YUGpPM0ZIOVlxV1BhaEllRGJZNjBQREVzdU9SRFVuNGU3YkpJQ2toTEtOWmkyTEJiTkRiX0RRa0xVbGQ4dWQxTFJIeV9oNzVvemx2LXRHTWROQnRSeHJwZUFiOFJ4RFN3?oc=5",
+   "title": "初日は“道の駅”に停める観光バスも…白川郷で「大型バスの駐車場完全予約制」開始 オーバーツーリズム対策の効果見定め",
+   "source": "Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SUlJ3MXNkckRSU21valFodjRzajg0VFMzZDRuMHRmckREYXZuNUhQMTlqYXRtZ2ljak9zeVNqekNhQ0VSdmtfVzZhU3RoQ1pkMENLMUpRcU5xMHdxUzZyWTFZV0JRYldwNXdoYVBqSjVjaGs?oc=5",
    "sentiment": null,
-   "category": "安全",
-   "prefs": "熊本県",
-   "search_prefs": "熊本県",
+   "category": "オーバーツーリズム",
+   "prefs": "",
+   "search_prefs": "岐阜県",
    "scope": "regional",
-   "id": 67
+   "id": 114
   },
   {
    "date": "2026-12-03",
@@ -817,19 +1381,7 @@
    "prefs": "高知県",
    "search_prefs": "高知県",
    "scope": "regional",
-   "id": 68
-  },
-  {
-   "date": "2026-12-03",
-   "title": "「お堅い県庁」をもっと身近に。奈良県庁に広報担当VTuber「奈々鹿（ナナカ）」の来庁記念スタンプが登場！インバウンド",
-   "source": "ニコニコニュース",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Oc2xxN01QR2NfVUhXYy1UMkRnckNhTWltNkUtVlp3dlBHMkluNUJ5TW81YmNOS0RBYTZhU0VXM3RzbVNzeUJNd2h4UkFLNUlXanlkZmdzWXg4UkcwTkM2TGRISEdXZWtyZzYwNVdMa3hPeWllcDZpZQ?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "奈良県",
-   "search_prefs": "広島県",
-   "scope": "regional",
-   "id": 69
+   "id": 115
   },
   {
    "date": "2026-12-03",
@@ -839,9 +1391,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "大分県",
-   "search_prefs": "山形県・神奈川県・新潟県・岐阜県・三重県・兵庫県・山口県・徳島県・熊本県・大分県・宮崎県",
+   "search_prefs": "宮城県・茨城県・新潟県・岐阜県・三重県・兵庫県・岡山県・山口県・徳島県・熊本県・鹿児島県",
    "scope": "regional",
-   "id": 70
+   "id": 116
   },
   {
    "date": "2026-12-03",
@@ -853,7 +1405,7 @@
    "prefs": "三重県",
    "search_prefs": "三重県",
    "scope": "regional",
-   "id": 71
+   "id": 117
   },
   {
    "date": "2026-12-03",
@@ -865,79 +1417,19 @@
    "prefs": "香川県",
    "search_prefs": "鳥取県",
    "scope": "regional",
-   "id": 72
-  },
-  {
-   "date": "2026-12-03",
-   "title": "紅葉見頃の高尾山に観光客殺到 ケーブルカー大行列、登山道はすれ違うのも…",
-   "source": "ABEMA",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wV2hKYWNHTWtmRlZ5VVYtb2YyRk1RWjM4N1dXQkI5RFEwNkh6NFRfQkRtMFhINTZpSTh1T2ZfZm05bEVSQkdEYzMwQV9qemJURU1oRXA3TkdIeUk?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "熊本県",
-   "scope": "regional",
-   "id": 73
-  },
-  {
-   "date": "2026-12-03",
-   "title": "画像6 / 16＞訪日外国人旅行者で賑わう大阪・難波に西日本初の体験型「キットカットショコラトリー」オープン！ インバウンド向けチケットカウンターも",
-   "source": "ウォーカープラス",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PNTExdktybHdfRWVyVUttYWdYcGtEQk5keF8xa2Qwd2lEMkNhYk4welJpQjA4SkJfVEZGeER4enlnenpBbnExcGhBUzF1NmRoTnVEdGUwaDJwbEpUVnhDQm05NDNsbXFfdkE?oc=5",
-   "sentiment": null,
-   "category": "体験",
-   "prefs": "大阪府",
-   "search_prefs": "福岡県",
-   "scope": "regional",
-   "id": 74
-  },
-  {
-   "date": "2026-12-03",
-   "title": "訪日外国人の対応を強化！「ドン・キホーテ道頓堀御堂筋店」がオープン",
-   "source": "ウォーカープラス",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SM0pzQlNNdVdJQVR0NlRhRmdwaUxIVG54YnZQVzA0WWlhOFB0UzRVeGdUR0tUTktrbm8xRXVhNmQ1WXU1NEZ3d0ZsZ1BScFpKb195U0xlWWNpeHFiMnNUZ3FsMkVuMHZf?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "福岡県",
-   "scope": "regional",
-   "id": 75
-  },
-  {
-   "date": "2026-12-03",
-   "title": "画像4 / 7＞連載第11回「大阪インバウンド最前線」昔は電化製品…。今は何が売れる？ドン・キホーテ 山藤育弘さんインタビュー",
-   "source": "ウォーカープラス",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43aEhINDlQRVVISGZvOVFEZzdfREV6eUlCRVZERnRrLWlRZksybmwxckRmT3FoQVQ2U2tvWEJjMEJ5cFNLcjFLWnJSdWRvS0lNbjQyckxja0pSdU5zOEdSdjlIbWVldnJfUzRybkhNSzh4OTQtVDFCSzBOYw?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "大阪府",
-   "search_prefs": "神奈川県・福岡県",
-   "scope": "regional",
-   "id": 76
+   "id": 118
   },
   {
    "date": "2026-12-02",
-   "title": "「都道府県魅力度ランキング2026」１位は北海道。大阪府・長崎県が躍進。新潟、宮城、高知各県が魅力度とともに観光意欲も上昇 （地域ブランド調査2026より）",
-   "source": "地域ブランドNEWS",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1EZGk4bkVKOHFtcE5lZlU3eUFuWHAyTVRjY19vSmc0N0ZHa1p3cFM5NmhBQ0czVVoyNnZ1ajRFd1RNbWQ1RkRERkJXaw?oc=5",
+   "title": "【焦点リポート】岡山市中心部で新ホテル続々 訪日客狙い、既存施設は改装相次ぐ",
+   "source": "山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xUXIwRDFUb0JvVk1pUFd1bXVNWUdtbi1kV2hqLWdKa2ZiZnBFVDRCVE05VFFLTnFOdkEzRXh2Q2pPdEt3SnQ0VVBub01VQThQb1E5YWtGcjlhVml5V3Z1ZmlOdmw1a21hYklJX00zSllEeXg5Q1FB?oc=5",
    "sentiment": null,
-   "category": "その他",
-   "prefs": "北海道・宮城県・新潟県・大阪府・高知県・長崎県",
-   "search_prefs": "茨城県・群馬県",
+   "category": "宿泊",
+   "prefs": "岡山県",
+   "search_prefs": "岡山県",
    "scope": "regional",
-   "id": 77
-  },
-  {
-   "date": "2026-12-02",
-   "title": "東京初の「京都府観光案内所」がオープン！Skypeでディープな地元ガイドも",
-   "source": "ウォーカープラス",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLUWFKZ2FKb1BONm1rTmRvNm0zNEtQRjJKTFhrX3cwMk5XVU1HT3NzUmEwWnUtYWM3RHdjOEQ2cXp4U0tVX1lPN1JOX1kwSU9xU2VRQnBjRHozN3Yxekt5U2N0aVBoOG0tSXc?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "東京都・京都府",
-   "search_prefs": "京都府",
-   "scope": "regional",
-   "id": 78
+   "id": 119
   },
   {
    "date": "2026-12-02",
@@ -947,9 +1439,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "",
-   "search_prefs": "青森県・埼玉県",
+   "search_prefs": "青森県・埼玉県・香川県",
    "scope": "regional",
-   "id": 79
+   "id": 120
   },
   {
    "date": "2026-12-02",
@@ -961,7 +1453,7 @@
    "prefs": "山梨県",
    "search_prefs": "山梨県",
    "scope": "regional",
-   "id": 80
+   "id": 121
   },
   {
    "date": "2026-12-02",
@@ -971,9 +1463,9 @@
    "sentiment": null,
    "category": "オーバーツーリズム",
    "prefs": "山梨県",
-   "search_prefs": "岩手県・長崎県・鹿児島県",
+   "search_prefs": "岩手県・静岡県",
    "scope": "regional",
-   "id": 81
+   "id": 122
   },
   {
    "date": "2026-12-02",
@@ -985,19 +1477,19 @@
    "prefs": "山梨県",
    "search_prefs": "山梨県",
    "scope": "regional",
-   "id": 82
+   "id": 123
   },
   {
    "date": "2026-12-02",
-   "title": "「めっちゃカワイイ」“タヌキサンタ”がお出迎え！ 信楽駅前の巨大タヌキ像がクリスマス仕様に 観光客も大喜び",
-   "source": "FNNプライムオンライン",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zV0FyYTJmcE00bVVLdE5RM2lDT0liUHdsOUF3ZVMxRGRTMUQwM0VqMm42dWZDTWM0cmZhWEVQZW12bTNzVl9vSThmQ0NWdw?oc=5",
+   "title": "「めっちゃカワイイ」“タヌキサンタ”がお出迎え！ 信楽駅前の巨大タヌキ像がクリスマス仕様に 観光客も大喜び（関西テレビ）",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYVklucmRObmhBU1BwTDhGUEVSYjlMV3pwTU1ab2REZHNGQ2dUbDN6T0w4NmNGbjNrTzJrajFWbGtBTEtsaDV1dy15NGI0X0VkSWdUaTFUdWhwZHRsUzVHQ0FYV002ZDl5NHVsdVpkVmwtb3pzNnphVGllYVhmQkE?oc=5",
    "sentiment": null,
    "category": "その他",
    "prefs": "",
    "search_prefs": "滋賀県",
    "scope": "regional",
-   "id": 83
+   "id": 124
   },
   {
    "date": "2026-12-02",
@@ -1009,7 +1501,7 @@
    "prefs": "熊本県",
    "search_prefs": "熊本県・宮崎県",
    "scope": "regional",
-   "id": 84
+   "id": 125
   },
   {
    "date": "2026-12-02",
@@ -1021,7 +1513,19 @@
    "prefs": "愛媛県",
    "search_prefs": "愛媛県",
    "scope": "regional",
-   "id": 85
+   "id": 126
+  },
+  {
+   "date": "2026-12-02",
+   "title": "「美容室」でも「ヘッドスパ専門店」でもない。訪日客に日本の技術・作法・おもてなしを届けるインバウンド特化型ヘアサロン「Hugh」が谷根千エリアに誕生。五感で味わう体験型ヘッドスパを提供",
+   "source": "PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2c1NqOWxiWlV3eXBvRVZuY2xwWW51N3NQQXFOX0gxNHhNeUVtSDVqa1MtcnRPdHNqU3Q1Unc0U3F4NXdSRVJobVpJYXU3dDBKakJGajc4UHhvWFBWdGRITmJYZG1Cd29LV0E?oc=5",
+   "sentiment": null,
+   "category": "体験",
+   "prefs": "",
+   "search_prefs": "",
+   "scope": "national",
+   "id": 127
   },
   {
    "date": "2026-12-02",
@@ -1033,7 +1537,7 @@
    "prefs": "奈良県",
    "search_prefs": "",
    "scope": "regional",
-   "id": 86
+   "id": 128
   },
   {
    "date": "2026-12-02",
@@ -1045,19 +1549,7 @@
    "prefs": "",
    "search_prefs": "",
    "scope": "national",
-   "id": 87
-  },
-  {
-   "date": "2026-12-02",
-   "title": "｢1匹5円｣の不人気サカナ→観光客が押し寄せる｢幻の刺身｣に…高知の一部でしか食べられない｢激レア魚｣の正体",
-   "source": "PRESIDENT Online（プレジデントオンライン）",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yOGRHeDN2MmpFVGZ1RVN0RHZIYzFjbXlMSk9xcm1ZZEJhMzBEY2hoMzBtVUl5TXRuU0FWbXJZMERFY2xyeEplRm5NWWhFZm1RbFlDcQ?oc=5",
-   "sentiment": null,
-   "category": "体験",
-   "prefs": "高知県",
-   "search_prefs": "高知県",
-   "scope": "regional",
-   "id": 88
+   "id": 129
   },
   {
    "date": "2026-12-02",
@@ -1067,21 +1559,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "奈良県",
-   "search_prefs": "埼玉県・千葉県・奈良県・和歌山県",
+   "search_prefs": "奈良県",
    "scope": "regional",
-   "id": 89
-  },
-  {
-   "date": "2026-12-02",
-   "title": "ビーチにごみをポイ捨てした外国人観光客を呼び止め…オーストラリア人男性が取った行動に大きな反響",
-   "source": "ニューズウィーク日本版",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vUGZsVjdrQXJ6Yk5iaEt2RWZhQW5tVkFOV3N5N1ZtajVIS2d0cGhwakdyTUhWeVhLdXpnSWVCTF9mWGFqTHN3Sy1mQ3N6VlJuMVJQWk5ZVXdCQ0VrSnBPLUxwRlV0X00?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "",
-   "scope": "national",
-   "id": 90
+   "id": 130
   },
   {
    "date": "2026-12-02",
@@ -1093,7 +1573,7 @@
    "prefs": "",
    "search_prefs": "",
    "scope": "national",
-   "id": 91
+   "id": 131
   },
   {
    "date": "2026-12-02",
@@ -1105,7 +1585,7 @@
    "prefs": "",
    "search_prefs": "",
    "scope": "national",
-   "id": 92
+   "id": 132
   },
   {
    "date": "2026-12-02",
@@ -1117,19 +1597,7 @@
    "prefs": "東京都",
    "search_prefs": "群馬県",
    "scope": "regional",
-   "id": 93
-  },
-  {
-   "date": "2026-12-02",
-   "title": "シーネット、千葉県佐倉市と連携し観光DXを推進。「佐倉AI観光案内」と「まるごと佐倉マップ」、11月末の実証終了後も提供を継続",
-   "source": "PR TIMES",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KWFBYZUYydE1ES3pVTWlha19QT0dYWkhaU3lsTENheVJ6ZTcyRWFMRWxWMWpYNWgxNXhXMlFoQ2N3VWNMdlRMQzdjSld1eHZnQWtxQng5a0paUFcwTDg3VF94aExkS2ktQ0E?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "千葉県",
-   "search_prefs": "千葉県",
-   "scope": "regional",
-   "id": 94
+   "id": 133
   },
   {
    "date": "2026-12-02",
@@ -1141,19 +1609,7 @@
    "prefs": "",
    "search_prefs": "",
    "scope": "national",
-   "id": 95
-  },
-  {
-   "date": "2026-12-02",
-   "title": "JTBと久月、京都のセブン-イレブンで訪日客向け御朱印帳を販売",
-   "source": "ライブドアニュース",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41d2p0cFEwOVB4TDZZZjRILW5XTE9vOWN2NXlVWm1UcEhiZTlIYmNscnpOcjliYXdLRGVBb1VkXy16aVVzN2o3R3FPbEtHTkRDaVF6SXh6T3FXQURrQWRJ?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "京都府",
-   "search_prefs": "",
-   "scope": "regional",
-   "id": 96
+   "id": 134
   },
   {
    "date": "2026-12-02",
@@ -1163,21 +1619,9 @@
    "sentiment": null,
    "category": "統計",
    "prefs": "",
-   "search_prefs": "石川県・滋賀県・熊本県・鹿児島県",
+   "search_prefs": "石川県・熊本県・鹿児島県",
    "scope": "regional",
-   "id": 97
-  },
-  {
-   "date": "2026-12-02",
-   "title": "中国地方初進出の宿泊施設が報道陣に公開　インバウンド需要を取り込みへ",
-   "source": "Excite エキサイト",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94Mjh3T1dJdGg5TG1ZbHVYU1Y5YzF5czhkNnpFTUJCcV9JOHcxaENmOEJwYjZkbHR5SHpDQVl0eG8zM1NjZVhMU3JaRjljRzU1Z1k5Wl96c09USzhpeWswckNmUXViaVdWTXd5cmN3?oc=5",
-   "sentiment": null,
-   "category": "宿泊",
-   "prefs": "",
-   "search_prefs": "鳥取県・広島県・香川県・佐賀県",
-   "scope": "regional",
-   "id": 98
+   "id": 135
   },
   {
    "date": "2026-12-02",
@@ -1187,9 +1631,9 @@
    "sentiment": null,
    "category": "宿泊",
    "prefs": "広島県",
-   "search_prefs": "広島県",
+   "search_prefs": "",
    "scope": "regional",
-   "id": 99
+   "id": 136
   },
   {
    "date": "2026-12-02",
@@ -1201,7 +1645,31 @@
    "prefs": "",
    "search_prefs": "新潟県",
    "scope": "regional",
-   "id": 100
+   "id": 137
+  },
+  {
+   "date": "2026-12-02",
+   "title": "中国地方初進出の宿泊施設が報道陣に公開　インバウンド需要を取り込みへ",
+   "source": "ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxdV9EZ0o5OHZJLUNpQ0ZDX0IzV0pHTEdHZ0wwNnhScEQ0ZlYxcDBnLVJWc1U5c1JobkV2dGRqOGdCcFF6X19IQy1uNjZfSUNqbTk2T0ZpY0p4RTZ2OXlpUm5nU3NGMjhiVU0yQnJmVUZZTGMxS3FZREVPb9IBgAFBVV95cUxQNlU5dEJJMVF4SjdqTXliRlJxem4zdVUwMmFnSkNxNFZTX2M5V1JhM0hYWk1kVWNUZ0F3T3VJb1ZNSzJ4ZHNKRzJLMl9JTzVGbnAtZVpkTlhPZE1PcEZMMFNzNGNXRl9NUzk0ZDMtNmJSMFZjdmpTSDAwM001Z3hlTQ?oc=5",
+   "sentiment": null,
+   "category": "宿泊",
+   "prefs": "",
+   "search_prefs": "石川県・香川県",
+   "scope": "regional",
+   "id": 138
+  },
+  {
+   "date": "2026-12-02",
+   "title": "【速報】10月外国人宿泊数は1,627万人 9月は台湾・韓国が伸長【観光庁 宿泊旅行統計 2026年9月・10月】",
+   "source": "Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aM18yejU4N2FCNGpRVW01MGZpVEFieTJ5U0VCTVhpcjRQUjRhTUh3aUZVQUVQMFZTeGd0VURkOVd2NEpXTW0yWDRLdDZSWnlvQmoyOWVOdVhIdGZFX2pucTNOd0x4UjU5N0gwamIxQQ?oc=5",
+   "sentiment": null,
+   "category": "統計",
+   "prefs": "",
+   "search_prefs": "徳島県",
+   "scope": "regional",
+   "id": 139
   },
   {
    "date": "2026-12-02",
@@ -1213,7 +1681,7 @@
    "prefs": "",
    "search_prefs": "長崎県",
    "scope": "regional",
-   "id": 101
+   "id": 140
   },
   {
    "date": "2026-12-02",
@@ -1225,7 +1693,7 @@
    "prefs": "",
    "search_prefs": "",
    "scope": "national",
-   "id": 102
+   "id": 141
   },
   {
    "date": "2026-12-02",
@@ -1235,21 +1703,9 @@
    "sentiment": null,
    "category": "統計",
    "prefs": "長野県",
-   "search_prefs": "山梨県・長野県・佐賀県・長崎県",
+   "search_prefs": "佐賀県・長崎県",
    "scope": "regional",
-   "id": 103
-  },
-  {
-   "date": "2026-12-02",
-   "title": "【VOICE】持続可能な青森県観光の実現に向けて 公益社団法人 青森県観光国際交流機構 専務理事 松尾英輔氏",
-   "source": "観光経済新聞",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DU013NzA3OHVkTnQxbm8taWt5VDZLVzNqdDd6ekd3ajJiQWxDbHhkUkJJaVd4Nlpndzlpd1MxMnBOeUN2SUZQdXVsbW5qa3FYUTNPaw?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "青森県",
-   "search_prefs": "青森県",
-   "scope": "regional",
-   "id": 104
+   "id": 142
   },
   {
    "date": "2026-12-02",
@@ -1261,7 +1717,7 @@
    "prefs": "",
    "search_prefs": "",
    "scope": "national",
-   "id": 105
+   "id": 143
   },
   {
    "date": "2026-12-02",
@@ -1273,19 +1729,7 @@
    "prefs": "",
    "search_prefs": "",
    "scope": "national",
-   "id": 106
-  },
-  {
-   "date": "2026-12-02",
-   "title": "温泉につかってサルほっこり「サル山温泉」観光客に人気 冬場の寒さ対策 函館市熱帯植物園",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OZ0NfMVNhRWFYdndJMWstR0s0WVNKSTMwS3B5TnEwUGhkS1dvd1AwVEdfdFppTGZkQjlNQTQwUnlmWXFrTVdhempJQWZzakFSbl81UUpNZnRCSkcwejZMS1dtZ0NZUWI0N0RDMHkzMnh1WjRFMDRhTU83cjRubEk?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "北海道",
-   "scope": "regional",
-   "id": 107
+   "id": 144
   },
   {
    "date": "2026-12-02",
@@ -1297,79 +1741,31 @@
    "prefs": "新潟県",
    "search_prefs": "新潟県",
    "scope": "regional",
-   "id": 108
+   "id": 145
   },
   {
    "date": "2026-12-02",
-   "title": "ホテル投資に必要な情報を一つに集約したデータサービス「estie ホテルリサーチ」の本格提供を開始",
-   "source": "Infoseek",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84LUp2UGIxdzJlS2UxTnFQRnNucVJ3MTlld0hncEh0aWg5a1ZjOWtsTUFZLWpnWHdmMXNuUC1tYVcyOUxNV3pQdkNRZ0Jyc3NZVWpueDVLbUl3X2RmcnlzLTZUanBjYy1Oc0R5eWZ5QXMwUQ?oc=5",
+   "title": "【新店情報】山梨県河口湖町にて昼は「パンケーキ」、夜は「すき焼・しゃぶしゃぶ」の二毛作営業を開始～地元客から観光客まで",
+   "source": "ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yRzdCYkZMNWRfOGlMempTQmFvQm53ODIzOE94Z3pDLTJEbzBSZVNNSWpaOWY3Sk1SRkFJbnJJNUIxLWJ6RXg1QXhuNUtja0I4QjlMWA?oc=5",
    "sentiment": null,
-   "category": "宿泊",
-   "prefs": "",
-   "search_prefs": "",
-   "scope": "national",
-   "id": 109
-  },
-  {
-   "date": "2026-12-02",
-   "title": "しもきたツーリズム観光マップ・ウェブコンテンツ作成業務に係る公募型プロポーザルの実施",
-   "source": "トラベルボイス",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05NlVxV240ZW5EWXBhZWg0QzVNYno4WVJJaFVFczZMa0U3V2tIQVZIaVBMR1FGRk5DWkc5TEpQSWJxMEh4VFh4S3J1WXdwUVpR?oc=5",
-   "sentiment": null,
-   "category": "政策",
-   "prefs": "",
-   "search_prefs": "宮城県",
+   "category": "その他",
+   "prefs": "山梨県",
+   "search_prefs": "山梨県",
    "scope": "regional",
-   "id": 110
+   "id": 146
   },
   {
    "date": "2026-12-02",
-   "title": "沖縄を訪れる観光客 前年同期比6.3％増 OCVBが11月～1月見通し",
-   "source": "沖縄タイムス社",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBweDIwbkJMLXFUeXdsVlpJdzlKdllmQkpyc2pWUGlHWk5iMWxJbERTZ3dwd1RZNHV1dlBYbFA2dENlV2E2Q1Z6WDdRUDJRQ3FxVVF0cG1pOEFneGZlNVE?oc=5",
+   "title": "観光客向け茶室開設 本格的なお点前体験 松風（瀬戸内）",
+   "source": "山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxUm1yeWliN0RyWmNFbHRKQ2h1cjUyLWVra25CSDFLVDE4UzNWRWpoSmRWc2ZQVi1FaVA3QkF0SFlXYVBVUFZ0WENiMnVvR3lfNUE5MkgyU2I5aktKb2pjTnVyYUZZZDg1V0R6TE16WVR6UQ?oc=5",
    "sentiment": null,
-   "category": "統計",
-   "prefs": "沖縄県",
-   "search_prefs": "沖縄県",
-   "scope": "regional",
-   "id": 111
-  },
-  {
-   "date": "2026-12-02",
-   "title": "写真：沖縄を訪れる観光客 前年同期比6.3％増 OCVBが11月～1月見通し",
-   "source": "沖縄タイムス社",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KdjNhTDk5UDVjdWxTalhpZGdLR0VrM2kzeXZWdjh6WXl1eHBBYkMtZGYyVjNndE5US2pHWnJqOWVtcFZ4VlUzaVM3cUNrcjEwc3E2T0JIbnNtNHJxVUVpcnlCZ1RSQQ?oc=5",
-   "sentiment": null,
-   "category": "統計",
-   "prefs": "沖縄県",
-   "search_prefs": "沖縄県",
-   "scope": "regional",
-   "id": 112
-  },
-  {
-   "date": "2026-12-02",
-   "title": "高島屋など百貨店株が下落、１１月の訪日客消費が免税制度変更で不振◇",
-   "source": "ライブドアニュース",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUM242SzdaMVU2cEtsWDQ4Nzk1aVpQcDhuTUxhbWFaMjFqVnZYUGZnMnpDZ294d0tMRXRGRlFIUnhBSGdYZ3hnQ0ZyOU9LN1dydWRBT1NqTkUxVlR2SC1Z?oc=5",
-   "sentiment": null,
-   "category": "消費",
+   "category": "体験",
    "prefs": "",
-   "search_prefs": "",
-   "scope": "national",
-   "id": 113
-  },
-  {
-   "date": "2026-12-02",
-   "title": "高島屋など百貨店株が下落、１１月の訪日客消費が免税制度変更で不振",
-   "source": "株探",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Id3d5RGhUX2Z1ZVdqcmYtaGxWV1J6a0FPX184YnkxMXFKU2hZdTlLVXF6NWxwVnNHTmU4NDFrZUR6T3FLamJmdF96OHpYQTY0WW1YVGFSVExjRVVQbS1RVA?oc=5",
-   "sentiment": null,
-   "category": "消費",
-   "prefs": "",
-   "search_prefs": "",
-   "scope": "national",
-   "id": 114
+   "search_prefs": "岡山県",
+   "scope": "regional",
+   "id": 147
   },
   {
    "date": "2026-12-02",
@@ -1379,9 +1775,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "京都府",
-   "search_prefs": "京都府",
+   "search_prefs": "",
    "scope": "regional",
-   "id": 115
+   "id": 148
   },
   {
    "date": "2026-12-02",
@@ -1393,7 +1789,7 @@
    "prefs": "京都府",
    "search_prefs": "",
    "scope": "regional",
-   "id": 116
+   "id": 149
   },
   {
    "date": "2026-12-02",
@@ -1403,33 +1799,33 @@
    "sentiment": null,
    "category": "プロモーション",
    "prefs": "",
+   "search_prefs": "石川県",
+   "scope": "regional",
+   "id": 150
+  },
+  {
+   "date": "2026-12-02",
+   "title": "LINEヤフー、訪日外国人向けオンライン免税ECを提供開始 台湾向けに先行運用",
+   "source": "訪日ラボ",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nblN5alBpUGt4LUpjSDZRRXlpZ1NlVWpGZndzNV9OUzVQZTBhSWlQdVZ6aE4xM2tDUzRlT0pKek44NGVPUWJaRTRRUmUtZ0xhZDluUEpMWXJZVUhUZUtEeUhVRFl4eVBD?oc=5",
+   "sentiment": null,
+   "category": "消費",
+   "prefs": "",
    "search_prefs": "鹿児島県",
    "scope": "regional",
-   "id": 117
+   "id": 151
   },
   {
    "date": "2026-12-02",
-   "title": "プレーバック2026～山形広域［１］山形市（下） 誘客へ取り組み続々",
-   "source": "山形新聞",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12TnI2bG82MXhERUlxVGpqV2FfLWFJYW9kS3BxbUhOOEhrSXhYZEViT0ljQ1NkZXlUQ292dV81eENYRldwQV9MdVhwTWNHNlp2TXQzNzVCd0ZMZEZZY1pfOTdFMWtma3lPV0xBRkt2UQ?oc=5",
+   "title": "福岡から新幹線で「1時間ちょっと」 鹿児島県が、インバウンドに新幹線の片道運賃相当額を提供する理由",
+   "source": "Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YVUxlc0RpN2xoNUxZTW4wQjByejFXOUhZdENEWmdfc05JTnRYOHF3ODZReExYVFlpOGotNjViRzZMYnZPdEVKb0hkNS15d21mVnRqN1B5QThTbmw0QnlkUFNyamN6d3k5YzZYVnkyRTVzNTVfTnc?oc=5",
    "sentiment": null,
-   "category": "プロモーション",
-   "prefs": "山形県",
-   "search_prefs": "山形県",
+   "category": "交通",
+   "prefs": "福岡県・鹿児島県",
+   "search_prefs": "岩手県・茨城県・群馬県・香川県・佐賀県・宮崎県",
    "scope": "regional",
-   "id": 118
-  },
-  {
-   "date": "2026-12-02",
-   "title": "【独自調査】2026年最新：外国人に人気のホテル・旅館ランキング［浅草・押上編］1位は「MIMARU SUITES",
-   "source": "ニコニコニュース",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GMGlCWUpYRmJJaG5BVG1WV2ZiWDN5Mm1pN0pidjAzMTBlQnBjMlhtaXdXSUF4QmlFOF9sWnRDaER3dElSZTg4REwwdUZPNEloVVZ4RmRwYTY3S05nSlVuNlZ3Q3lMRl9w?oc=5",
-   "sentiment": null,
-   "category": "宿泊",
-   "prefs": "",
-   "search_prefs": "山形県",
-   "scope": "regional",
-   "id": 119
+   "id": 152
   },
   {
    "date": "2026-12-02",
@@ -1441,19 +1837,7 @@
    "prefs": "福岡県",
    "search_prefs": "",
    "scope": "regional",
-   "id": 120
-  },
-  {
-   "date": "2026-12-02",
-   "title": "【今週の注目記事5選】観光庁、防災庁発足を契機に事前防災を推進／地方誘客に向け官民連携へ ほか",
-   "source": "Excite エキサイト",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uaFRVaDl1NVZreVh0UENCY3lwN25TMUFnYkY3TGt3RDlGNXZLdmk0ZXFpNGc0bXZlVU5oaUIzREoyR1pHSjNjSVVEXzBhclNERW5vTzBCLUNUamQ3MlJLOVBYNDdfeGJGQnVpSDE4RGpjUnJ2?oc=5",
-   "sentiment": null,
-   "category": "政策",
-   "prefs": "",
-   "search_prefs": "",
-   "scope": "national",
-   "id": 121
+   "id": 153
   },
   {
    "date": "2026-12-02",
@@ -1465,67 +1849,7 @@
    "prefs": "",
    "search_prefs": "富山県・岐阜県",
    "scope": "regional",
-   "id": 122
-  },
-  {
-   "date": "2026-12-02",
-   "title": "訪日外国人の9割が生成AIを観光に利用、ほぼ3割が予定外の訪問先をAIで追加など【博報堂調べ】 (Web担当者Forum)",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOTB6ckNnanAwWHJTdzRRcVYtSG5hOXQySG1GbHpGXzBDS0NtUlVScExSMjVpX0Rsa2wxemE0X1VXRk5ZaHJqTjU0c0hxRjJua0FTMlo2NHB0Nnh5Q3cwZTh6dGwzY3ctQTg4NGxza2EzQ2dVTWRCZ2ZXWGY0MVJqNUFNUDlrNWpuWmNvXzdn?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "",
-   "scope": "national",
-   "id": 123
-  },
-  {
-   "date": "2026-12-02",
-   "title": "外国人観光客の生活を支える、ニセコのコンビニで売れているものとは？",
-   "source": "ウォーカープラス",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PVzhGVHZ0ek9Ta0s1UHg2MlZyZ1NCeE5rSEhSOVRSYWVxZUQ4VzNtQ1d0YWlQd2RrZDZkNU9BSU5ZUk0tTnpPcllab1JHZXpLbW1lVy1UZ3ltWWpPZXdiTmVXcE9sLXlaX0FQbUx4ZV9pdjZIdE9McjNadw?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "神奈川県",
-   "scope": "regional",
-   "id": 124
-  },
-  {
-   "date": "2026-12-02",
-   "title": "大丸神戸店、11月の売上高1.6％減 16カ月ぶり前年比減・ 免税手続き変更も影響",
-   "source": "- 神戸経済ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pZS04Q3ppcFVzN1BMRUs3ZWJUZlUzQmhNVmVGWFNybkVlX25ORWdMOGZTdXo4WHBqMmFZbDg1ckVTNlo5a2k5MlluZS1fT2JXazFKWGVfOE9zQzRQ?oc=5",
-   "sentiment": null,
-   "category": "統計",
-   "prefs": "",
-   "search_prefs": "",
-   "scope": "national",
-   "id": 125
-  },
-  {
-   "date": "2026-12-02",
-   "title": "ロイヤルHD、第3四半期累計期間の売上高・経常利益が過去最高 ホテル事業はインバウンドと国内観光需要で増収増益（2026年12月期 第3四半期決算）",
-   "source": "訪日ラボ",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUbWVzblBuUy1ja3k1blUzYXRlLVAtVE9jQkVlaDhPWmR2dlA2QkJxVGJmNzNrME9EbWVIM01rdU81YzN0dm5zWDRrS2lGU3NwRVdINTdveWhqZVk0aXlldnhnSzYydw?oc=5",
-   "sentiment": null,
-   "category": "統計",
-   "prefs": "",
-   "search_prefs": "",
-   "scope": "national",
-   "id": 126
-  },
-  {
-   "date": "2026-12-02",
-   "title": "訪日外国人の9割が生成AIを観光に利用、ほぼ3割が予定外の訪問先をAIで追加など【博報堂調べ】（Web担当者Forum）",
-   "source": "ｄメニューニュース",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWndyUVJZSEVQb21rSzVIWFpZU1ZQR2FpRjRzN1VoUHdPeC0yUnFfcVNpc1M4cHhUTEtUcWNlT0Y4SEtrV1BKS1h3YjU0SEYtbWI2cklvUnJ4amo1UEtndk1CRlZ3MHlzRzIyNkUyZjVaU1EyLXFOVkxjZWdidmdST2ZMbENqcXdDR0VQZndPck5uR3FvWW5zNE1yX2VsRTZNTzdiZnBaemRrMlJlTW11eUVmWlJKMmw1VkFqRk5FSVRuZGo4bm1Nb2U4WW9iTVdqRkh6a2ZWY0F2blY4cDJJUlZfNEVrd1BGRHU3NnpSUi1ybE1wRlhJVzd0bDJ1VXNF?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "",
-   "scope": "national",
-   "id": 127
+   "id": 154
   },
   {
    "date": "2026-12-02",
@@ -1537,31 +1861,7 @@
    "prefs": "長崎県",
    "search_prefs": "",
    "scope": "regional",
-   "id": 128
-  },
-  {
-   "date": "2026-12-02",
-   "title": "医療インバウンド向け商品を販売開始",
-   "source": "北海道新聞デジタル",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdEYwTVhxUlBwNF85MWlyWXNmS1lWMnVQUjdmUGhqSVNrMVpscFJWNHdRVjlYQ1JaUFNGNXVHcHBtZmhtYThId1h5SHJkUVo5aHlmOFR0T3AySUItZHhUZ2hlRVR0UjJGZl9nMzk1RlFVN0N2QmpoN2pPR01TX0RGTVlmMVowQk03?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "北海道",
-   "scope": "regional",
-   "id": 129
-  },
-  {
-   "date": "2026-12-02",
-   "title": "中古ブランド品販売のペンギントレード、25億円調達 訪日客向け拡大",
-   "source": "日本経済新聞",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uajFNSU5VMFZKb0RvY1prMFRlaDZ5UGJIM3hZVkhHWmF2NFJQTkdvMTdaeE5FeXNKMUM2MGVaZnFjSWtDMGhvcExmYmxpTmdRcUVoWWZSbUtyMVc5cjJMTllzUHhwN2N6WDkybA?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "",
-   "scope": "national",
-   "id": 130
+   "id": 155
   },
   {
    "date": "2026-12-02",
@@ -1573,55 +1873,7 @@
    "prefs": "",
    "search_prefs": "山口県",
    "scope": "regional",
-   "id": 131
-  },
-  {
-   "date": "2026-12-01",
-   "title": "11月の訪日客向け販売、大幅減＝免税方式変更が影響か―大手百貨店(時事通信)",
-   "source": "Yahoo!ファイナンス",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdE00WmJ5WDNJOWhSSDE0eEtsVlc3dGVMMmtGM3I1SXZpYkF4R2RIYzlaZlNkUmluMEJTS043cTNfS0o5T01FTFpXX1lEZDZOZWlncmlROWJRU0VyeTNpNnJ0d2FTeHEzVnR4N083TmkyaVd4U3hjTjVoV2VTMVo4dExJWGRod1U?oc=5",
-   "sentiment": null,
-   "category": "消費",
-   "prefs": "",
-   "search_prefs": "",
-   "scope": "national",
-   "id": 132
-  },
-  {
-   "date": "2026-12-01",
-   "title": "画像6 / 7＞外国人のほうがむしろ知っている「忍者体験カフェ」とは!?外国人観光客に絶大な人気!!修行ができる体験型カフェの魅力に迫る！",
-   "source": "ウォーカープラス",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sSTVsOGRJUmJwYi1URTl5WXYwak92TDVEUmdPWGhWODBFM01DX0Z6b18zYy13OUxSWGZpQnlUZlRqblhxbjV6bzVnSWEyWTYyd1lLbTBSMW8tWHZwMVo3TVd6R2RsZVAxYktLaWRB?oc=5",
-   "sentiment": null,
-   "category": "体験",
-   "prefs": "",
-   "search_prefs": "神奈川県",
-   "scope": "regional",
-   "id": 133
-  },
-  {
-   "date": "2026-12-01",
-   "title": "長野県内、訪日客のレンタカー物損事故が過去最多 1～10月で昨年1年間を上回る",
-   "source": "信濃毎日新聞デジタル",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HYWl6NXBFdXVWdEswV1l2YmtRd3k4amdPZGZaX1Y4NFhZMWJ4REF4bm5vQzJpOFZZTUZBS05kcTh0MWpHeUxvVVJmcFczT3JKSE5UX3QwZnlJRzQ3cjNKRVdYeXFGci1ZQjAwazFwMFg?oc=5",
-   "sentiment": null,
-   "category": "統計",
-   "prefs": "長野県",
-   "search_prefs": "長野県",
-   "scope": "regional",
-   "id": 134
-  },
-  {
-   "date": "2026-12-01",
-   "title": "田村淳「できるだけ日本語を使って」外国人観光客へ投稿、「話そうとする気持ちが大切」「翻訳アプリ使ってる」補足説明にはツッコミも",
-   "source": "千葉テレビ放送",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83dGlzeEw5RWlCRUhnejhTNlIzMFA0MUh5VUxoNWdTbFFTYTdnYUhUMUVNeXEyWUdBNXBlSElWeXdQSEhDQk9TQjltY2pSQmdFZzVOblZFRG5ZUVU1Y2U0?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "千葉県",
-   "scope": "regional",
-   "id": 135
+   "id": 156
   },
   {
    "date": "2026-12-01",
@@ -1633,23 +1885,11 @@
    "prefs": "宮崎県",
    "search_prefs": "宮崎県",
    "scope": "regional",
-   "id": 136
+   "id": 157
   },
   {
    "date": "2026-12-01",
-   "title": "１１月の訪日客向け販売、大幅減",
-   "source": "ｄメニューニュース",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NYUw2ZkVUZEFYRWg5eVdOZFVVSk1rU3NIWi1xVTRfMTY3YkFzQ2ttYVE0V21aWnN0aTNqVnlCQmtDQm9PelFqcXJtMzdadWVpUVlvZ1RjZHQ5NlpWUEtDZHdGNmJtOXVab0otMUZoU2ZIaEtyOFBCVFkwTdIBgAFBVV95cUxNMVdNUW5kX1V0VkJubmt2SndDUnRWWnd6d2pVNmZxUUEybjlUeHZFZnkzVnBpb2pFVFFOMUZEVmEzNFoySURodXk5TEh4U1hGNUlpNmJpOTR2a1h5eFdUQWs3YzhMUHVvZzNzcFowUUxxbE5vUHVwbUpXWlE2eGQ4Tg?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "",
-   "scope": "national",
-   "id": 137
-  },
-  {
-   "date": "2026-12-01",
-   "title": "立山黒部アルペンルート 観光客はコロナ禍以来初の90万人超え（2026年12月1日掲載）｜KNB NEWS NNN",
+   "title": "立山黒部アルペンルート 観光客はコロナ禍以来初の90万人超え（2026年12月1日掲載）",
    "source": "日テレNEWS NNN",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nUXlua0lrUU1kZFRDdnpWa01oaDVFZVFQTEYxNG5mekJ1QW1WMGg2N21JWnd4UE1XRDVQX2NaemhPMjBTZ1MxZ0NCTW5fRndBNmhPY2RlNkw5WEY1dGRqUF9raW54ZWtmb0RHMi1jdmlkS1pKLUpvYURDXzljYm8?oc=5",
    "sentiment": null,
@@ -1657,19 +1897,19 @@
    "prefs": "",
    "search_prefs": "富山県",
    "scope": "regional",
-   "id": 138
+   "id": 158
   },
   {
    "date": "2026-12-01",
-   "title": "大手百貨店、11月の訪日客向け販売が大幅減 免税方式変更が影響か (時事通信)",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQUVLazBzQXFBMHBnSHhVNktXOTI3bTdIMVk1eXZ1eHQ4RDdJZ2RrWGJydmpSLUJqamRtc2o1aVRTY25jVmg5NFBhWlpxZkNMVVZyYU1CUjBjMnY5cmpuRWd1RDhzTkdTNGs5NmhnOGhoNXJESTFCUmpRMFdCQjc0MGJSNWNCdmxGMGYzdXR3?oc=5",
+   "title": "静岡空港とＪＲ浜松駅を結ぶ直行バスの実証運行が始まる 予約は不要で片道大人１７００円（LOOK）",
+   "source": "ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVbkVGYlhVU2ViQWRsRlR1U3NKQm9LUzlTd0hkOVE2eC1iYjJISTZLSWVwVVdMWWZsby1Kelp3ZUkxQnhnTUJ1R1RweXQ0T0E3ckYtbWdpVWo4V2FmbjRhV2VmcGo0bGp4TlhuWGtwRzFwc0ZTRXc?oc=5",
    "sentiment": null,
-   "category": "消費",
-   "prefs": "",
-   "search_prefs": "",
-   "scope": "national",
-   "id": 139
+   "category": "航空",
+   "prefs": "静岡県",
+   "search_prefs": "静岡県",
+   "scope": "regional",
+   "id": 159
   },
   {
    "date": "2026-12-01",
@@ -1681,7 +1921,7 @@
    "prefs": "大阪府",
    "search_prefs": "",
    "scope": "regional",
-   "id": 140
+   "id": 160
   },
   {
    "date": "2026-12-01",
@@ -1693,19 +1933,7 @@
    "prefs": "大阪府",
    "search_prefs": "",
    "scope": "regional",
-   "id": 141
-  },
-  {
-   "date": "2026-12-01",
-   "title": "日本の観光客数は国際記録を更新したが、ベトナムでは伸び悩んだ。",
-   "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSHB6aF9NV0lZRmtCblVNMEQ2bnBvOXNyY0duVGUzR2JTYUtES01YdmVyMDBqRFNsRWVyTVdSa0hUYWNPdUhRb2dGNXhZdVU2U1dIZ242YmdNNTR6T3YzbnVtNnVEZU5CRUJkMTNTZXVzTW5iMmVZVEZDTFBFNHVUUFFNemdBUWZmZnJwMUNCZTktdw?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "兵庫県",
-   "scope": "regional",
-   "id": 142
+   "id": 161
   },
   {
    "date": "2026-12-01",
@@ -1717,31 +1945,19 @@
    "prefs": "長崎県",
    "search_prefs": "長崎県",
    "scope": "regional",
-   "id": 143
-  },
-  {
-   "date": "2026-12-01",
-   "title": "【利便性向上へ】静岡空港とJR浜松駅結ぶアクセスバスの実証運行始まる…1日2往復･2027年2月10日まで",
-   "source": "ｄメニューニュース",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSkVBTFl3a0VydFlsV2oyQ2Z5ZkZvaEhqM2QyOFY1anlTY3lVTjI3MVF5OUxWeU9pNlNhU1pHMzZTcE5oSFdFazdxMVl1OHNDOUpSZkl3MG5ubWVSdmotbE1taGo5WUY5bW0tNzlIMWt2eXhEak8xbXJzVGVxUWdPdnZ1X1BJam5QcWRZRWw0REt2VW_SAYYBQVVfeXFMTmktbEU3aFZ6UFhnLXlvcWF2X2Q5aGVLYWkzemNwNWFPR1BLY1N4RWMyU3VVVVdqSUsxZEFveS1LYVVvT3NRMHA5ZHBUek1nUVVQRzQyanJWbGF2Wnp3NFpqWlQyNTVjR1Nrem1ZSzMwLWZpS1FPSWtoa1YwNjYzUGZNd1NYOWc?oc=5",
-   "sentiment": null,
-   "category": "航空",
-   "prefs": "静岡県",
-   "search_prefs": "静岡県・愛媛県・長崎県",
-   "scope": "regional",
-   "id": 144
+   "id": 162
   },
   {
    "date": "2026-12-01",
    "title": "サルでもうっとり、函館でプールが温泉に…観光客「手をたたいてはしゃぐ姿に感動」",
-   "source": "読売新聞",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCNFNmanNuOVRtQW5nalZJYUwwMTBSYWg3eVRYbXFVVVo5Zm9IYm5teDZtOHg0NnBCM0lYNGxlSXhXQnU0NWtoT3dqRzlwOFRqQnVRSnExR2Y0YlRwbFlsb3VLUy1Odw?oc=5",
+   "source": "Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OSkJJN1pZcjY1UGt5aFJIQ3FiMElzX2NsNlIyUWhYaHg1RkxyV1d3S0hyQzZBZDNvZHZHczMwQnBlTmhrR2pmdDdzWUMxek1mdi1wSktnbWlhLXlJVnZEX3JGd2N6cnYybTlLaFFKVnpEdw?oc=5",
    "sentiment": null,
    "category": "その他",
    "prefs": "",
-   "search_prefs": "北海道・奈良県",
+   "search_prefs": "奈良県",
    "scope": "regional",
-   "id": 145
+   "id": 163
   },
   {
    "date": "2026-12-01",
@@ -1751,21 +1967,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "福井県",
-   "search_prefs": "福井県・岐阜県・鳥取県",
+   "search_prefs": "",
    "scope": "regional",
-   "id": 146
-  },
-  {
-   "date": "2026-12-01",
-   "title": "長さ6メートルの笹ぼうきですす払い　きょうから師走　道後温泉本館は営業休止し年末大掃除　本館利用客増加インバウンド好調など反映【愛媛】",
-   "source": "ｄメニューニュース",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tdGV6SGsza1FWVDg2WS1uMFFiQmVVcEhRbHFPeHZLODBwd210cnR0b3E4dnFGWUdFM3pJMzlyTlRBWm5lM3B1eWRmSE5SbGtkeXppaE52dlJJUXRjSlF2NW1UYm5vU0FwclZtemQzam1FX25sSFlhVGNvc9IBgAFBVV95cUxOT2RNWTlvR0dub0JuRk9ESDdxb3QyOE9wb1BmOXd5dldJTUcxZWJ4OXpfQmo2ZWJ5TDFqZmlObmg4WnZqSDdHM3hPSHlxT1RMTFFuTnNZLUNNOWhOSTFtNjB5dVZIRXhVaEdQUGk5XzgyUktvSHZLaTlsQ1NyV1QwOA?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "愛媛県",
-   "search_prefs": "愛媛県",
-   "scope": "regional",
-   "id": 147
+   "id": 164
   },
   {
    "date": "2026-12-01",
@@ -1777,19 +1981,7 @@
    "prefs": "大阪府",
    "search_prefs": "",
    "scope": "regional",
-   "id": 148
-  },
-  {
-   "date": "2026-12-01",
-   "title": "広島駅徒歩4分、最大259名が滞在可能な都市型ホステル「GRAND HOSTEL LDK 広島」12月15日開業 インバウンドをはじめ、一人旅からグループ旅行まで、多様な旅のスタイルに対応",
-   "source": "山陽新聞",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rU2JCNXhsMDI3ek0wamM1MC11V0tXdWptcTNRY1B5WEw1VG5IOHlTd0hjMnRHdFMxUENnSzNBaGQyeUhHa05oOFo2VlZ1WDEwMmc?oc=5",
-   "sentiment": null,
-   "category": "宿泊",
-   "prefs": "広島県",
-   "search_prefs": "",
-   "scope": "regional",
-   "id": 149
+   "id": 165
   },
   {
    "date": "2026-12-01",
@@ -1801,31 +1993,31 @@
    "prefs": "山口県",
    "search_prefs": "山口県",
    "scope": "regional",
-   "id": 150
+   "id": 166
   },
   {
    "date": "2026-12-01",
-   "title": "釧路市の上半期観光客257万人 前年比3.5%増 ニトリレディスで宿泊増",
-   "source": "47NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3dDdqTVkzaUd3cFY5VmJITnMxNXdFRUYtRkgtQW91ck44OFlVUTVYSUdrU09URTBqc0Z1WUxzVnJaMXg0bF9XNUg0RQ?oc=5",
+   "title": "【2026年最新】全国旅行支援 ・宿泊割引まとめ｜自治体の割引クーポン・キャンペーンをエリア別に解説",
+   "source": "補助金ポータル",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OeUVNclZwRGJIV19BOS1HSklvQzNWcGFfVWVjcDktNGU5elhXNXZ4ekZ5TTZTZ0dMcGNuS25HVlpWSG1nVWwySTczU3FUY0J6TElMTmE1N1lzT3hpMHB4NzBKSlA?oc=5",
    "sentiment": null,
-   "category": "統計",
+   "category": "宿泊",
    "prefs": "",
-   "search_prefs": "北海道",
+   "search_prefs": "岩手県・宮崎県",
    "scope": "regional",
-   "id": 151
+   "id": 167
   },
   {
    "date": "2026-12-01",
-   "title": "白神山地の核心地域への立ち入り制限　外国人観光客にしっかり説明が必要と委員会で指摘",
-   "source": "ｄメニューニュース",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObWVEMzRLWlQ1bTduWmR2cG1Yd2hDUW5sSTVyb05XVjBGS1hRY0h1aGkwNTFwLURrMTdTdHc5Y3dGa1ZaTFlkRzZDVHo3MndVZEJGb0YtWWN1Wkk1SjduMDVpWmdFMF9SN1lpTmJjQlZPUTR4VU5TVl9kcEQtWEYwVdIBgAFBVV95cUxObWVEMzRLWlQ1bTduWmR2cG1Yd2hDUW5sSTVyb05XVjBGS1hRY0h1aGkwNTFwLURrMTdTdHc5Y3dGa1ZaTFlkRzZDVHo3MndVZEJGb0YtWWN1Wkk1SjduMDVpWmdFMF9SN1lpTmJjQlZPUTR4VU5TVl9kcEQtWEYwVQ?oc=5",
+   "title": "「しまなみ海道を安全・快適に」インバウンドサイクリスト向けルール周知活動を開始【愛媛県今治市】",
+   "source": "北海道新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGF2aC02dlZaWjdmY04wOXF2V2ZaZ0pjU3VLOGNfWllGTTdxY3RxR3RMdUI5NDI2M2lRbmJKU3FzUTJ0SlBwRG9pNlhJZE9obXcydl92aHdkTy1jZzJ5SEptSU8yYlJEdkZQX2ZMd1RINWVRcFdicUFmeFgtRXNaYXZIeW4yelRL?oc=5",
    "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "青森県・長崎県",
+   "category": "安全",
+   "prefs": "愛媛県",
+   "search_prefs": "愛媛県",
    "scope": "regional",
-   "id": 152
+   "id": 168
   },
   {
    "date": "2026-12-01",
@@ -1837,55 +2029,31 @@
    "prefs": "香川県・愛媛県",
    "search_prefs": "香川県",
    "scope": "regional",
-   "id": 153
+   "id": 169
   },
   {
    "date": "2026-12-01",
-   "title": "都内DMOと連携したインバウンド向け旅行商品造成事業に係る公募型プロポーザルの実施",
-   "source": "トラベルボイス",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vMWZRZ2pfRHNsZFh0bFdWb0VkcUxlUWFVQ3dCbEIweUNOQ3hvVlVmb2xXdzk2Y1hBbXdfc0NHYVA3ZWxIQnFDZGkya3pKTkg1?oc=5",
+   "title": "【独自調査】2026年最新：外国人に人気のホテル・旅館ランキング［浅草・押上編］1位は「MIMARU SUITES 東京浅草」！| インバウンド人気ホテル・旅館ランキング #インバウンド #MEO | 株式会社movのプレスリリース",
+   "source": "PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zZ293azQtZGZ2S2FYc2pBTEExUjFMQnlZZUFVVHlkdlA0N254VklONktXUXlFLWRGTUc5UWpzcU51NDZzNXlGaWFNOWZRM2R1Q0xZbGlneVlUS1JJc0RvaUl4WmY5MG1qaWc?oc=5",
    "sentiment": null,
-   "category": "政策",
-   "prefs": "",
-   "search_prefs": "静岡県",
+   "category": "宿泊",
+   "prefs": "東京都",
+   "search_prefs": "徳島県",
    "scope": "regional",
-   "id": 154
-  },
-  {
-   "date": "2026-12-01",
-   "title": "カフェに美容院に保育園！？津和野町の子育てに優しい魅力的な施設、観光客も使える子育て支援センターも【広島発しまね情報】 (テレビ新広島)",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcW01bVpLVW1zZ1RnUkw3bUxWbERWNUQyX1BMaC1CTVdIQ0h2c3NGa0tPbVZxOHk5NlRPOFcxWFVyUTI5LW9uclRIU3BEdTY1UHZUUHBnZHRnejVodFowc3FXc1puanBDZEJYeFNRamNUeklZcnFCTDRKMHh4d0pFX1l1Z0ljSWV6WXV0YVRR?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "広島県",
-   "search_prefs": "島根県",
-   "scope": "regional",
-   "id": 155
-  },
-  {
-   "date": "2026-12-01",
-   "title": "カフェに美容院に保育園！？津和野町の子育てに優しい魅力的な施設、観光客も使える子育て支援センターも【広島発しまね情報】（テレビ新広島）",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pUk1uN2JZcmxWUzFUQzk4RS03djljOWxYU2NFMzdnOEYxZ2RmNG53MXZtM1FNNVNiSk96clF5QVB0Z29abzZpdEdTY1VDeEJsUWRXTktJc3V0bTMwQm9IM2JjNmdBTm15V2tmZ0d1c0QydkNrUXlOZ3R5Q0NkdUU?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "広島県",
-   "search_prefs": "島根県",
-   "scope": "regional",
-   "id": 156
+   "id": 170
   },
   {
    "date": "2026-12-01",
    "title": "景色見ていたら背中に…観光バスが男女2人に接触 カーブして後退中にふくらんだ車体前方が当たる 湯布院・金鱗湖",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wV05JY3pwSzQ5R29SSzQtR09xYm90bU9PWVVmZ3ByNXBrTDloYXp5RUMybGVyQ2o4cTgyQzQzd1NCTW5pUWlUY2NCVVMzVTNaczBpaGJxR3ZVWHVfRFFhZU9tdlB2czl4MkgwSUZnSGV3anpWSWVDYUxPUFRHek0?oc=5",
+   "source": "au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FTmNlWEpNRVhiWWpMUkdFSG1ac0NSMGNYVVhzNnRLTDJaZ3QxNFZ2QXFWNVBIYU1iUWlpVnJONjZ5VW1vSXI4ZzZJODdpSzloM3F4ZmFxN1REcVduNG8yR2E1b19JcDM2YnJtc053?oc=5",
    "sentiment": null,
    "category": "交通",
    "prefs": "",
-   "search_prefs": "岐阜県・大分県",
+   "search_prefs": "岐阜県・長崎県",
    "scope": "regional",
-   "id": 157
+   "id": 171
   },
   {
    "date": "2026-12-01",
@@ -1897,43 +2065,19 @@
    "prefs": "",
    "search_prefs": "富山県",
    "scope": "regional",
-   "id": 158
+   "id": 172
   },
   {
    "date": "2026-12-01",
-   "title": "「気仙沼は凄いんだぞ!」と伝えたい――地元の人も観光客も集う海辺の居場所『ないわん』とは?",
+   "title": "静岡県内15市町で、全国初とみられる広域観光DX実証を開始",
    "source": "ニコニコニュース",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82NHZnS2R1WnRjVTdRTFZuTGRCUl9kT29yLTcybVM0RkQ2eERMQkk2R3Y4MjJ0Q2VPbEFRQk9QWUhUX2M1RGpwOGN2SkJ6QlBjOVRjYw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wV296aXlULV9fRE02NmVlVWZoTllfaXRwUnhFWTBldkExOFh6VjQ1dTNZMnRaWHU1d0hreDVfajVrZXRPdnZITGlEY1h3SDFHRjhOdy1Kd0JDSEU0UlVEQ1dnU0R1aXB1T0tuODBJaTBnd19kN2FiT1cwcw?oc=5",
    "sentiment": null,
    "category": "その他",
-   "prefs": "",
-   "search_prefs": "宮城県",
+   "prefs": "静岡県",
+   "search_prefs": "徳島県",
    "scope": "regional",
-   "id": 159
-  },
-  {
-   "date": "2026-12-01",
-   "title": "古い町並みの造り酒屋で新酒の完成知らせる杉玉のかけ替え 早速観光客らに振る舞われる｢甘みがあっておいしい｣｢香りも良い｣ 岐阜･高山市 | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web (1ページ)",
-   "source": "TBS NEWS DIG",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TcEt1MHhFekJETHBZRjlCVXA0aV9QbGRoMk80cnVyRHZJZ3NQeFNBWkdpT1JBUWtGQklqMWpKRnh1TFhadlptRlZmcGtaREFSQ1lCS2FCenBjcXUyZzJGb0lMbHk4d1k?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "岐阜県・愛知県・三重県",
-   "search_prefs": "岐阜県",
-   "scope": "regional",
-   "id": 160
-  },
-  {
-   "date": "2026-12-01",
-   "title": "兵庫県明石市を訪れた訪日客、どこへ? 少人数で漁協や酒蔵訪問 明石城跡、魚の棚商店街巡りも増加",
-   "source": "Excite エキサイト",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HM0lBUWREekdrQlFsYm5JdV9oZmZLWXJnbHBGWGtjVFZtRWlfU2FxLXJKVkljMlBrUmRQWkVZSzgzS0JodGtYTElWakdYbHpkWHNiS0dibmVCNk5sN0tuNUVaSTV3a0dBS0ExVGw5a1RnY00?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "兵庫県",
-   "search_prefs": "宮城県",
-   "scope": "regional",
-   "id": 161
+   "id": 173
   },
   {
    "date": "2026-12-01",
@@ -1943,9 +2087,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "兵庫県",
-   "search_prefs": "兵庫県",
+   "search_prefs": "",
    "scope": "regional",
-   "id": 162
+   "id": 174
   },
   {
    "date": "2026-12-01",
@@ -1955,57 +2099,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "兵庫県",
-   "search_prefs": "兵庫県",
+   "search_prefs": "",
    "scope": "regional",
-   "id": 163
-  },
-  {
-   "date": "2026-12-01",
-   "title": "プレスリリース：静岡県内15市町で、全国初とみられる広域観光DX実証を開始（PR TIMES）",
-   "source": "毎日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rVk5PRXdSaVA2VGdyRzYxWm5Ea0M2NVZoemZxUDlhX3ctZ2IxR3RCVW1pVFpaeXBpdnZiQm1EeGs3MUR0TnVGajU0M1BIV25jTzYzanFwc2w5LVlEbWNDZF9oZHhrai1z?oc=5",
-   "sentiment": null,
-   "category": "プロモーション",
-   "prefs": "静岡県",
-   "search_prefs": "静岡県",
-   "scope": "regional",
-   "id": 164
-  },
-  {
-   "date": "2026-12-01",
-   "title": "インバウンドも年越しはそば？ 大晦日と元日、そばを手に取る割合は2年続けて約55～56%高く",
-   "source": "Infoseek",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NZ2sxZ3BDdV94UkpBZ2tGQjR2ZXlZc1MtbVhoWUhqYzlmQzUyQm9fT0lIaTZ1UjBoNUhhajU0LURGWG1JMF81Y0swNFJDRVcyY3dvMjdKWE1zeGVkVERoZGJYMjU2eGdLZl9HTFVHeHpQUQ?oc=5",
-   "sentiment": null,
-   "category": "統計",
-   "prefs": "",
-   "search_prefs": "沖縄県",
-   "scope": "regional",
-   "id": 165
-  },
-  {
-   "date": "2026-12-01",
-   "title": "HIS、日本相撲協会と公式パートナー契約、観戦ツアーを販売、インバウンド向けには文化体験も",
-   "source": "トラベルボイス",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyNHphV3l1X21BS1oyMGxwMnh4YXJHenBSS3JsZkFvZnEzZDZVWUJfaFFOUEpGSmZmeklLbWVOOWdTd2lZV25ib282bDZDc1M5TjJ4Qw?oc=5",
-   "sentiment": null,
-   "category": "体験",
-   "prefs": "",
-   "search_prefs": "静岡県",
-   "scope": "regional",
-   "id": 166
-  },
-  {
-   "date": "2026-12-01",
-   "title": "福岡から新幹線で「1時間ちょっと」 鹿児島県が、インバウンドに新幹線の片道運賃相当額を提供する理由",
-   "source": "訪日ラボ",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OaEhRTEQxLW1Hcmtuel8tMS1lZHpkOU0xR3diZnNPNngxMjlDRW5sQkdNQ2oyXzlyM3QyWTJJdDU0anRZdUhiRUpwN2ZPdVRsblR6eG8zQ3htN1VnOGJubVNWT3F4eTBy?oc=5",
-   "sentiment": null,
-   "category": "交通",
-   "prefs": "福岡県・鹿児島県",
-   "search_prefs": "茨城県・群馬県・新潟県・鳥取県・徳島県・香川県・高知県・佐賀県・大分県",
-   "scope": "regional",
-   "id": 167
+   "id": 175
   },
   {
    "date": "2026-12-01",
@@ -2015,21 +2111,9 @@
    "sentiment": null,
    "category": "統計",
    "prefs": "秋田県",
-   "search_prefs": "埼玉県・富山県・福井県・滋賀県・奈良県",
+   "search_prefs": "茨城県・富山県・奈良県",
    "scope": "regional",
-   "id": 168
-  },
-  {
-   "date": "2026-12-01",
-   "title": "香川県宇多津町・丸亀市・坂出市と連携協定を締結 「乗換案内」で2市1町のスマートシティモードとモバイルチケットを提供開始へ ～シェアサイクル・AI通訳機とあわせ、行政区を越えた観光客の周遊と住民の移動を支援～ | チバテレ＋プラス",
-   "source": "千葉テレビ放送",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1aDhKR3cxTXpoYVNocTNHeDlibjdsRnNsQlNGVDlrdDhEeXRkdm5LYlpEWHFWOWpGMG5sRlRjclBqejRKSldJMXJrRmVDM1F5V1gtel9RTlpRZThlOW4w?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "香川県",
-   "search_prefs": "香川県",
-   "scope": "regional",
-   "id": 169
+   "id": 176
   },
   {
    "date": "2026-12-01",
@@ -2041,7 +2125,7 @@
    "prefs": "富山県・石川県・福井県",
    "search_prefs": "富山県・石川県",
    "scope": "regional",
-   "id": 170
+   "id": 177
   },
   {
    "date": "2026-12-01",
@@ -2051,9 +2135,21 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "",
-   "search_prefs": "岩手県・茨城県・鳥取県・高知県",
+   "search_prefs": "岩手県・鳥取県",
    "scope": "regional",
-   "id": 171
+   "id": 178
+  },
+  {
+   "date": "2026-12-01",
+   "title": "6代目「グリコ看板」に別れ 観光客ら名残惜しむ、来春新装",
+   "source": "北海道新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54bFVVMURFYnhtS3RzcUNRNEJ6U0NQSGlpVUZHbE02U0IwY3UxVDJ4RHZJcXc3VENGakRIWHduMWhiMkdEaGhmR2hsMlBBZFVCTGhqaTUtYkh3dw?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "茨城県",
+   "scope": "regional",
+   "id": 179
   },
   {
    "date": "2026-12-01",
@@ -2065,7 +2161,7 @@
    "prefs": "",
    "search_prefs": "佐賀県",
    "scope": "regional",
-   "id": 172
+   "id": 180
   },
   {
    "date": "2026-11-30",
@@ -2077,43 +2173,19 @@
    "prefs": "",
    "search_prefs": "香川県",
    "scope": "regional",
-   "id": 173
+   "id": 181
   },
   {
    "date": "2026-11-30",
-   "title": "フィリピン訪日2025年は88.5万人で過去最高 — 12月に泊まる県と冬の宿泊単価",
-   "source": "HotelBank",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVWVrYW5MN0hlOEF6TEE3OGpYR3ZrSjNIbXk2b01yZGZDRUJJZGZTTHNzaTlpdHpZcFp3R2VlRWJvVTRVZ0NhcF8zWjBOOFdMM2NVR2hRQkcwVUxUcVpPS1VpeGJnN0xhOWE1VGNsSUROazQxRkd0LU9VZ1hpWU5pdkFYRUtoWlNGZ0lvbGVkWkdvNTI4Nmxrc29YVmRiOUl6QTdTQ2J3?oc=5",
+   "title": "酒田市の庄内空港で宮崎県のグルメと土産物を販売するイベント 旅行気分を味わえる企画",
+   "source": "ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jcE1aRzB3R0JmdTE4cndmZWZNSG9WZUFfd0FoTFJyeU1JS2JFalFuUWpxREg1VjIzeldKSE9xdzlRNzlHa1l3R3FqWTh0MzhtS09NNDRucklfMUU5RW00?oc=5",
    "sentiment": null,
-   "category": "統計",
-   "prefs": "",
-   "search_prefs": "岩手県",
+   "category": "航空",
+   "prefs": "宮崎県",
+   "search_prefs": "宮崎県",
    "scope": "regional",
-   "id": 174
-  },
-  {
-   "date": "2026-11-30",
-   "title": "持続可能な観光の優良事例・世界100選2026、日本から17地域選出、廃線ウォークや民俗芸能の継承など地域課題に向き合う取り組み",
-   "source": "トラベルボイス",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zSHE5NGJCVHNkOWZMZUpOdXNjeFRPQ2lvdXpCSFNIcHREek1YN2NsNnFFemtQcE1oVXI4cnJkUER3TmUwYXdFYmxyME1ValBGUVkzNQ?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "岩手県",
-   "scope": "regional",
-   "id": 175
-  },
-  {
-   "date": "2026-11-30",
-   "title": "観光客誘致へ向け　JALふるさとアンバサダーが大洲市視察【愛媛】",
-   "source": "Infoseek",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuMHZaUzJQTnB6S29CV1BUcDI2RGNrZ3VrLVB2YV9idkRzRGF3ZjZSV09hcHNmeUFXeE15T1BGaGYxWjQ5Ti1CNmhLYmNDSEZYdUtmdjhxdFl4YkFzSHk2NDZBbDgzaWtp0gFuQVVfeXFMUFpHSHd2MmJ1dWNjRDc1bnczVGhmVmI1Nk1wTUtvbWFtWmNsZS0tbHk4LVlqOWRYVjZQWFlya3dCTW5KUXRHcGsyUGdpamgydVRmZjRzQ0VyTWthUy1fWFl0Yy1SbkI2aFN5bndqM1E?oc=5",
-   "sentiment": null,
-   "category": "プロモーション",
-   "prefs": "愛媛県",
-   "search_prefs": "福島県",
-   "scope": "regional",
-   "id": 176
+   "id": 182
   },
   {
    "date": "2026-11-30",
@@ -2123,57 +2195,21 @@
    "sentiment": null,
    "category": "統計",
    "prefs": "",
-   "search_prefs": "富山県",
+   "search_prefs": "鳥取県・佐賀県",
    "scope": "regional",
-   "id": 177
-  },
-  {
-   "date": "2026-11-30",
-   "title": "防災庁の要請を観光関連団体へ周知 地方誘客に向け官民連携【観光庁長官会見】 / 10月の訪日外客数は391万人 前年比0.4％増で単月過去最高に ほか：インバウンド情報まとめ【2026年11月後編】",
-   "source": "PR TIMES",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sUG9heVRKLU5rM2lZNmcyOXhKYkdTb1JJZGdOdlFuaExOTUt6QWNuVjExUjFhOW8tRTNLTHRPSGlmUVNWYnZBdEo1Z1FsM1l2a05hWTZaSkQwV0IwM2haeFRrdzFrdW1wX1E?oc=5",
-   "sentiment": null,
-   "category": "統計",
-   "prefs": "",
-   "search_prefs": "石川県・徳島県",
-   "scope": "regional",
-   "id": 178
+   "id": 183
   },
   {
    "date": "2026-11-30",
    "title": "インバウンド観光客 立山連峰くっきりの晴天 11月上旬並みの気温で空気は乾燥 富山",
-   "source": "Excite エキサイト",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85M1NQcGhYazd5dHlxanpLTzlyR0liVG4zMEl0MVUwbWYwdGVnM0VjbkNlYlVlZXMtQkxBOWdaRVFMemNwb0ZNdmlFMTVmd3pZMXFuRzljZDF6N0h2MnI0ZHRwb2dnTktlWkxtUTd3?oc=5",
+   "source": "TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nRktJcS1PUHhPb09JYmhwN2dQano2ZEJtQjc1eHY2MUZONmVKaEw4TGM2c1BfWjkyLXFmR282WjRqdkJ0d1lSSzBub20xWXBBeEJ2ZUxCUW5iZw?oc=5",
    "sentiment": null,
    "category": "その他",
    "prefs": "富山県",
-   "search_prefs": "高知県",
-   "scope": "regional",
-   "id": 179
-  },
-  {
-   "date": "2026-11-30",
-   "title": "２年連続出展！アジア最大級の旅行博、台湾で開催！人気の日本ブースにて「Cure商品」をアピール",
-   "source": "産経ニュース",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhWWtpcGNETjVqX0FDdnNuenFOdmE1QUlCdmlRN2NsbHNOeWttLTZoMTBPOTd6am5FU0RHcjNEYWZ2SEpZX2VmV0lseFNIdVhBQUw5T3RXQmtFNHVVZVk1YVM2T2QyUG9ZczFYV3h1N04tS2ZJTDc0ejBXdw?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "宮崎県",
-   "scope": "regional",
-   "id": 180
-  },
-  {
-   "date": "2026-11-30",
-   "title": "国際観光旅客税3,000円と宿泊税を比較｜7.1泊で京都市2,840円・熊本市1,420円、財源1,300億円の使途",
-   "source": "HotelBank",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeEZLYmlVdUhFbWZUVEw1MnVDX1EzZk9NanhjdC1vMkJQbDNsLWFzY0xzRVRlTFhXeGtDOHdyWks1bmc2TEtVa0tKbklMZmF3SFJ1SkRUeTFYNHFsVHpqSVJhb2szdFdDajVDSk5OV0Rkdmp2SlhtUGlMczRhRnkxb1lqQWpySHE1T3h6V3Q1OV9OZm1MQ2c?oc=5",
-   "sentiment": null,
-   "category": "宿泊",
-   "prefs": "京都府・熊本県",
    "search_prefs": "",
    "scope": "regional",
-   "id": 181
+   "id": 184
   },
   {
    "date": "2026-11-30",
@@ -2185,19 +2221,7 @@
    "prefs": "",
    "search_prefs": "福島県",
    "scope": "regional",
-   "id": 182
-  },
-  {
-   "date": "2026-11-30",
-   "title": "子どもが外国人相手に英会話を練習 ベトナム観光地の日常",
-   "source": "上毛新聞電子版",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40QWpGYy1MbV9GQzN1bnhvSm1RU1dYdkVQYXRaZmtoTVpmbUJ4cHZNSUNYVjBiSkhQc2pndWNfR2tUM194eFlLU0R2Y0FHYkVnTmRNM09CclNnZw?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "群馬県",
-   "scope": "regional",
-   "id": 183
+   "id": 185
   },
   {
    "date": "2026-11-30",
@@ -2209,19 +2233,7 @@
    "prefs": "埼玉県",
    "search_prefs": "",
    "scope": "regional",
-   "id": 184
-  },
-  {
-   "date": "2026-11-29",
-   "title": "訪日観光ブームは13の都道府県に集中し、残りの34県は取り残されている",
-   "source": "news.lavx.hu",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdURMZjFraHBwWXl2Q3BKbk9fSHlPazI2bmE1OXZHLTFhNmpLU0dQN0Y4OUk1TGJVWV9XVnIzSmtZVDFVZmJXRUNBR2VBUlpCRjY4clg0S0w3cVBabG1SZHBHWGN0Z0tKYmNpVVE4TnhGdGVrb0laOXhfQmZ5ZHJYQ19JeVpXM3FRZUxPeHdEY29tOEcyTG9qUXBmYmd2d0ZZdGFyUGxfTnF4Z3lKb0FndFN0Z2xfY1FaZndOcWo4Qi1BUQ?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "高知県",
-   "scope": "regional",
-   "id": 185
+   "id": 186
   },
   {
    "date": "2026-11-29",
@@ -2233,7 +2245,19 @@
    "prefs": "埼玉県",
    "search_prefs": "",
    "scope": "regional",
-   "id": 186
+   "id": 187
+  },
+  {
+   "date": "2026-11-29",
+   "title": "大阪百貨店１０月５％増 訪日客需要で高額品好調",
+   "source": "日本海新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vdFBOREMtOUV5eWRnWUxiY0NUb2NqcjNNM2pkNVVsS1FzQ21xa1paaG91NnhjR3M2dVNscnh6UlB2SjkyZ1M4YU02RXhUS1pv?oc=5",
+   "sentiment": null,
+   "category": "統計",
+   "prefs": "大阪府",
+   "search_prefs": "鳥取県",
+   "scope": "regional",
+   "id": 188
   },
   {
    "date": "2026-11-29",
@@ -2244,30 +2268,6 @@
    "category": "プロモーション",
    "prefs": "",
    "search_prefs": "奈良県",
-   "scope": "regional",
-   "id": 187
-  },
-  {
-   "date": "2026-11-28",
-   "title": "「外国人観光客の増加」に「若者の車離れ」…需要高まるレンタカー業界の実情とは？",
-   "source": "ウォーカープラス",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LRUlBcjFzMTgza29Fcmg5RFlwRWxwUVdodHJwamZVa0llM28xRGhseFRMYXcyZmI4cVZZb2xKUm5EdTlpVFl6TjJLWVd2dUhSbXFjcUpR0gFbQVVfeXFMTURaTWdSekxtdFpwY3RlTkxrLV8yb2FZSjRieG5fVDdVVTRMMHkzLXpfT3EwUGZPanVNbFo3R2s1bDVoRFpoVW1YeTVMalhJRkNfdnNTYUYzMFJCSQ?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "徳島県・宮崎県",
-   "scope": "regional",
-   "id": 188
-  },
-  {
-   "date": "2026-11-28",
-   "title": "兼六園、尾山神社、金沢城公園…「観光名所めぐり」のようなサル1匹の足取りに住民驚き",
-   "source": "au Webポータル",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93RTlxVWMxQ3B2RTdtM2U3ZGJ0ckJVYVlURDlRUDlmcVhaOUxkLUIySm81MFRqNXowd216S0NaRUdjcm5OSU9BalNTLVZPdzB0SnVkd1pnM014eDBxWjcydkVsb010azNHR3c3Q053?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "",
-   "search_prefs": "石川県",
    "scope": "regional",
    "id": 189
   },
@@ -2315,45 +2315,9 @@
    "sentiment": null,
    "category": "その他",
    "prefs": "東京都",
-   "search_prefs": "奈良県",
-   "scope": "regional",
-   "id": 193
-  },
-  {
-   "date": "2026-11-26",
-   "title": "食や文化で外国人観光客を呼び込む 宮城・塩釜市が体験型ツアー",
-   "source": "khb東日本放送",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2T2JUTWpZcXZGTmhKUUUtWjdvQnMwMVlUdW84dlZVTE1QbG1jbWxybGh3SXhKNUNVelRtVERGR2VoYTRBdmJGd2I1VmIxWXc?oc=5",
-   "sentiment": null,
-   "category": "体験",
-   "prefs": "宮城県",
-   "search_prefs": "茨城県",
-   "scope": "regional",
-   "id": 194
-  },
-  {
-   "date": "2026-11-26",
-   "title": "外国人観光客交流施設「奈良県猿沢イン」がオープン",
-   "source": "ウォーカープラス",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13R3FCc1hVM2s4bDJIemNydmk0X3A5NGZoVDQwbmdHZlBHeTY2Q1NWcWxjYXpURnQzenFjcDNLaV80cTNfazNjZ2dsZ20tdU5yU3E00gFYQVVfeXFMTWZuR3MxZTN2dFlDZTE2bTBNWHJFSlR6eFB1S1JDdEdYbXpwVXBBY2U4aEVVNjZSbndwUHNxenBTTUZ4M244MlQydjRhWlhDVFFMNmpZVXUzSg?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "奈良県",
-   "search_prefs": "茨城県・群馬県・宮崎県",
-   "scope": "regional",
-   "id": 195
-  },
-  {
-   "date": "2026-11-26",
-   "title": "訪日客の観光ルートに変化 南関東から大阪・京都へ向かう動きが増加（りそな総合研究所）",
-   "source": "訪日ラボ",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mV1RIU0hZWVdDc3dycHN1VGNwcHd3SE1EUl9fbkgtR3M2akw5eUJ2SW1BWFRiN3VwVUhVbFZzRGt3S2dMOVlqZkpLMzI4Q3RxYmlNR3JHdzBqa25rYzFv?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "京都府・大阪府",
    "search_prefs": "",
    "scope": "regional",
-   "id": 196
+   "id": 193
   },
   {
    "date": "2026-11-26",
@@ -2365,7 +2329,79 @@
    "prefs": "愛知県",
    "search_prefs": "",
    "scope": "regional",
+   "id": 194
+  },
+  {
+   "date": "2026-11-26",
+   "title": "外国人観光客交流施設「奈良県猿沢イン」がオープン",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13R3FCc1hVM2s4bDJIemNydmk0X3A5NGZoVDQwbmdHZlBHeTY2Q1NWcWxjYXpURnQzenFjcDNLaV80cTNfazNjZ2dsZ20tdU5yU3E00gFYQVVfeXFMTWZuR3MxZTN2dFlDZTE2bTBNWHJFSlR6eFB1S1JDdEdYbXpwVXBBY2U4aEVVNjZSbndwUHNxenBTTUZ4M244MlQydjRhWlhDVFFMNmpZVXUzSg?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "奈良県",
+   "search_prefs": "群馬県・佐賀県・宮崎県",
+   "scope": "regional",
+   "id": 195
+  },
+  {
+   "date": "2026-11-26",
+   "title": "猪苗代のカワセミ水族館が営業再開 大雪による停電解消、観光客ら訪れる",
+   "source": "47NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE82Y2JEdDBzS1FLR3V1RUtEMFpmbzU5ckhQdFlSWFI0RkVCSnhsMm1qdEhZNGlSUWtYX2xQbFZOcTJTa0hpMHNUajdaMA?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "福島県",
+   "scope": "regional",
+   "id": 196
+  },
+  {
+   "date": "2026-11-26",
+   "title": "那須町観光協会、LINE会員サービスを12月1日から本格開始",
+   "source": "旅行新聞",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5haVdXTEtyR2t0UXYtdC14RmhoRVR1OGp3VDZ2NXYxMTMzTF80aUd5Z3dac3Y1QzEzNlBxX0RnRVFYUDBUdUFRZkphZmxudw?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "",
+   "search_prefs": "群馬県",
+   "scope": "regional",
    "id": 197
+  },
+  {
+   "date": "2026-11-26",
+   "title": "長崎－ベトナム、初の航空便運航 年末年始に1往復",
+   "source": "au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hWGVsYjRsem4xTUJKM0M1WGVETGJvbHY3b3IyT2k5bko3eW1XVk1JWjdOUXhqZkVfelV4Rk5kWTdzUm4yOEgtYnhGd2wwbUNlZ3pCU2RBc0ZrS2FyZ0U2aEVZTG5mSV85dUctMlpB?oc=5",
+   "sentiment": null,
+   "category": "航空",
+   "prefs": "長崎県",
+   "search_prefs": "長崎県",
+   "scope": "regional",
+   "id": 198
+  },
+  {
+   "date": "2026-11-26",
+   "title": "訪日客の観光ルートに変化 南関東から大阪・京都へ向かう動きが増加（りそな総合研究所）",
+   "source": "訪日ラボ",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mV1RIU0hZWVdDc3dycHN1VGNwcHd3SE1EUl9fbkgtR3M2akw5eUJ2SW1BWFRiN3VwVUhVbFZzRGt3S2dMOVlqZkpLMzI4Q3RxYmlNR3JHdzBqa25rYzFv?oc=5",
+   "sentiment": null,
+   "category": "その他",
+   "prefs": "京都府・大阪府",
+   "search_prefs": "",
+   "scope": "regional",
+   "id": 199
+  },
+  {
+   "date": "2026-11-26",
+   "title": "長崎−ベトナム、初の航空便運航 年末年始に1往復",
+   "source": "47NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41eW1Fa09wdm5uTzFKQlBpR3JjWDhSOUFKRDlCekFmMXdKRWYyYnpKV0NFYy1oLWl3OF90SW4tNVdtN3RwR01NdDVvdw?oc=5",
+   "sentiment": null,
+   "category": "航空",
+   "prefs": "長崎県",
+   "search_prefs": "長崎県",
+   "scope": "regional",
+   "id": 200
   },
   {
    "date": "2026-11-26",
@@ -2377,67 +2413,19 @@
    "prefs": "新潟県",
    "search_prefs": "",
    "scope": "regional",
-   "id": 198
-  },
-  {
-   "date": "2026-11-24",
-   "title": "泊まってくれない…埼玉、日帰り客の割合が全国最高 観光消費額を7081億円から1兆1300億円へ 外国人観光客も125万人から190万人に 県が第4期観光計画案で目標、意見募集案",
-   "source": "47NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5abGpQNXlQRVFBY2dfVWc3a1RqT3U2eUNqSFJ5Qjd5dFlIek5JeE0zWndrRUFKT0RPSlR4WkVsal9MYzNVazNCVHdTSQ?oc=5",
-   "sentiment": null,
-   "category": "統計",
-   "prefs": "埼玉県",
-   "search_prefs": "",
-   "scope": "regional",
-   "id": 199
-  },
-  {
-   "date": "2026-11-24",
-   "title": "関西観光のかじ取り 近畿運輸局局長 長崎敏志氏に聞く",
-   "source": "観光経済新聞",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PaE5zbmQwX2QwSVFaWlZTZTYtNWJJRUx6dEprWnozYk44Mk45RV9JenJqYnNqMkN3aGV1NjBCcmtwSlE5dHRlQmRrRE1HblZwVzZEag?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "長崎県",
-   "search_prefs": "",
-   "scope": "regional",
-   "id": 200
-  },
-  {
-   "date": "2026-11-20",
-   "title": "大阪訪問の訪日客、満足率が97.2％に 府域訪問率は30.1％に上昇（大阪観光局）",
-   "source": "訪日ラボ",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LdnQtZDFuem9PUDVkeWdnelJHaWhZWXpraE9PUm1FTUg1T3o0QktNSUFuTEpoYVVIendxNmMtQ2t6ZHUxQTNiSTJVbTRydXVGMHJwRjNDckR3MTdubnVJR0NyWVRhZWNoOHBZ?oc=5",
-   "sentiment": null,
-   "category": "統計",
-   "prefs": "大阪府",
-   "search_prefs": "",
-   "scope": "regional",
    "id": 201
   },
   {
-   "date": "2026-11-20",
-   "title": "【11/26開催】東京都・インバウンド受入れセミナーにて訪日ラボが「AI時代の集客術」を講演",
-   "source": "訪日ラボ",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZb25qTzMyOFVibjFOZGo4X1N2SVhLd3A2UllsV3RjbzNXbHAwQUxhNi1URFFnZWJnRGlLZEdSbTdVUXQtcXBsVnNVclg0clNxS3hacjBmdy16UHFSTlE?oc=5",
+   "date": "2026-11-25",
+   "title": "2025年（令和7年）東京都観光客数等実態調査",
+   "source": "東京都産業労働局",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOczRNZGNfa1J3bnNGT3drbnZKUW9DRm9fMHRzQWN5UWN5RFpWeThwblhtM1lvSHNhZjZqVGdFcHlZYWVPanVfN1JTUlE2RlJodHdFanFwbEVlZWkwRWVDaFQ3N1djZ21KajllOE56N2sxVWlpeXE2UXhjVFZqSUh6c0NR?oc=5",
    "sentiment": null,
-   "category": "プロモーション",
+   "category": "その他",
    "prefs": "東京都",
    "search_prefs": "",
    "scope": "regional",
    "id": 202
-  },
-  {
-   "date": "2026-11-20",
-   "title": "冬の訪日客の温泉地検索、大分県が首位 アゴダ調査",
-   "source": "日本経済新聞",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Oc041aW8zdmNjTS15WEJuR1d5SDBFRE9mUEllYVRKb2Q5RFhWWkthUFJqNk45Ml9EWHN2MnVhZ29WVXVRUWxsYnRoR05yOE5mRkZ3cDJqWnpFclU2ZkVxTV9XYlhxdm9fSnFuNg?oc=5",
-   "sentiment": null,
-   "category": "その他",
-   "prefs": "大分県",
-   "search_prefs": "",
-   "scope": "regional",
-   "id": 203
   }
  ]
 }
