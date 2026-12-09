@@ -19,7 +19,7 @@
   - 「【要確認】統計の取り込みを止めました」：過去の値が変わった・表の形が変わったなど。Claude に依頼。
   - 「【監視】公開中のページに異常があります」：ページが開けない・数字が出ない・データが古い・自動処理の失敗。直ると自動で閉じる。
   - 「【お知らせ】…」：消費動向調査・FF-Data の新しい公表、ダイヤ改正（空港の便数）、Secrets 未登録など。対応後に閉じる。
-- 地域版を増やすときは scripts/area/areas.json に1行（slug・地域名・Secrets名・salt・Googleサイトの案内ページURL）を足し、Secrets に同じ名前でパスワードを登録する（ワークフローの変更は不要）。地域版の統計を自動で新しくするには、Secrets に AREA_PASS_<地域> の登録が必要（未登録だと地域版は前回の暗号化時点のまま）。
+- 地域版を増やすときは scripts/area/areas.json に1行（slug・地域名・Secrets名・salt・Googleサイトの案内ページURL）を足し、Secrets に同じ名前でパスワードを登録し、update-feeds.yml と monitor.yml の env に1行足す。地域版の統計を自動で新しくするには、Secrets に AREA_PASS_<地域> の登録が必要（未登録だと地域版は前回の暗号化時点のまま）。
 - Claude の予定タスク「インバウンドアトラス 週次点検・更新」（毎週月曜 8:44、Claudeの利用枠を使う）：点検（Issue・Actionsの失敗・表示・主要数値の照合）と、手作業のデータ（消費動向調査・FF-Data・空港の便数・公表日カレンダー）の更新をブランチ claude-preview に用意し、ラベル claude-approval の承認待ちIssueを作る。承認（「公開して」）は同じ approve-stats.yml が処理する。
 - Claude のダッシュボード（claude.ai）は自動では更新されない。公開ページ（GitHub）が正本。Claude で作業するときに、公開ページの ib-data から取り込み直す。
 
