@@ -12,5 +12,320 @@
     "secret": "AREA_PASS_HOKKAIDO",
     "salt": "add1bebea0cf1aec7651e49a43188d02",
     "site": "https://www.capitalist.jp/inbound-atlas-hokkaido"
+  },
+  {
+    "slug": "aomori",
+    "region": "青森県",
+    "secret": "AREA_PASS_AOMORI",
+    "salt": "5b94f8db538a11819a12427d82126164",
+    "site": "https://www.capitalist.jp/inbound-atlas-aomori"
+  },
+  {
+    "slug": "iwate",
+    "region": "岩手県",
+    "secret": "AREA_PASS_IWATE",
+    "salt": "4b0cad5a1427766ee84ceb9a1fa4b699",
+    "site": "https://www.capitalist.jp/inbound-atlas-iwate"
+  },
+  {
+    "slug": "miyagi",
+    "region": "宮城県",
+    "secret": "AREA_PASS_MIYAGI",
+    "salt": "a193a2bcb6ccf2d098721e1a0af0e049",
+    "site": "https://www.capitalist.jp/inbound-atlas-miyagi"
+  },
+  {
+    "slug": "akita",
+    "region": "秋田県",
+    "secret": "AREA_PASS_AKITA",
+    "salt": "a0a5b09cf59258d70f93f549909bb3a7",
+    "site": "https://www.capitalist.jp/inbound-atlas-akita"
+  },
+  {
+    "slug": "yamagata",
+    "region": "山形県",
+    "secret": "AREA_PASS_YAMAGATA",
+    "salt": "0f9513343eb028fd097416a3f7234174",
+    "site": "https://www.capitalist.jp/inbound-atlas-yamagata"
+  },
+  {
+    "slug": "fukushima",
+    "region": "福島県",
+    "secret": "AREA_PASS_FUKUSHIMA",
+    "salt": "8757541c7f2b135e89f6b511773b46ca",
+    "site": "https://www.capitalist.jp/inbound-atlas-fukushima"
+  },
+  {
+    "slug": "ibaraki",
+    "region": "茨城県",
+    "secret": "AREA_PASS_IBARAKI",
+    "salt": "0acf0835cec8ee5252926e44f605b9ed",
+    "site": "https://www.capitalist.jp/inbound-atlas-ibaraki"
+  },
+  {
+    "slug": "tochigi",
+    "region": "栃木県",
+    "secret": "AREA_PASS_TOCHIGI",
+    "salt": "7564b43a73bafb5bdd555ce243d71d72",
+    "site": "https://www.capitalist.jp/inbound-atlas-tochigi"
+  },
+  {
+    "slug": "gunma",
+    "region": "群馬県",
+    "secret": "AREA_PASS_GUNMA",
+    "salt": "61d88c72b1a5d42435a10240acf049a6",
+    "site": "https://www.capitalist.jp/inbound-atlas-gunma"
+  },
+  {
+    "slug": "saitama",
+    "region": "埼玉県",
+    "secret": "AREA_PASS_SAITAMA",
+    "salt": "e27d98ef341a19adc397d6da69b76410",
+    "site": "https://www.capitalist.jp/inbound-atlas-saitama"
+  },
+  {
+    "slug": "chiba",
+    "region": "千葉県",
+    "secret": "AREA_PASS_CHIBA",
+    "salt": "e0514247771510708036ea9de5908a8f",
+    "site": "https://www.capitalist.jp/inbound-atlas-chiba"
+  },
+  {
+    "slug": "tokyo",
+    "region": "東京都",
+    "secret": "AREA_PASS_TOKYO",
+    "salt": "18b26f15b6b861c092c8900095a0fd63",
+    "site": "https://www.capitalist.jp/inbound-atlas-tokyo"
+  },
+  {
+    "slug": "kanagawa",
+    "region": "神奈川県",
+    "secret": "AREA_PASS_KANAGAWA",
+    "salt": "e143d1b4e6ee5d5fa956e22594405cd4",
+    "site": "https://www.capitalist.jp/inbound-atlas-kanagawa"
+  },
+  {
+    "slug": "niigata",
+    "region": "新潟県",
+    "secret": "AREA_PASS_NIIGATA",
+    "salt": "4c4dfb24bdffd4c9d8711b957c6bd9e1",
+    "site": "https://www.capitalist.jp/inbound-atlas-niigata"
+  },
+  {
+    "slug": "toyama",
+    "region": "富山県",
+    "secret": "AREA_PASS_TOYAMA",
+    "salt": "460ca103ba5be3d55ac7dec5736c9d06",
+    "site": "https://www.capitalist.jp/inbound-atlas-toyama"
+  },
+  {
+    "slug": "ishikawa",
+    "region": "石川県",
+    "secret": "AREA_PASS_ISHIKAWA",
+    "salt": "e696ad9450f2dfe8333b5c3877e53ec7",
+    "site": "https://www.capitalist.jp/inbound-atlas-ishikawa"
+  },
+  {
+    "slug": "fukui",
+    "region": "福井県",
+    "secret": "AREA_PASS_FUKUI",
+    "salt": "5730103657d5c2c7c40a627663a5297f",
+    "site": "https://www.capitalist.jp/inbound-atlas-fukui"
+  },
+  {
+    "slug": "yamanashi",
+    "region": "山梨県",
+    "secret": "AREA_PASS_YAMANASHI",
+    "salt": "c46f4b4b46c4b1d3245af2a5b5add3bc",
+    "site": "https://www.capitalist.jp/inbound-atlas-yamanashi"
+  },
+  {
+    "slug": "nagano",
+    "region": "長野県",
+    "secret": "AREA_PASS_NAGANO",
+    "salt": "2fbe4f56e941d124eb55e2042b0f34f5",
+    "site": "https://www.capitalist.jp/inbound-atlas-nagano"
+  },
+  {
+    "slug": "gifu",
+    "region": "岐阜県",
+    "secret": "AREA_PASS_GIFU",
+    "salt": "2eb38cc7e49be62488eaf1b76c2edc41",
+    "site": "https://www.capitalist.jp/inbound-atlas-gifu"
+  },
+  {
+    "slug": "shizuoka",
+    "region": "静岡県",
+    "secret": "AREA_PASS_SHIZUOKA",
+    "salt": "24cb441995effeef148b1bbb8686f2fb",
+    "site": "https://www.capitalist.jp/inbound-atlas-shizuoka"
+  },
+  {
+    "slug": "aichi",
+    "region": "愛知県",
+    "secret": "AREA_PASS_AICHI",
+    "salt": "7217a0447a8ece2f1d86b1ae18ca8af0",
+    "site": "https://www.capitalist.jp/inbound-atlas-aichi"
+  },
+  {
+    "slug": "mie",
+    "region": "三重県",
+    "secret": "AREA_PASS_MIE",
+    "salt": "541f8337587cf4b4fdbd0b4528ed3ba6",
+    "site": "https://www.capitalist.jp/inbound-atlas-mie"
+  },
+  {
+    "slug": "shiga",
+    "region": "滋賀県",
+    "secret": "AREA_PASS_SHIGA",
+    "salt": "a934bdb59a98dfabcfaab69b5a22a4f1",
+    "site": "https://www.capitalist.jp/inbound-atlas-shiga"
+  },
+  {
+    "slug": "kyoto",
+    "region": "京都府",
+    "secret": "AREA_PASS_KYOTO",
+    "salt": "8703c1b96a40d211877a915384a5acd0",
+    "site": "https://www.capitalist.jp/inbound-atlas-kyoto"
+  },
+  {
+    "slug": "osaka",
+    "region": "大阪府",
+    "secret": "AREA_PASS_OSAKA",
+    "salt": "4354ef38380f0f0370009bffea705145",
+    "site": "https://www.capitalist.jp/inbound-atlas-osaka"
+  },
+  {
+    "slug": "hyogo",
+    "region": "兵庫県",
+    "secret": "AREA_PASS_HYOGO",
+    "salt": "66388f760986deb7cf0cab05419d6291",
+    "site": "https://www.capitalist.jp/inbound-atlas-hyogo"
+  },
+  {
+    "slug": "nara",
+    "region": "奈良県",
+    "secret": "AREA_PASS_NARA",
+    "salt": "2360cff4d98e219d02b881a5db1a39e9",
+    "site": "https://www.capitalist.jp/inbound-atlas-nara"
+  },
+  {
+    "slug": "wakayama",
+    "region": "和歌山県",
+    "secret": "AREA_PASS_WAKAYAMA",
+    "salt": "0a1f919cb4d4c9875beb6d75f307545e",
+    "site": "https://www.capitalist.jp/inbound-atlas-wakayama"
+  },
+  {
+    "slug": "tottori",
+    "region": "鳥取県",
+    "secret": "AREA_PASS_TOTTORI",
+    "salt": "d8df65d60751928ad91a9a24b4e5ae62",
+    "site": "https://www.capitalist.jp/inbound-atlas-tottori"
+  },
+  {
+    "slug": "shimane",
+    "region": "島根県",
+    "secret": "AREA_PASS_SHIMANE",
+    "salt": "48ba8acf93e853afeeebf0e295510eaf",
+    "site": "https://www.capitalist.jp/inbound-atlas-shimane"
+  },
+  {
+    "slug": "hiroshima",
+    "region": "広島県",
+    "secret": "AREA_PASS_HIROSHIMA",
+    "salt": "403cba233ac0cf677ef80d0132c3ba3d",
+    "site": "https://www.capitalist.jp/inbound-atlas-hiroshima"
+  },
+  {
+    "slug": "yamaguchi",
+    "region": "山口県",
+    "secret": "AREA_PASS_YAMAGUCHI",
+    "salt": "cef41ba0a78069dd090932e2cd76a673",
+    "site": "https://www.capitalist.jp/inbound-atlas-yamaguchi"
+  },
+  {
+    "slug": "tokushima",
+    "region": "徳島県",
+    "secret": "AREA_PASS_TOKUSHIMA",
+    "salt": "30f0094a3535b95f3f7a5a5de06f27b4",
+    "site": "https://www.capitalist.jp/inbound-atlas-tokushima"
+  },
+  {
+    "slug": "kagawa",
+    "region": "香川県",
+    "secret": "AREA_PASS_KAGAWA",
+    "salt": "d46daff8e8d147a6bf556f21f53adc71",
+    "site": "https://www.capitalist.jp/inbound-atlas-kagawa"
+  },
+  {
+    "slug": "ehime",
+    "region": "愛媛県",
+    "secret": "AREA_PASS_EHIME",
+    "salt": "c053cf1d66ffc1f1e3d9fb1193c13c4a",
+    "site": "https://www.capitalist.jp/inbound-atlas-ehime"
+  },
+  {
+    "slug": "kochi",
+    "region": "高知県",
+    "secret": "AREA_PASS_KOCHI",
+    "salt": "dfa94e5ae79d43cb5ce9d41ae9213327",
+    "site": "https://www.capitalist.jp/inbound-atlas-kochi"
+  },
+  {
+    "slug": "fukuoka",
+    "region": "福岡県",
+    "secret": "AREA_PASS_FUKUOKA",
+    "salt": "91e2bfae52c25b9fcfbafab4454c2655",
+    "site": "https://www.capitalist.jp/inbound-atlas-fukuoka"
+  },
+  {
+    "slug": "saga",
+    "region": "佐賀県",
+    "secret": "AREA_PASS_SAGA",
+    "salt": "ab843d81f6107b1d5deabce3e89a00cb",
+    "site": "https://www.capitalist.jp/inbound-atlas-saga"
+  },
+  {
+    "slug": "nagasaki",
+    "region": "長崎県",
+    "secret": "AREA_PASS_NAGASAKI",
+    "salt": "df70fcb103187e72e13ea6a69f62cc8c",
+    "site": "https://www.capitalist.jp/inbound-atlas-nagasaki"
+  },
+  {
+    "slug": "kumamoto",
+    "region": "熊本県",
+    "secret": "AREA_PASS_KUMAMOTO",
+    "salt": "92e44fca9e501c15745ab012d1c3e0d0",
+    "site": "https://www.capitalist.jp/inbound-atlas-kumamoto"
+  },
+  {
+    "slug": "oita",
+    "region": "大分県",
+    "secret": "AREA_PASS_OITA",
+    "salt": "2185a58517f1c18844357f5674951082",
+    "site": "https://www.capitalist.jp/inbound-atlas-oita"
+  },
+  {
+    "slug": "miyazaki",
+    "region": "宮崎県",
+    "secret": "AREA_PASS_MIYAZAKI",
+    "salt": "0d7d3037a6f88c8d65d3e4143c688a80",
+    "site": "https://www.capitalist.jp/inbound-atlas-miyazaki"
+  },
+  {
+    "slug": "kagoshima",
+    "region": "鹿児島県",
+    "secret": "AREA_PASS_KAGOSHIMA",
+    "salt": "20937cc19894555137332dc7046afdcd",
+    "site": "https://www.capitalist.jp/inbound-atlas-kagoshima"
+  },
+  {
+    "slug": "okinawa",
+    "region": "沖縄県",
+    "secret": "AREA_PASS_OKINAWA",
+    "salt": "fd03ff2bf46748bf17b505a0e080f726",
+    "site": "https://www.capitalist.jp/inbound-atlas-okinawa"
   }
 ]

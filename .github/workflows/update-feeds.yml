@@ -52,6 +52,7 @@ jobs:
         env:
           AREA_PASS_OKAYAMA: ${{ secrets.AREA_PASS_OKAYAMA }}
           AREA_PASS_HOKKAIDO: ${{ secrets.AREA_PASS_HOKKAIDO }}
+          AREA_PASSWORDS: ${{ secrets.AREA_PASSWORDS }}
         run: |
           python3 -I scripts/area/build_area.py index.html scripts/area/areas.json "$RUNNER_TEMP/area_plain"
           bash scripts/area/encrypt_areas.sh "$RUNNER_TEMP/area_plain" _site

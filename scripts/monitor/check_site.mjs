@@ -1,6 +1,6 @@
 // インバウンドアトラスの監視：公開中のページを実際にブラウザで開いて、壊れていないか・古くなっていないかを確かめる。
 // 使い方: node scripts/monitor/check_site.mjs <結果JSONの出力先>
-// 環境変数: BASE_URL（既定 GitHub Pages）、AREA_PASS_<SLUG> または SECRETS_JSON（あれば地域版を解錠して中身まで確認）
+// 環境変数: BASE_URL（既定 GitHub Pages）、AREA_PASS_<SLUG> または AREA_PASSWORDS（あれば地域版を解錠して中身まで確認）
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 
@@ -8,8 +8,8 @@ const BASE = (process.env.BASE_URL || 'https://haradamunechika-dot.github.io/Inb
 const AREAS = JSON.parse(fs.readFileSync(new URL('../area/areas.json', import.meta.url), 'utf8'));
 const SITES = [{ name: 'Googleサイト（全国版）', url: 'https://www.capitalist.jp/inbound-atlas' }]
   .concat(AREAS.filter((a) => a.site).map((a) => ({ name: `Googleサイト（${a.region}版）`, url: a.site })));
-let SECRETS = {};
-try { SECRETS = JSON.parse(process.env.SECRETS_JSON || '{}') || {}; } catch (e) { SECRETS = {}; }
+let PW = {};
+try { PW = JSON.parse(process.env.AREA_PASSWORDS || '{}') || {}; } catch (e) { PW = {}; }
 const out = process.argv[2] || 'monitor.json';
 const results = [];
 const add = (level, name, detail) => results.push({ level, name, detail });  // level: ok / warn / error
@@ -102,14 +102,19 @@ try {
     page.on('pageerror', (e) => errs.push(e.message));
     page.on('dialog', (d) => d.dismiss());
     const resp = await page.goto(bust(url), { waitUntil: 'load', timeout: 60000 });
-    if (!resp || resp.status() !== 200) { add('error', `${a.region}版`, `ページが開けない（HTTP ${resp && resp.status()}）`); await page.close(); continue; }
+    if (!resp || resp.status() !== 200) {
+      const noPass = !(process.env[a.secret] || PW[a.slug]);
+      add(noPass ? 'warn' : 'error', `${a.region}版`, noPass ? 'まだ公開されていない（Secrets の AREA_PASSWORDS にパスワードを登録すると公開される）' : `ページが開けない（HTTP ${resp && resp.status()}）`);
+      await page.close(); continue;
+    }
     const gate = await page.$('input[type=password]');
     if (!gate) { add('error', `${a.region}版`, 'パスワード入力画面が出ない（暗号化されていない可能性）'); await page.close(); continue; }
-    const pass = process.env[a.secret] || SECRETS[a.secret];
-    if (!pass) { add('warn', `${a.region}版`, `パスワード画面は正常。GitHub の Secrets「${a.secret}」が未登録のため、中身の確認と統計の自動更新ができません`); await page.close(); continue; }
+    const pass = process.env[a.secret] || PW[a.slug];
+    if (!pass) { add('warn', `${a.region}版`, `パスワード画面は正常。GitHub の Secrets（AREA_PASSWORDS）にこの地域のパスワードが無いため、中身の確認と統計の自動更新ができません`); await page.close(); continue; }
     await page.fill('input[type=password]', pass);
     await page.click('button, input[type=submit]');
-    await page.waitForTimeout(7000);
+    try { await page.waitForSelector('#kpi-pref .ib-kpi-val', { timeout: 20000 }); } catch (e) { /* 下で判定 */ }
+    await page.waitForTimeout(2500);
     if (await page.$('input[type=password]')) { add('error', `${a.region}版`, 'Secrets のパスワードで開けない（パスワードの食い違い）'); await page.close(); continue; }
     await inspect(page, `${a.region}版（解錠後）`, a.region);
     if (errs.length) add('error', `${a.region}版のスクリプト`, errs.slice(0, 3).join(' / '));
