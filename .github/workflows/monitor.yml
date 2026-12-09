@@ -1,0 +1,61 @@
+name: 監視（全国版・地域版・Googleサイト）
+
+# 公開中のページを実際にブラウザで開いて確かめる。
+# - 毎朝 日本時間 7:20
+# - 公開（ニュース・為替の更新、統計の公開）が終わるたび
+# - 自動処理が失敗したとき
+# 問題があれば GitHub の Issue で知らせ、直れば自動で閉じる。公開リポジトリなので費用はかからない。
+on:
+  schedule:
+    - cron: '20 22 * * *'
+  workflow_run:
+    workflows: ['ニュース・為替の自動更新と公開', '統計の自動取り込み（承認待ちを作る）', '統計の公開（承認コメントで実行）']
+    types: [completed]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: monitor
+  cancel-in-progress: true
+
+jobs:
+  check:
+    # 公開の処理は終わってから1分待って確かめる。承認コメント以外のコメントで動いた（skipped）ものは見ない
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'skipped'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: ブラウザを用意
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: 公開の反映を待つ
+        if: github.event_name == 'workflow_run'
+        run: sleep 60
+      - name: ページを確かめる
+        continue-on-error: true
+        env:
+          AREA_PASS_OKAYAMA: ${{ secrets.AREA_PASS_OKAYAMA }}
+        run: node scripts/monitor/check_site.mjs site.json
+      - name: 公表元を確かめる（手作業で更新するデータ）
+        continue-on-error: true
+        run: python3 -I scripts/monitor/check_sources.py index.html sources.json
+      - name: 結果を知らせる
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+          FAILED: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'failure' && format('「{0}」が失敗しました：{1}', github.event.workflow_run.name, github.event.workflow_run.html_url) || '' }}
+        run: python3 -I scripts/monitor/report.py site.json sources.json "$FAILED"

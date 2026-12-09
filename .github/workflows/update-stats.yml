@@ -1,0 +1,82 @@
+name: 統計の自動取り込み（承認待ちを作る）
+
+# 毎日 日本時間 18:40 に、観光庁の宿泊旅行統計と JNTO の訪日外客数を確認する。
+# 新しい公表があれば、データを入れたページをブランチ stats-preview に置き、
+# 「承認待ち」の Issue を作る。Issue に「公開して」とコメントすると公開される（approve-stats.yml）。
+# GitHub の公開リポジトリなので、実行に費用はかからない。
+on:
+  schedule:
+    - cron: '40 9 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: stats-update
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install openpyxl==3.1.5
+      - name: 公表統計を確認して取り込む
+        run: |
+          W="$RUNNER_TEMP/work"
+          python3 -I scripts/stats/update_stats.py "$W"
+          if [ -f "$W/index.html" ]; then python3 -I scripts/stats/finalize.py "$W"; fi
+      - name: 結果に応じて「承認待ち」または「要確認」の Issue を作る
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          W="$RUNNER_TEMP/work"
+          MIS=$(python3 -c "import json;print(len(json.load(open('$W/report.json'))['mismatches']))")
+          if [ "$MIS" != "0" ]; then
+            python3 - "$W" > "$W/body.md" <<'PY'
+          import json, sys, os
+          r = json.load(open(sys.argv[1] + '/report.json'))
+          print('@' + os.environ['OWNER'] + ' 統計の取り込みで、確認が必要な点が見つかりました。**公開はしていません。**\n')
+          print('\n'.join('- ' + x for x in r['mismatches']))
+          print('\n公表元の表の形が変わった、または過去の値が修正された可能性があります。Claude に「統計の要確認Issueを見て」と依頼してください。')
+          PY
+            python3 -I scripts/ci/issue.py open stats-check "【要確認】統計の取り込みを止めました" "$W/body.md"
+            exit 0
+          fi
+          [ -f "$W/index.html" ] || { echo "新しい公表なし"; exit 0; }
+          TITLE=$(python3 -c "
+          import json; r=json.load(open('$W/report.json'))['latest']
+          f=lambda ym: f'{int(ym[:4])}年{int(ym[5:])}月'
+          print(f\"【承認待ち】統計の更新（宿泊 {f(r['nights'])}分・訪日外客数 {f(r['arrivals'])}）\")")
+          BASE=$(git rev-parse HEAD)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B stats-preview
+          cp "$W/index.html" index.html
+          git add index.html
+          git commit -q -m "統計の更新（承認待ち）" -m "base: $BASE"
+          git push -f origin stats-preview
+          if python3 -I scripts/ci/issue.py find stats-approval | grep -qF "$TITLE"; then echo "承認待ちの Issue はすでにあります"; exit 0; fi
+          {
+            echo "@$OWNER 新しい統計が公表されたので、取り込んでおきました。**まだ公開していません。**"
+            echo
+            echo "### 主な数値（公表資料と照合してください）"
+            cat "$W/summary.md"
+            echo
+            echo "### 公開のしかた"
+            echo "- このIssueに **公開して** とだけコメントすると、全国版と地域版に反映されます（数分）。"
+            echo "- 公開しない場合は、このIssueを閉じてください。翌日以降の確認で、また承認待ちになります。"
+            echo
+            echo "<sub>差分：https://github.com/${GITHUB_REPOSITORY}/compare/main...stats-preview</sub>"
+          } > "$W/body.md"
+          python3 -I scripts/ci/issue.py open stats-approval "$TITLE" "$W/body.md"
+          python3 -I scripts/ci/issue.py close stats-check "新しい取り込みで問題がなくなったため閉じます。" || true
