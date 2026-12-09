@@ -581,13 +581,7 @@ details.ib-more[open] > summary { border-bottom: 1px solid var(--ib-line); margi
 .ib-goal-dl dd { margin: 0; color: var(--ib-text); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
 .ib-goal-src { margin-top: 10px; font-size: var(--ib-fs-xs); color: var(--ib-text-3); overflow-wrap: anywhere; }
 .ib-goal-src a { color: var(--ib-blue); }
-.ib-measures { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
-.ib-measures li { border: 1px solid var(--ib-line); border-radius: var(--ib-radius-sm); padding: 12px 14px; background: var(--ib-surface); min-width: 0; }
-.ib-measures b { display: block; font-size: var(--ib-fs-md); color: var(--ib-navy); margin-bottom: 4px; }
-.ib-measures p { margin: 0; font-size: var(--ib-fs-sm); color: var(--ib-text-2); line-height: 1.7; }
-.ib-measures .ib-why { margin-top: 6px; font-size: var(--ib-fs-xs); color: var(--ib-text-3); }
-.ib-measures .ib-kind { display: inline-block; margin-bottom: 6px; font-size: var(--ib-fs-xs); color: var(--ib-text-3); border: 1px solid var(--ib-line-strong); border-radius: 4px; padding: 0 6px; }
-@media print { #card-goal, #card-measures { break-inside: avoid; } }
+@media print { #card-goal { break-inside: avoid; } }
 @media (max-width: 1100px) { .ib-ff-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .ib-ff-kpis { grid-template-columns: minmax(0, 1fr); } }
 </style>
@@ -757,18 +751,6 @@ details.ib-more[open] > summary { border-bottom: 1px solid var(--ib-line); margi
         <p><b>必要な伸び</b>＝目標の年まで毎年同じ割合で伸びると仮定した場合の、年あたりの伸び率（独自計算）。<b>直近1年の伸び</b>は、直近12か月とその前の12か月の比較です。将来の予測ではありません。</p>
         <p><b>注意</b>：計画によっては県独自の集計で目標を立てています。その場合は基準が異なるため、達成率は参考値です。観光消費額は県ごとに推計方法が異なるため、目標値のみを示し、訪日客の消費額は観光庁の推計（2025年）を参考として並べています。</p>
       </div>
-    </div>
-
-    <div class="ib-card pv ib-gap" id="card-measures">
-      <div class="ib-card-h">
-        <div>
-          <h3>目標の達成に向けた施策の候補</h3>
-          <p class="ib-meta">掲載データから読み取れる特徴をもとに、取り組みの候補を自動で並べています。効果を約束するものではありません。採否は地域の事情に合わせてご判断ください。</p>
-        </div>
-        <div class="ib-tools"><span class="ib-src is-calc">データから自動抽出</span></div>
-      </div>
-      <ul class="ib-measures" id="measures-list"></ul>
-      <p class="ib-note" id="measures-note"></p>
     </div>
 
     <div class="ib-card ib-points-card" id="card-points">
@@ -1505,7 +1487,7 @@ details.ib-more[open] > summary { border-bottom: 1px solid var(--ib-line); margi
         </div>
         <div class="ib-card" id="card-ff-natmode">
           <div class="ib-card-h"><div>
-            <h3>県をまたぐ移動の国籍・地域と交通手段（全国）</h3>
+            <h3>訪日外国人流動データの国籍・地域と交通手段（全国）</h3>
             <p class="ib-meta"><span class="ib-k">単位</span>%<span class="ib-k">期間</span><span class="ff-y">—</span></p>
           </div><div class="ib-tools"><span class="ib-src is-calc">独自計算</span></div></div>
           <p class="ib-meta" style="margin-top: 8px;"><span class="ib-k">国籍・地域</span>県外・海外から都道府県に入った人の構成</p>
@@ -3821,81 +3803,6 @@ dash.calc('news_counts', {
     body.replaceChildren(grid, src);
   };
 
-  // ---------- 目標の達成に向けた施策の候補 ----------
-  const drawMeasures = () => {
-    const card = document.getElementById('card-measures');
-    const list = document.getElementById('measures-list');
-    if (!card || !list || isNat() || !visible(card)) return;
-    if (!prep(list, ['plan_targets', 'nights_monthly', 'regions'])) return;
-    const mem = membersOf();
-    if (mem.length !== 1) { list.replaceChildren(); return; }
-    const pref = mem[0];
-    const R = goalRoll(pref);
-    const t = dash.data('plan_targets').data.find((r) => r.pref === pref);
-    const items = [];
-    const add = (kind, title, text, why) => items.push({ kind, title, text, why });
-    const get = (id) => (dash.data(id).status === 'ok' ? dash.data(id).data : []);
-
-    // 季節の偏り
-    if (R) {
-      const ms = R.months.map((r) => ({ m: Number(r.ym.slice(5)), v: r.foreign }));
-      const mx = ms.reduce((a, b) => (b.v > a.v ? b : a)); const mn = ms.reduce((a, b) => (b.v < a.v ? b : a));
-      const low = ms.slice().sort((a, b) => a.v - b.v).slice(0, 3).map((x) => x.m).sort((a, b) => a - b);
-      if (mn.v > 0 && mx.v / mn.v >= 2) add('宿泊を増やす', '閑散期の誘客', `外国人の宿泊が少ない${low.join('・')}月に向けて、季節の体験・祭り・食を組み合わせた商品をつくり、旅行会社やSNSで先回りして発信します。`, `直近12か月で最も多い${mx.m}月は、最も少ない${mn.m}月の${d3.format('.1f')(mx.v / mn.v)}倍（宿泊旅行統計）`);
-    }
-    // 市場の偏り
-    const nat = get('nationality_2025').filter((r) => r.pref === pref && r.nights > 0 && !/その他|不詳/.test(r.nationality)).sort((a, b) => b.nights - a.nights);
-    if (nat.length >= 3) {
-      const tot = nat.reduce((s, r) => s + r.nights, 0);
-      const sh = nat[0].nights / tot * 100;
-      if (sh >= 35) add('宿泊を増やす', '市場の分散', `${nat[0].nationality}からの宿泊が大きな割合を占めています。為替や航空便の変化に左右されにくいよう、${nat[1].nationality}・${nat[2].nationality}など次の市場向けの発信と商品づくりを強めます。`, `2025年の外国人延べ宿泊者数の国籍別内訳で、${nat[0].nationality}が${d3.format('.0f')(sh)}%（宿泊旅行統計・国籍が分かる分）`);
-      else add('宿泊を増やす', '上位市場での認知拡大', `上位の${nat[0].nationality}・${nat[1].nationality}・${nat[2].nationality}に向けて、現地の言葉での発信と、現地の旅行会社・インフルエンサーとの連携を進めます。`, `2025年の国籍別の上位3市場（宿泊旅行統計）`);
-    }
-    // 稼働率
-    const occ = get('occupancy_monthly').filter((r) => r.pref === pref && r.total != null).sort((a, b) => (a.ym < b.ym ? -1 : 1)).slice(-12);
-    if (occ.length === 12) {
-      const avg = occ.reduce((s, r) => s + r.total, 0) / 12;
-      if (avg >= 65) add('受け皿を広げる', '宿泊の受け皿づくり', '客室が埋まりやすい状況です。空き家・古民家を使った分散型の宿や、受け入れ時期をずらす料金設定など、泊まれる場所と時期を広げる取り組みを検討します。', `直近12か月の客室稼働率の平均 ${d3.format('.1f')(avg)}%（宿泊旅行統計）`);
-      else add('宿泊を増やす', '空室のある時期の活用', '客室には余裕があります。平日・閑散期の連泊プランや、日帰り客を宿泊につなげる夜の体験づくりで、今ある客室を活かします。', `直近12か月の客室稼働率の平均 ${d3.format('.1f')(avg)}%（宿泊旅行統計）`);
-    }
-    // 滞在日数
-    const vs = get('visitors_2025').find((r) => r.pref === pref);
-    if (vs && vs.avg_nights != null) {
-      add('消費を増やす', '滞在を延ばす・消費を増やす', '1回の訪問で泊まる日数と、使うお金を増やす工夫です。周辺地域と組んだ2泊以上の周遊ルート、地元の食や工芸の体験、夜の楽しみ方を商品にします。', `訪日客の平均泊数 ${d3.format('.1f')(vs.avg_nights)}泊、1人あたり消費額 ${d3.format('.1f')(vs.spend_per_visitor_man_yen)}万円（観光庁の推計、2025年）`);
-    }
-    // 県をまたぐ移動
-    const ff = get('ff_flows');
-    if (ff.length) {
-      const ys = [...new Set(ff.map((r) => r.year))].sort((a, b) => b - a);
-      const y = ys[0];
-      const inflow = new Map();
-      ff.forEach((r) => { if (r.year === y && r.kind === 'od' && r.o_type === 'pref' && r.d_type === 'pref' && r.d === pref && r.o !== pref) inflow.set(r.o, (inflow.get(r.o) || 0) + r.v); });
-      const top = [...inflow.entries()].sort((a, b) => b[1] - a[1]).slice(0, 2);
-      if (top.length) add('宿泊を増やす', '近隣県と組んだ周遊', `${top.map((x) => x[0]).join('・')}から移ってくる訪日客が多い地域です。その県のDMOや交通事業者と組み、立ち寄りを宿泊に変える周遊商品をつくります。`, `${y}年に県外から入った訪日客の移動元の上位（国交省 FF-Data）`);
-    }
-    // 交通（候補の一つ）
-    const fl = get('flights_weekly').filter((r) => r.pref === pref && r.weekly_round_trips > 0);
-    const cr = get('cruise_2025').filter((r) => r.pref === pref);
-    const crN = cr.reduce((s, r) => s + (r.calls_foreign_line || 0), 0);
-    let why = [];
-    if (fl.length) why.push(`国際便 週${d3.format(',.1f')(fl.reduce((s, r) => s + r.weekly_round_trips, 0))}往復（${fl.map((r) => r.port).join('・')}、2026冬ダイヤ）`);
-    else why.push('県内の空港に国際線の定期便なし（2026冬ダイヤ）');
-    if (crN) why.push(`外国船社のクルーズ寄港 ${crN}回（2025年）`);
-    add('交通（候補の一つ）', '国際線・クルーズの受け入れ', '路線の誘致そのものは県・空港管理者・航空会社の領域です。観光協会・DMOは、宿泊や移動のデータで需要の根拠を示し、到着後の二次交通や受け入れ体制を整えることで後押しできます。', why.join('、'));
-    // 発信
-    add('発信', 'SNS上の声を拾った発信', '訪れた外国人がInstagram・Xに残した投稿を集め、評価されている場所・食・体験を見つけて発信と商品づくりに活かします。', 'データからの抽出ではなく、一般的な取り組みの候補です（このダッシュボードにSNSのデータは含まれていません）');
-
-    list.replaceChildren(...items.map((x) => {
-      const li = gEl('li');
-      li.append(gEl('span', 'ib-kind', x.kind), gEl('b', null, x.title), gEl('p', null, x.text), gEl('p', 'ib-why', '根拠：' + x.why));
-      return li;
-    }));
-    const note = document.getElementById('measures-note');
-    note.textContent = t && t.fn_target_man && R && R.now < t.fn_target_man
-      ? `外国人延べ宿泊者数の目標まで、あと${goalMan(t.fn_target_man - R.now)}万人泊です。上の候補を組み合わせて検討してください。`
-      : '候補は、目標の有無や達成状況にかかわらず、データの特徴から機械的に並べています。';
-  };
-
   const drawFlow = () => {
     const sum = document.getElementById('ff-summary');
     if (!prep(sum, ['ff_flows', 'regions'])) return;
@@ -4229,7 +4136,7 @@ dash.calc('news_counts', {
 
   // ---------- draw ----------
   let linked = false;
-  const steps = [detectTheme, drawHeader, fillMarks, drawKpiMeta, drawArrPrev, drawVerdicts, drawPoints, drawRank5, drawPcBasis, () => drawYoy('chart-fyoy', 'f_yoy'), () => drawYoy('chart-jyoy', 'j_yoy'), drawLevel, drawAnnual, drawRank, drawRank47, drawOccTypes, drawOccTrend, drawConsumption, drawMix, drawSpendVerdict, drawScatter, drawMarkets, drawMarketChart, drawNat, drawRisk, drawFx, drawFuel, drawCal, drawScenarios, drawAirTable, drawAirChart, drawCruise, drawAlerts, drawGoal, drawMeasures, drawFlow, drawSent, drawNews, drawRelease, drawX, navState];
+  const steps = [detectTheme, drawHeader, fillMarks, drawKpiMeta, drawArrPrev, drawVerdicts, drawPoints, drawRank5, drawPcBasis, () => drawYoy('chart-fyoy', 'f_yoy'), () => drawYoy('chart-jyoy', 'j_yoy'), drawLevel, drawAnnual, drawRank, drawRank47, drawOccTypes, drawOccTrend, drawConsumption, drawMix, drawSpendVerdict, drawScatter, drawMarkets, drawMarketChart, drawNat, drawRisk, drawFx, drawFuel, drawCal, drawScenarios, drawAirTable, drawAirChart, drawCruise, drawAlerts, drawGoal, drawFlow, drawSent, drawNews, drawRelease, drawX, navState];
   const drawAll = () => {
     if (pendingCode && dash.data('regions').status === 'ok') {
       const code = pendingCode;
