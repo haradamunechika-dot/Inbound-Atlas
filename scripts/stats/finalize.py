@@ -70,7 +70,7 @@ if 'nights_monthly' in report['changed']:
             yoy = (cur[f] / py[f] - 1) * 100
             if not -60 <= yoy <= 150:
                 problems.append(f'延べ宿泊 {ym} 全国{lab}：前年同月比 {yoy:+.1f}% は極端（要確認）')
-            summary.append(f'- 延べ宿泊者数（全国・{lab}）{ymj(ym)}：{cur[f] / 10000:,.1f}万人泊（前年同月比 {yoy:+.1f}%）')
+            summary.append(f'- 延べ宿泊者数（全国・{lab}）{ymj(ym)}：{cur[f]:,}人泊（前年同月比 {yoy:+.1f}%）')
     summary.append('  - 照合先：観光庁 宿泊旅行統計調査 https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html')
 
 if 'arrivals_monthly' in report['changed']:
@@ -98,7 +98,7 @@ if 'arrivals_monthly' in report['changed']:
         yoy = (cur['visitors'] / py['visitors'] - 1) * 100
         if not -60 <= yoy <= 150:
             problems.append(f'訪日外客数 {ym}：前年同月比 {yoy:+.1f}% は極端（要確認）')
-        summary.append(f'- 訪日外客数 {ymj(ym)}（{st}）：{cur["visitors"] / 10000:,.1f}万人（前年同月比 {yoy:+.1f}%）')
+        summary.append(f'- 訪日外客数 {ymj(ym)}（{st}）：{cur["visitors"]:,}人（前年同月比 {yoy:+.1f}%）')
     summary.append(f'  - 照合先：JNTO {u}')
 
 # 更新日
