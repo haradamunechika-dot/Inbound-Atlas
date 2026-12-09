@@ -30,7 +30,8 @@ jobs:
         env:
           BODY: ${{ github.event.comment.body }}
         run: |
-          B=$(printf '%s' "$BODY" | tr -d ' \r\n　。！!')
+          # tr はバイト単位で消すため日本語を壊す。sed で文字列として取り除く
+          B=$(printf '%s' "$BODY" | sed -e 's/[[:space:]]//g' -e 's/　//g' -e 's/。//g' -e 's/！//g' -e 's/!//g' | tr -d '\r\n')
           case "$B" in 公開して|公開|公開してください|公開お願いします|承認|OK|ok) echo "go=1" >> "$GITHUB_OUTPUT";; *) echo "承認のコメントではありません";; esac
       - uses: actions/checkout@v4
         if: steps.ok.outputs.go == '1'
