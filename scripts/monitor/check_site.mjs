@@ -1,15 +1,15 @@
 // インバウンドアトラスの監視：公開中のページを実際にブラウザで開いて、壊れていないか・古くなっていないかを確かめる。
 // 使い方: node scripts/monitor/check_site.mjs <結果JSONの出力先>
-// 環境変数: BASE_URL（既定 GitHub Pages）、AREA_PASS_<SLUG>（あれば地域版を解錠して中身まで確認）
+// 環境変数: BASE_URL（既定 GitHub Pages）、AREA_PASS_<SLUG> または SECRETS_JSON（あれば地域版を解錠して中身まで確認）
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 
 const BASE = (process.env.BASE_URL || 'https://haradamunechika-dot.github.io/Inbound-Atlas/').replace(/\/?$/, '/');
-const SITES = [
-  { name: 'Googleサイト（全国版）', url: 'https://www.capitalist.jp/inbound-atlas' },
-  { name: 'Googleサイト（岡山県版）', url: 'https://www.capitalist.jp/inbound-atlas-okayama' },
-];
 const AREAS = JSON.parse(fs.readFileSync(new URL('../area/areas.json', import.meta.url), 'utf8'));
+const SITES = [{ name: 'Googleサイト（全国版）', url: 'https://www.capitalist.jp/inbound-atlas' }]
+  .concat(AREAS.filter((a) => a.site).map((a) => ({ name: `Googleサイト（${a.region}版）`, url: a.site })));
+let SECRETS = {};
+try { SECRETS = JSON.parse(process.env.SECRETS_JSON || '{}') || {}; } catch (e) { SECRETS = {}; }
 const out = process.argv[2] || 'monitor.json';
 const results = [];
 const add = (level, name, detail) => results.push({ level, name, detail });  // level: ok / warn / error
@@ -105,7 +105,7 @@ try {
     if (!resp || resp.status() !== 200) { add('error', `${a.region}版`, `ページが開けない（HTTP ${resp && resp.status()}）`); await page.close(); continue; }
     const gate = await page.$('input[type=password]');
     if (!gate) { add('error', `${a.region}版`, 'パスワード入力画面が出ない（暗号化されていない可能性）'); await page.close(); continue; }
-    const pass = process.env[a.secret];
+    const pass = process.env[a.secret] || SECRETS[a.secret];
     if (!pass) { add('warn', `${a.region}版`, `パスワード画面は正常。GitHub の Secrets「${a.secret}」が未登録のため、中身の確認と統計の自動更新ができません`); await page.close(); continue; }
     await page.fill('input[type=password]', pass);
     await page.click('button, input[type=submit]');

@@ -51,7 +51,7 @@ jobs:
       - name: ページを確かめる
         continue-on-error: true
         env:
-          AREA_PASS_OKAYAMA: ${{ secrets.AREA_PASS_OKAYAMA }}
+          SECRETS_JSON: ${{ toJSON(secrets) }}
         run: node scripts/monitor/check_site.mjs site.json
       - name: 公表元を確かめる（手作業で更新するデータ）
         continue-on-error: true

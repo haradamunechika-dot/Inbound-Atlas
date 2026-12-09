@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # 地域版ページを StaticCrypt で暗号化して <出力先>/area/<slug>/index.html に置く（GitHub Actions から呼ぶ）。
-# パスワードは GitHub の Secrets（areas.json の "secret" 名）から環境変数で受け取る。
+# パスワードは GitHub の Secrets（areas.json の "secret" 名）から受け取る（環境変数、または SECRETS_JSON＝全Secretsの JSON）。
+# 地域を増やすときは areas.json に1行足し、Secrets に同じ名前でパスワードを登録するだけでよい（ワークフローの変更は不要）。
 # Secrets が未設定の地域は作り直さず、リポジトリの area/ にある暗号化済みページをそのまま使う。
 # 暗号化前のページを公開することはない。
 # 使い方: bash scripts/area/encrypt_areas.sh <暗号化前の出力フォルダ> <公開フォルダ(_site)>
@@ -14,6 +15,9 @@ for a in json.load(open(sys.argv[1], encoding='utf-8')):
 PY
 while IFS=$'\t' read -r slug region secret salt; do
   pass="${!secret:-}"
+  if [ -z "$pass" ] && [ -n "${SECRETS_JSON:-}" ]; then
+    pass="$(SECRET_NAME="$secret" python3 -c 'import json,os;print(json.loads(os.environ["SECRETS_JSON"]).get(os.environ["SECRET_NAME"],""))')"
+  fi
   if [ -z "$pass" ]; then echo "::notice::$region版: Secrets の $secret が未設定のため作り直さず、area/$slug/ の暗号化済みページを使います"; continue; fi
   out="$(mktemp -d)"
   STATICRYPT_PASSWORD="$pass" npx --yes staticrypt@3.5.4 "$plain/$slug/index.html" \

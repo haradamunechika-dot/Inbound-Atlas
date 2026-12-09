@@ -3,6 +3,14 @@
     "slug": "okayama",
     "region": "岡山県",
     "secret": "AREA_PASS_OKAYAMA",
-    "salt": "2158bf385b13b6e87006e56a9736ff2c"
+    "salt": "2158bf385b13b6e87006e56a9736ff2c",
+    "site": "https://www.capitalist.jp/inbound-atlas-okayama"
+  },
+  {
+    "slug": "hokkaido",
+    "region": "北海道",
+    "secret": "AREA_PASS_HOKKAIDO",
+    "salt": "add1bebea0cf1aec7651e49a43188d02",
+    "site": "https://www.capitalist.jp/inbound-atlas-hokkaido"
   }
 ]
