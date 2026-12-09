@@ -78,7 +78,7 @@ try {
       if (rel.nights !== lastN || rel.arrivals !== lastA) add('warn', '公表情報の表示', `カードの公表情報（宿泊 ${rel.nights}・訪日 ${rel.arrivals}）とデータ（${lastN}・${lastA}）がずれている`);
       const today = new Date(now.getTime() + 9 * 3600e3).toISOString().slice(0, 10);
       const fut = D.release_calendar.filter((r) => r.date >= today);
-      add(fut.length < 2 ? 'warn' : 'ok', '公表日カレンダー', fut.length < 2 ? `今後の予定が ${fut.length} 件。予定日の追加が必要（Claudeに依頼）` : `今後の予定 ${fut.length} 件`);
+      add(fut.length < 2 ? 'warn' : 'ok', '公表日カレンダー', fut.length < 2 ? `今後の予定が ${fut.length} 件。予定日の追加が必要（月曜のAI社員が追加します）` : `今後の予定 ${fut.length} 件`);
     }
     await page.close();
   }

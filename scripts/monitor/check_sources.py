@@ -27,7 +27,7 @@ try:
         st = f'{m.group(4)}次速報'
         if not have or (pk, st) != (have['period_key'], have['status'].replace('１', '1').replace('２', '2')):
             res.append({'level': 'notice', 'name': 'インバウンド消費動向調査', 'key': f'cons-{pk}-{st}',
-                        'detail': f'観光庁が {m.group(1)}年{m.group(2)}-{m.group(3)}月期 {st} を公表しています（ダッシュボードは {have["period_label"] + " " + have["status"] if have else "未収録"}）。Claudeに「消費動向調査を更新して」と依頼してください。'})
+                        'detail': f'観光庁が {m.group(1)}年{m.group(2)}-{m.group(3)}月期 {st} を公表しています（ダッシュボードは {have["period_label"] + " " + have["status"] if have else "未収録"}）。月曜のAI社員（Claudeの週次点検）が取り込んで承認待ちにします。'})
     else:
         res.append({'level': 'warn', 'name': 'インバウンド消費動向調査', 'key': 'cons-parse', 'detail': '観光庁のページから最新の公表を読み取れません（ページの形が変わった可能性）。'})
 except Exception as e:
@@ -39,7 +39,7 @@ try:
     t = get('https://www.mlit.go.jp/sogoseisaku/soukou/sogoseisaku_soukou_fr_000023.html')
     if f'{ny}_Nationality_OD' in t:
         res.append({'level': 'notice', 'name': 'FF-Data（県をまたぐ移動）', 'key': f'ff-{ny}',
-                    'detail': f'国交省が {ny}年分を公表しています。Claudeに「FF-Dataを{ny}年分に更新して」と依頼してください。'})
+                    'detail': f'国交省が {ny}年分を公表しています。月曜のAI社員が取り込んで承認待ちにします。'})
 except Exception as e:
     res.append({'level': 'warn', 'name': 'FF-Data（県をまたぐ移動）', 'key': 'ff-fetch', 'detail': '国交省のページを開けません：' + str(e)[:80]})
 
@@ -51,7 +51,7 @@ for mo, season in ((3, '夏'), (10, '冬')):
     s = last_sunday(today.year, mo)
     if 3 <= (today - s).days <= 30:
         res.append({'level': 'notice', 'name': '空港の国際線便数', 'key': f'flights-{today.year}{season}',
-                    'detail': f'{today.year}年{season}ダイヤが {s.month}月{s.day}日に始まりました。国交省の「国際定期便の概要」と各空港の時刻表で、空港の週便数を更新してください（Claudeに依頼）。'})
+                    'detail': f'{today.year}年{season}ダイヤが {s.month}月{s.day}日に始まりました。国交省の「国際定期便の概要」と各空港の時刻表で、空港の週便数は、月曜のAI社員が確かめて承認待ちにします。'})
 
 json.dump(res, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 for r in res: print(f"[{r['level']}] {r['name']}：{r['detail']}")
