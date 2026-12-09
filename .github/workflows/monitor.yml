@@ -23,8 +23,11 @@ concurrency:
 
 jobs:
   check:
-    # 公開の処理は終わってから1分待って確かめる。承認コメント以外のコメントで動いた（skipped）ものは見ない
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'skipped'
+    # 統計の取り込み・承認の処理は失敗したときだけ確かめる（公開を伴う成功は、そのあとの公開処理の完了時に確かめる）
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion == 'failure' ||
+      (github.event.workflow_run.name == 'ニュース・為替の自動更新と公開' && github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
