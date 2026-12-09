@@ -5,6 +5,7 @@
   issue.py open  <label> <title> <本文ファイル>   … 同じラベルの未解決Issueがあれば追記、なければ新規作成
   issue.py close <label> <コメント>               … 同じラベルの未解決Issueにコメントして閉じる
   issue.py find  <label>                          … 未解決Issueの番号とタイトルを表示（なければ何も出さない）
+  issue.py closeone <番号> <コメント>              … 指定したIssueにコメントして閉じる
 環境変数: GITHUB_TOKEN, GITHUB_REPOSITORY
 """
 import json, os, sys, urllib.request, urllib.parse
@@ -55,6 +56,10 @@ if __name__ == '__main__':
         else:
             i = call('POST', '/issues', {'title': title, 'body': body, 'labels': [label]})
             print('opened', i['number'])
+    elif cmd == 'closeone':
+        call('POST', f"/issues/{label}/comments", {'body': sys.argv[3]})
+        call('PATCH', f"/issues/{label}", {'state': 'closed', 'state_reason': 'completed'})
+        print('closed', label)
     elif cmd == 'close':
         for i in find(label):
             call('POST', f"/issues/{i['number']}/comments", {'body': sys.argv[3]})

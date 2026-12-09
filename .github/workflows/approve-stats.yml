@@ -1,7 +1,8 @@
 name: 統計の公開（承認コメントで実行）
 
 # 「承認待ち」の Issue に、リポジトリの持ち主が「公開して」とコメントしたら、
-# stats-preview のページを main に反映し、公開（update-feeds.yml）を動かす。
+# Issue 本文の <!-- branch:名前 --> のブランチ（既定 stats-preview）の index.html を main に反映し、公開（update-feeds.yml）を動かす。
+# stats-preview：GitHub Actions の自動取り込み／claude-preview：Claude の週次点検タスクが作る更新（消費動向調査・空港の便数など）
 on:
   issue_comment:
     types: [created]
@@ -18,7 +19,7 @@ concurrency:
 jobs:
   approve:
     if: >-
-      contains(github.event.issue.labels.*.name, 'stats-approval') &&
+      (contains(github.event.issue.labels.*.name, 'stats-approval') || contains(github.event.issue.labels.*.name, 'claude-approval')) &&
       github.event.issue.state == 'open' &&
       github.event.comment.user.login == github.repository_owner
     runs-on: ubuntu-latest
@@ -46,21 +47,22 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           GH_TOKEN: ${{ github.token }}
           NUM: ${{ github.event.issue.number }}
+          IBODY: ${{ github.event.issue.body }}
         run: |
-          git fetch -q origin stats-preview
-          BASE=$(git log -1 --format=%B origin/stats-preview | sed -n 's/^base: //p')
+          BR=$(printf '%s' "$IBODY" | sed -n 's/.*<!-- branch:\([A-Za-z0-9._-]*\) -->.*/\1/p' | head -1)
+          BR=${BR:-stats-preview}
+          case "$BR" in stats-preview|claude-preview) ;; *) echo "想定外のブランチ $BR"; exit 1;; esac
+          git fetch -q origin "$BR"
+          BASE=$(git log -1 --format=%B "origin/$BR" | sed -n 's/^base: //p')
           if [ -z "$BASE" ] || ! git diff --quiet "$BASE" origin/main -- index.html; then
-            printf '承認の前にページが別の変更で更新されていたため、取り込みを作り直します。数分後に新しい「承認待ち」のIssueが届いたら、そちらに「公開して」とコメントしてください。\n' > body.md
-            curl -s -X POST -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" \
-              "https://api.github.com/repos/$GITHUB_REPOSITORY/issues/$NUM/comments" -d "$(python3 -c "import json;print(json.dumps({'body':open('body.md').read()}))")" >/dev/null
-            python3 -I scripts/ci/issue.py close stats-approval "作り直しのため一度閉じます。" 
-            gh workflow run update-stats.yml --ref main
+            python3 -I scripts/ci/issue.py closeone "$NUM" "承認の前にページが別の変更で更新されていたため、取り込みを作り直します（このIssueは閉じます）。新しい「承認待ち」のIssueが届いたら、そちらに「公開して」とコメントしてください。" 
+            if [ "$BR" = stats-preview ]; then gh workflow run update-stats.yml --ref main; fi
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout origin/stats-preview -- index.html
+          git checkout "origin/$BR" -- index.html
           git commit -q -m "統計を更新（承認 #$NUM）"
           git push origin main
           gh workflow run update-feeds.yml --ref main
-          python3 -I scripts/ci/issue.py close stats-approval "公開の処理を始めました。数分で全国版と地域版に反映されます。反映後は監視の確認も自動で行います。"
+          python3 -I scripts/ci/issue.py closeone "$NUM" "公開の処理を始めました。数分で全国版と地域版に反映されます。反映後は監視の確認も自動で行います。"
