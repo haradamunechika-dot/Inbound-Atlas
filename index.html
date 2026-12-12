@@ -18,6 +18,31 @@ html, body { margin: 0; padding: 0; background: #F3F5F8; }
 .pub-news-upd { margin-left: .5em; white-space: nowrap; }
 .pub-foot { max-width: 1440px; margin: 0 auto; padding: 0 16px 24px; font: 12px/1.6 var(--font-anthropic-sans); color: #5D6A7C; }
 </style>
+<!-- GA4 start -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SN8RZWQ0VE"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-SN8RZWQ0VE', { page_title: "インバウンドアトラス 全国版", cookie_flags: 'SameSite=None;Secure' });
+(function () {
+  var seen = {}, timer = null;
+  function check() {
+    timer = null;
+    var vh = window.innerHeight || document.documentElement.clientHeight;
+    document.querySelectorAll('[id^="sec-"]').forEach(function (el) {
+      var id = el.id; if (seen[id]) return;
+      var r = el.getBoundingClientRect();
+      if (r.height > 0 && r.top < vh * 0.7 && r.bottom > vh * 0.3) { seen[id] = 1; gtag('event', 'section_view', { section_id: id, page_title: "インバウンドアトラス 全国版" }); }
+    });
+  }
+  function later() { if (!timer) timer = setTimeout(check, 400); }
+  window.addEventListener('scroll', later, { passive: true });
+  window.addEventListener('resize', later);
+  window.addEventListener('load', function () { setTimeout(check, 1500); });
+})();
+</script>
+<!-- GA4 end -->
 </head>
 <body>
 <div id="dash-root">
