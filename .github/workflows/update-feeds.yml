@@ -46,17 +46,77 @@ jobs:
           mkdir -p _site
           cp index.html _site/
           cp -r data _site/
-          # 地域版（パスワード付き）。リポジトリ内の暗号化済みページをまず置く
-          if [ -d area ]; then cp -r area _site/; fi
-      - name: 地域版を最新データで作り直して暗号化（Secrets にパスワードがある地域だけ）
-        env:
-          AREA_PASS_OKAYAMA: ${{ secrets.AREA_PASS_OKAYAMA }}
-          AREA_PASS_HOKKAIDO: ${{ secrets.AREA_PASS_HOKKAIDO }}
-          AREA_PASSWORDS: ${{ secrets.AREA_PASSWORDS }}
+      - name: 全国版から47都道府県の公開ページを生成し、全国版の上部にリンクを設置
         run: |
-          python3 -I scripts/area/build_area.py index.html scripts/area/areas.json "$RUNNER_TEMP/area_plain"
-          bash scripts/area/encrypt_areas.sh "$RUNNER_TEMP/area_plain" _site
-          rm -rf "$RUNNER_TEMP/area_plain"
+          python3 -I scripts/area/build_area.py index.html scripts/area/areas.json _site/area
+          python3 -I - <<'PY'
+          from pathlib import Path
+          import html, json, re
+
+          # 公開済みの全国統計から作ったページのみを配信する。
+          areas = json.loads(Path('scripts/area/areas.json').read_text(encoding='utf-8'))
+          by_name = {a['region']: a for a in areas}
+          groups = [
+              ('北海道・東北', '北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県'),
+              ('関東', '茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県'),
+              ('中部', '新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県'),
+              ('近畿', '三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県'),
+              ('中国', '鳥取県 島根県 岡山県 広島県 山口県'),
+              ('四国', '徳島県 香川県 愛媛県 高知県'),
+              ('九州・沖縄', '福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県'),
+          ]
+          styles = """
+          #ia-pref-nav{margin:14px 0 4px;padding:0;background:#f3f8ff;color:#153658;border:1px solid #b7cee5;border-radius:8px;text-align:left}
+          #ia-pref-nav summary{display:flex;align-items:center;justify-content:space-between;gap:6px;cursor:pointer;list-style:none;padding:12px 16px;font-size:16px;font-weight:700;line-height:1.5;color:#154782}
+          #ia-pref-nav summary::-webkit-details-marker{display:none}
+          #ia-pref-nav summary::after{content:'＋';font-size:20px;line-height:1}
+          #ia-pref-nav[open] summary::after{content:'−'}
+          #ia-pref-nav nav{display:block;position:static;margin:0;padding:0 14px 6px;background:white;border-radius:0 0 8px 8px}
+          #ia-pref-nav section{display:grid;grid-template-columns:8em 1fr;gap:6px;align-items:baseline;border-top:1px solid #d9e5f0;margin:0;padding:6px 0;background:none}
+          #ia-pref-nav b{font-size:14px;color:#294568}
+          #ia-pref-nav section div{display:flex;flex-wrap:wrap;gap:5px}
+          #ia-pref-nav a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 10px;background:#edf5ff;color:#144c90;border-radius:5px;font-size:15px;font-weight:600;line-height:1.45;text-decoration:none;white-space:nowrap}
+          #ia-pref-nav a:hover,#ia-pref-nav a:focus-visible,#ia-pref-nav summary:hover{background:#d8eaff;text-decoration:underline;text-underline-offset:4px}
+          #ia-pref-nav :focus-visible{outline:3px solid #2876c2;outline-offset:1px}
+          @media(max-width:740px){
+          #ia-pref-nav summary{padding:12px 10px;font-size:15px}
+          #ia-pref-nav nav{padding:0 8px 6px}
+          #ia-pref-nav section{grid-template-columns:1fr;padding:9px 0}
+          #ia-pref-nav section div{display:grid;grid-template-columns:repeat(auto-fit,minmax(74px,1fr))}
+          #ia-pref-nav a{font-size:14px;min-height:44px;padding:0 4px}
+          }
+          @media print{#ia-pref-nav{display:none}}
+          """
+          parts = ['<details id="ia-pref-nav"><summary>47都道府県版を選ぶ</summary>',
+                   '<nav aria-label="都道府県別のインバウンドアトラス（別タブで開きます）">']
+          urls = set()
+          for label, names in groups:
+              parts.append(f'<section><b>{label}</b><div>')
+              for name in names.split():
+                  a = by_name[name]
+                  slug = a['slug']
+                  url = a['site']
+                  if not re.fullmatch('[a-z-]+', slug) or url != 'https://www.capitalist.jp/inbound-atlas-' + slug:
+                      raise ValueError(name)
+                  page = Path('_site/area', slug, 'index.html').read_text(encoding='utf-8')
+                  if f'"region":"{name}"' not in page or 'id="dash-root"' not in page:
+                      raise ValueError('地域版の出力を確認してください: ' + name)
+                  urls.add(url)
+                  parts.append(f'<a href="{html.escape(url)}" target="_blank" rel="noopener noreferrer">{name}</a>')
+              parts.append('</div></section>')
+          if len(areas) != 47 or len(urls) != 47:
+              raise ValueError('47都道府県の重複・不足があります')
+          parts.append('</nav></details>')
+          target = Path('_site/index.html')
+          doc = target.read_text(encoding='utf-8')
+          header = re.search(r'<header\b[^>]*\bid="top"[^>]*>.*?</header>', doc, re.S)
+          if not header or '</head>' not in doc or 'id="ia-pref-nav"' in doc:
+              raise ValueError('全国版ヘッダーの構成を確認してください')
+          pos = doc.index('<div class="ib-filters"', header.start(), header.end())
+          doc = doc[:pos] + ''.join(parts) + '\n' + doc[pos:]
+          target.write_text(doc.replace('</head>', '<style>' + styles + '</style></head>', 1), encoding='utf-8')
+          print('全国版へのリンク設置、地域版の生成確認:', len(urls), '件')
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
