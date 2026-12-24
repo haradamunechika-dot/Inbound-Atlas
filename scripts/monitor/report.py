@@ -29,7 +29,13 @@ if summ:
         f.write(f'## 監視の結果（{stamp}）\n\n' + lines(site + srcs) + '\n')
 
 errors = [r for r in site if r['level'] == 'error']
-notes = [r for r in site + srcs if r['level'] in ('warn', 'notice')]
+notes = [r for r in site + srcs if r['level'] == 'warn']
+# 📢 お知らせ（公表元に新しい公表があった等）は Issue にしない（代表の判断 2026-12-24：通知が多すぎるため）。
+# 手作業のデータは毎週月曜の Claude の週次点検が公表元を自分で確かめて更新する。記録は実行の要約（Summary）にだけ残す。
+infos = [r for r in site + srcs if r['level'] == 'notice']
+if infos and os.environ.get('GITHUB_STEP_SUMMARY'):
+    with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
+        f.write('### 📢 お知らせ（Issue にはしていません）\n' + '\n'.join(f"- **{r['name']}**：{r['detail']}" for r in infos) + '\n')
 
 # 1) 異常
 if errors:
@@ -73,4 +79,4 @@ if new:
         gh.call('POST', f"/issues/{cur[0]['number']}/comments", {'body': body})
     else:
         gh.call('POST', '/issues', {'title': '【お知らせ】インバウンドアトラスの更新・確認が必要な項目', 'body': body, 'labels': ['monitor-note']})
-print('errors', len(errors), 'new notes', len(new))
+print('errors', len(errors), 'new notes', len(new), 'infos', len(infos))

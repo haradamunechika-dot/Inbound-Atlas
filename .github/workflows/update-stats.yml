@@ -3,8 +3,10 @@ name: 統計の自動取り込み（承認待ちを作る）
 # 観光庁の宿泊旅行統計と JNTO の訪日外客数を、公表日に取り込む。
 # 公表日はページ内の「公表日カレンダー」（release_calendar）から読む。毎日 18:40 に起きるが、
 # 取り込みを行うのは「公表日〜3日後」と、予備として毎週月曜だけ（それ以外の日は数秒で終わる）。
-# 新しい公表があれば、データを入れたページをブランチ stats-preview に置き、
-# 「承認待ち」の Issue を作る。Issue に「公開して」とコメントすると公開される（approve-stats.yml）。
+# 新しい公表があり、照合・検算に問題がなければ、そのまま main に反映して公開する（自動公開）。
+#   代表の判断（2026-12-24）：定例の公表のたびに承認を求めるのは手間が大きいため、問題がないときは自動公開にする。
+#   照合で食い違い（過去の値の修正・表の形の変化・極端な前年比など）があれば、公開せず「要確認」の Issue で知らせる。
+#   AUTO_PUBLISH を '0' にすると、以前の方式（stats-preview に置いて「承認待ち」の Issue。「公開して」で公開）に戻る。
 # GitHub の公開リポジトリなので、実行に費用はかからない。
 on:
   schedule:
@@ -14,6 +16,10 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
+
+env:
+  AUTO_PUBLISH: '1'
 
 concurrency:
   group: stats-update
@@ -56,10 +62,11 @@ jobs:
           W="$RUNNER_TEMP/work"
           python3 -I scripts/stats/update_stats.py "$W"
           if [ -f "$W/index.html" ]; then python3 -I scripts/stats/finalize.py "$W"; fi
-      - name: 結果に応じて「承認待ち」または「要確認」の Issue を作る
+      - name: 結果に応じて自動公開、または「要確認」（自動公開を止めたときは「承認待ち」）の Issue を作る
         if: steps.gate.outputs.go == '1'
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
           OWNER: ${{ github.repository_owner }}
         run: |
           W="$RUNNER_TEMP/work"
@@ -83,6 +90,31 @@ jobs:
           BASE=$(git rev-parse HEAD)
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$AUTO_PUBLISH" = "1" ]; then
+            cp "$W/index.html" index.html
+            git add index.html
+            git commit -q -m "統計を更新（自動公開）${TITLE#【承認待ち】統計の更新}" -m "base: $BASE"
+            OK=0
+            for i in 1 2 3; do
+              if git pull -q --rebase origin main && git push -q origin HEAD:main; then OK=1; break; fi
+              git rebase --abort 2>/dev/null || true
+              sleep 15
+            done
+            if [ "$OK" = "1" ]; then
+              gh workflow run update-feeds.yml --ref main
+              {
+                echo "### 統計を自動公開しました"
+                echo "${TITLE#【承認待ち】}"
+                echo
+                cat "$W/summary.md"
+              } >> "$GITHUB_STEP_SUMMARY"
+              python3 -I scripts/ci/issue.py close stats-check "新しい取り込みで問題がなくなったため閉じます。" || true
+              python3 -I scripts/ci/issue.py close stats-approval "同じ統計を自動公開したため閉じます。" || true
+              exit 0
+            fi
+            echo "main への反映が競合したため、承認待ちに切り替えます"
+            git reset -q --hard "$BASE"
+          fi
           git checkout -B stats-preview
           cp "$W/index.html" index.html
           git add index.html
