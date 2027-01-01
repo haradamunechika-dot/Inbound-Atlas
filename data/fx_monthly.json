@@ -1078,5 +1078,77 @@
   "unit": 100,
   "ym": "2026-11",
   "yen_per_unit": 11.86
+ },
+ {
+  "currency": "USD",
+  "currency_name": "米ドル",
+  "market": "米国",
+  "unit": 1,
+  "ym": "2026-12",
+  "yen_per_unit": 161.47
+ },
+ {
+  "currency": "EUR",
+  "currency_name": "ユーロ",
+  "market": "欧州（独仏伊西など）",
+  "unit": 1,
+  "ym": "2026-12",
+  "yen_per_unit": 173.75
+ },
+ {
+  "currency": "GBP",
+  "currency_name": "英ポンド",
+  "market": "英国",
+  "unit": 1,
+  "ym": "2026-12",
+  "yen_per_unit": 207.95
+ },
+ {
+  "currency": "AUD",
+  "currency_name": "豪ドル",
+  "market": "オーストラリア",
+  "unit": 1,
+  "ym": "2026-12",
+  "yen_per_unit": 105.38
+ },
+ {
+  "currency": "HKD",
+  "currency_name": "香港ドル",
+  "market": "香港",
+  "unit": 1,
+  "ym": "2026-12",
+  "yen_per_unit": 20.61
+ },
+ {
+  "currency": "SGD",
+  "currency_name": "シンガポール・ドル",
+  "market": "シンガポール",
+  "unit": 1,
+  "ym": "2026-12",
+  "yen_per_unit": 124.43
+ },
+ {
+  "currency": "CNY",
+  "currency_name": "人民元",
+  "market": "中国",
+  "unit": 1,
+  "ym": "2026-12",
+  "yen_per_unit": 24.15
+ },
+ {
+  "currency": "THB",
+  "currency_name": "タイ・バーツ",
+  "market": "タイ",
+  "unit": 1,
+  "ym": "2026-12",
+  "yen_per_unit": 4.75
+ },
+ {
+  "currency": "KRW",
+  "currency_name": "韓国ウォン",
+  "market": "韓国",
+  "unit": 100,
+  "ym": "2026-12",
+  "yen_per_unit": 12.14
  }
 ]
